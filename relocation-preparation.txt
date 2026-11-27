@@ -1,0 +1,86 @@
+AI-WORKFLOW RELOCATION PREPARATION
+==================================
+
+Status: PREPARATION ONLY. Not an operational coordination protocol.
+Approved architecture: Tertalis/AI-Workflow owns shared development
+coordination. Repository-local development instructions remain local.
+
+Current sole authoritative coordination location:
+  Tertalis/Tertalis @ integration
+  ai-workflow/
+
+Intended destination after explicit cutover:
+  Tertalis/AI-Workflow @ integration
+  ai-workflow/
+
+Inventory observed 2026-11-27:
+  Source commit: 0dd09cd8dc9b9801847a3e3fe7761c9383625ebf
+  ai-workflow tree: 984186a346361dca335db2e24299c83c5dadcc0b
+  350 tracked files, 2376455 bytes
+  assignments: 17; handoff: 5; knowledge: 133; mail: 177; state: 14
+  root files: 4.
+  Both source and destination repositories are public. Do not introduce
+  private repository content or secrets during relocation. Existing records
+  mentioning private work require care; do not widen access to private repos.
+
+This snapshot is inventory evidence, not the final source baseline.
+
+PROCEDURE
+---------
+1. Prepare the destination on integration only. Preserve main as the
+   human-facing introduction. Do not activate a second operational mailbox.
+
+2. Copy the complete tracked ai-workflow tree from an exact source commit
+   without reformatting, summarizing or reconstructing its files. Prefer a
+   Git-based copy in an authenticated checkout over hundreds of independent
+   text API operations. Preserve file modes and paths. Original Git history
+   remains available in Tertalis/Tertalis; record the exact source commit and
+   subtree SHA. A preparation copy is not authority.
+
+   Example commands, from a clean checkout of AI-Workflow integration
+   with Git installed and authorized push access (review before executing):
+     git fetch https://github.com/Tertalis/Tertalis.git refs/heads/integration
+     git rev-parse FETCH_HEAD
+     git rev-parse FETCH_HEAD:ai-workflow
+     git restore --source=FETCH_HEAD --staged --worktree -- ai-workflow
+     git write-tree
+   Inspect the resulting staged tree's ai-workflow subtree SHA with
+   git rev-parse <staged-tree-sha>:ai-workflow; it must match the source.
+   Commit and push the verified preparation copy only on integration.
+   Record the observed exact source and destination commits. Do not assume
+   the example inventory SHA is still current.
+
+3. Inventory all active routing instructions: canonical index/protocol,
+   root AGENTS.md, application routing stubs and repository-local instructions.
+   Identify current operational references separately from historical
+   provenance. Prepare necessary changes; do not blindly replace historical
+   paths, exact refs, or the Tertalis platform source location. Preserve
+   workstream states, mail, authorizations, assignments and accepted baselines.
+
+4. Arrange a short explicit cutover boundary for shared coordination writes
+   only. Ordinary development need not globally stop. Participants must not
+   publish to either mailbox during that boundary. Refresh the source HEAD,
+   reconcile any changes since the preparation snapshot and verify the final
+   exact copy. Do not silently lose mail arriving during preparation.
+
+5. Publish destination routing/protocol adjustments and the old canonical
+   location's explicit redirect as one coordinated transition. Cross-repo
+   commits are not atomic: do not declare the destination live until the
+   redirect and destination are verified. If interrupted before activation,
+   keep or restore the old authority and reconcile any recorded changes.
+   Announce the new canonical ref explicitly. Update participating repository
+   entrypoints to point directly to AI-Workflow; the old redirect must remain
+   discoverable for older branches and conversations. Do not delete original
+   records before verification and explicit retirement authorization.
+
+6. Verify a representative start/resume, inbox read and authorized coordination
+   write through the new location. Check that no duplicate live mailboxes,
+   lost messages or unintended platform source changes exist. Record actual
+   verification results. No platform version adoption is implied.
+
+7. Only after relocation is accepted, independently introduce the experimental
+   Implementer issue registry. Do not replace existing file-based authorization,
+   tasks, mail, state or handoffs as part of that experiment.
+
+No GitHub Projects, Actions, new hosting, identifier service or workflow
+redesign is required by this relocation.
