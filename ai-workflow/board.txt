@@ -198,8 +198,14 @@ DONE 02.D final semantic and coverage audit (R29 / plan R64).
      CI-249..253 provisional; prior CI-001..248 retained.
      Tertalis/Tertalis integration evidence commit:
      9eb2647e138c2ad740a5885c8b4f966f55a6dde7
-NOW  02.D independent extraction submitted; coordinator review pending.
-NEXT Coordinator reviews 02.D; no 02.E issuance. Stage 02 incomplete.
+DONE 02.D coordinator review R1: accepted with DQ1-DQ7 qualifications.
+     Five candidates retained; no blocking repair; scenario R29 unchanged.
+DONE 02.E synthesis evidence extraction assignment R1 issued; plan R65.
+     Tertalis/Tertalis integration review/assignment commit:
+     fa7bfbb25b36abcb475d64aa83448a7a0b540174
+NOW  02.E awaiting owner-designated investigator start.
+NEXT Investigator extracts remaining 31 files and reconciles coverage;
+     coordinator reviews before 02.F issuance. Stage 02 incomplete.
      No architecture adoption, runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
      reviews/01B-coordinator-review.txt
@@ -217,8 +223,10 @@ Completed 02.B: assignments/02B-modularity-core-extension-extraction.txt
      reviews/02B-coordinator-review.txt (R1, accepted with qualifications)
 Completed 02.C: assignments/02C-modularity-stress-extraction.txt
      reviews/02C-coordinator-review.txt (R1, accepted with qualifications)
-Current assignment: assignments/02D-modularity-free-design-extraction.txt
-Stage 02 output: 03-scenario-extraction.txt (R29, 02.D submitted)
+Completed 02.D: assignments/02D-modularity-free-design-extraction.txt
+     reviews/02D-coordinator-review.txt (R1, accepted with qualifications)
+Current assignment: assignments/02E-synthesis-evidence-extraction.txt
+Stage 02 output: 03-scenario-extraction.txt (R29, 02.D reviewed)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
