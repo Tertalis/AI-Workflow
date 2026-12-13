@@ -241,8 +241,10 @@ DONE 02.F review R17 / plan R94; NewHigh final assessment reviewed.
 DONE 02.F review R18 / plan R95; Opus55High pair reviewed.
 DONE 02.F review R19 / plan R96; F4 complete, NewExtra pair and audit.
      Tertalis integration 4660da59845e71cc52aee6a0b4f796398e0138e8
-NOW  02.F F5 pending; 32/63 sources, 30/30 provisional dispositions.
-NEXT E1 ContractComposition and synthesis sources, E2-E5 and F6.
+DONE 02.F review R20 / plan R97; E1 and E2 first two lineages.
+     Tertalis integration bcfb29b4c3a928812663a40ecbb8d41bf0ed7ac0
+NOW  02.F F5 in progress; 38/63 sources, 30/30 provisional dispositions.
+NEXT E2 Opus55High independent-findings line 1, then NewExtra, E3-E5/F6.
      Stage 02 incomplete; no Stage 03 or architecture adoption.
      No runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
