@@ -123,10 +123,13 @@ DONE 02.B start barrier complete; plan R40, scenario R7.
 DONE AC pair first pass; plan R41, scenario R8, CI-246 provisional.
 DONE NC pair first pass; plan R42, scenario R9. CI-246 remains highest.
 DONE OH pair first pass; plan R43, scenario R10. CI-246 unchanged.
-DONE ON pair first pass; plan R44, scenario R11. CI-246 unchanged.
-NOW  02.B first pass 33010/33010 split lines; final audit remains.
-NEXT Two-direction semantic audit, controlling ledger, verification.
-     No review gate reached.
+DONE 02.B investigator audit; plan R46, scenario R13. CI-241..246.
+     12/12 primary files, 33010/33010 split lines; prior evidence intact.
+     Tertalis/Tertalis integration evidence commit:
+     1e383a783c56af6c1d46dd68c0e041b07a8b0010
+NOW  02.B submitted; design coordinator review pending through owner.
+NEXT Coordinator review of semantic audit and candidate adequacy.
+     No 02.C or Stage 03. Stage 02 not declared complete.
      No architecture adoption, runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
      reviews/01B-coordinator-review.txt
