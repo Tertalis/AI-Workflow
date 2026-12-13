@@ -173,8 +173,12 @@ DONE 02.D AP preferred-design first pass (R23 / plan R58).
      4791/29389 primary split lines; CI-248 highest.
      Tertalis/Tertalis integration evidence commit:
      64434728572c9c11415e57fdf86c60b8234cf8cc
-NOW  02.D partial extraction; seven lineage submissions remain.
-NEXT AF, NP/NF, HP/HF, XP/XF and final audit;
+DONE 02.D ActualHigh pair first pass (R24 / plan R59).
+     7348/29389 primary split lines; CI-249 provisional.
+     Tertalis/Tertalis integration evidence commit:
+     4ea6965840e4940b3c0fb178d6adb9a2f4609d5d
+NOW  02.D partial extraction; six lineage submissions remain.
+NEXT NP/NF, HP/HF, XP/XF and final audit;
      coordinator reviews before 02.E issuance. Stage 02 incomplete.
      No architecture adoption, runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
@@ -194,7 +198,7 @@ Completed 02.B: assignments/02B-modularity-core-extension-extraction.txt
 Completed 02.C: assignments/02C-modularity-stress-extraction.txt
      reviews/02C-coordinator-review.txt (R1, accepted with qualifications)
 Current assignment: assignments/02D-modularity-free-design-extraction.txt
-Stage 02 output: 03-scenario-extraction.txt (R23, AP mapped)
+Stage 02 output: 03-scenario-extraction.txt (R24, ActualHigh pair mapped)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
