@@ -128,9 +128,14 @@ DONE 02.B investigator audit; plan R46, scenario R13. CI-241..246.
      12/12 primary files, 33010/33010 split lines; prior evidence intact.
      Tertalis/Tertalis integration evidence commit:
      1e383a783c56af6c1d46dd68c0e041b07a8b0010
-NOW  02.B submitted; design coordinator review pending through owner.
-NEXT Coordinator review of semantic audit and candidate adequacy.
-     No 02.C or Stage 03. Stage 02 not declared complete.
+DONE 02.B coordinator review R1: accepted with BQ1-BQ7 qualifications.
+     Six candidates retained; no blocking repair; scenario R13 unchanged.
+DONE 02.C stress extraction assignment R1 issued; plan R47.
+     Tertalis/Tertalis integration review/assignment commit:
+     ae4770cb9feb19e2fcd68db1552625a62fb07f05
+NOW  02.C awaiting owner-designated investigator start.
+NEXT Investigator reads assigned stress sources; coordinator reviews
+     before 02.D issuance. Stage 02 remains incomplete.
      No architecture adoption, runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
      reviews/01B-coordinator-review.txt
@@ -144,8 +149,11 @@ Review output (completed R7; closure accepted):
 Historical repair ledger: 02-checkpoint-extraction.txt R13, section 17
 Completed 02.A: assignments/02A-processing-orchestration-extraction.txt
      reviews/02A-coordinator-review.txt (R1, accepted with qualifications)
-Current assignment: assignments/02B-modularity-core-extension-extraction.txt
-Stage 02 output: 03-scenario-extraction.txt (R13, 02.B submitted)
+Completed 02.B: assignments/02B-modularity-core-extension-extraction.txt
+     reviews/02B-coordinator-review.txt (R1, accepted with qualifications)
+Current assignment: assignments/02C-modularity-stress-extraction.txt
+Stage 02 output: 03-scenario-extraction.txt (R13, 02.B reviewed)
+Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
      design/working/contract-inventory-01/02-checkpoint-extraction.txt

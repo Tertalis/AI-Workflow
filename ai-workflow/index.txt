@@ -257,10 +257,18 @@ Completed assignment 02.A (reviewed, with S1-S7 qualifications):
   02A-processing-orchestration-extraction.txt
 Coordinator review:
   design/working/contract-inventory-01/reviews/02A-coordinator-review.txt
-Current assignment 02.B (awaiting investigator start):
+Completed assignment 02.B (reviewed, with BQ1-BQ7 qualifications):
   design/working/contract-inventory-01/assignments/
   02B-modularity-core-extension-extraction.txt
-Stage 02 output: 03-scenario-extraction.txt (R6, 02.A complete).
+Coordinator review:
+  design/working/contract-inventory-01/reviews/02B-coordinator-review.txt
+Current assignment 02.C (awaiting investigator start):
+  design/working/contract-inventory-01/assignments/
+  02C-modularity-stress-extraction.txt
+Stage 02 output: 03-scenario-extraction.txt (R13, 02.B reviewed).
+Design records and plan R47: Tertalis/Tertalis integration,
+ae4770cb9feb19e2fcd68db1552625a62fb07f05.
+Operational board/index: Tertalis/AI-Workflow integration.
 No change to the completed checkpoint evidence or glossary.
 Report to the principal design coordinator through the owner. Check live plan,
 assignment and board on start/resume; follow applicable coordination protocol.
