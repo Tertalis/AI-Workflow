@@ -143,8 +143,11 @@ DONE 02.C scenario R15, plan R49: AS 1-851 (opening, A1-A6).
 DONE 02.C scenario R16, plan R50: AS complete, 4564/15743 lines mapped.
      Tertalis/Tertalis integration evidence commit:
      081ea1f81d34f7382c16c2e95a5ad6c288d37429
+DONE 02.C scenario R17, plan R51: NS complete, 8711/15743 lines mapped.
+     Tertalis/Tertalis integration evidence commit:
+     babaffe2d98c972864ad3848dc56ed9c913a8834
 NOW  02.C partial, independent extraction investigator. CI-246 highest.
-NEXT NS 1-4147, then HS, XS and semantic audit.
+NEXT HS 1-3197, then XS and semantic audit.
      Coordinator review follows delivery. Stage 02 remains incomplete.
 Reviews (relative to design/working/contract-inventory-01/):
      reviews/01B-coordinator-review.txt
@@ -161,7 +164,7 @@ Completed 02.A: assignments/02A-processing-orchestration-extraction.txt
 Completed 02.B: assignments/02B-modularity-core-extension-extraction.txt
      reviews/02B-coordinator-review.txt (R1, accepted with qualifications)
 Current assignment: assignments/02C-modularity-stress-extraction.txt
-Stage 02 output: 03-scenario-extraction.txt (R16, 02.C partial)
+Stage 02 output: 03-scenario-extraction.txt (R17, 02.C partial)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
