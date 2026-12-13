@@ -224,8 +224,10 @@ DONE 02.F review R4 / plan R81 start barrier complete.
      Tertalis integration ee4bec976a2181cf91c8505393a5a64de969eaab
 DONE 02.F review R5 / plan R82; F1 substantive review complete.
      Tertalis integration a45b7d65de8aa1bca9ea4f8c01e87dc2f4d2920c
-NOW  02.F F2 next; 5/63 sources, 17/30 provisional CI dispositions.
-NEXT Group B common specifications, then four core/extension lineages.
+DONE 02.F review R6 / plan R83; four common B sources reviewed.
+     Tertalis integration 7186b76562e3489d25f4357b10dc47febffc94b8
+NOW  02.F F2 partial; 9/63 sources, 17/30 provisional CI dispositions.
+NEXT ChatGPTActualHigh core line 1, then extension and remaining pairs.
      Stage 02 incomplete; no Stage 03 or architecture adoption.
      No runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
@@ -251,7 +253,7 @@ Completed 02.E: assignments/02E-synthesis-evidence-extraction.txt
 Current assignment: assignments/02F-comprehensive-review.txt
 Stage 02 output: 03-scenario-extraction.txt (R40, 02.E reviewed)
 Independent review output: reviews/02F-independent-review.txt
-     (R5, F1 reviewed; partial)
+     (R6, F2a reviewed; partial)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
