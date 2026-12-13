@@ -262,12 +262,17 @@ Completed assignment 02.B (reviewed, with BQ1-BQ7 qualifications):
   02B-modularity-core-extension-extraction.txt
 Coordinator review:
   design/working/contract-inventory-01/reviews/02B-coordinator-review.txt
-Current assignment 02.C (awaiting investigator start):
+Completed assignment 02.C (reviewed, with CQ1-CQ7 qualifications):
   design/working/contract-inventory-01/assignments/
   02C-modularity-stress-extraction.txt
-Stage 02 output: 03-scenario-extraction.txt (R13, 02.B reviewed).
-Design records and plan R47: Tertalis/Tertalis integration,
-ae4770cb9feb19e2fcd68db1552625a62fb07f05.
+Coordinator review:
+  design/working/contract-inventory-01/reviews/02C-coordinator-review.txt
+Current assignment 02.D (awaiting fresh Chat investigator start):
+  design/working/contract-inventory-01/assignments/
+  02D-modularity-free-design-extraction.txt
+Stage 02 output: 03-scenario-extraction.txt (R20, 02.C reviewed).
+Design records and plan R55: Tertalis/Tertalis integration,
+c5572ac8db96377da2402925621999512662ff43.
 Operational board/index: Tertalis/AI-Workflow integration.
 No change to the completed checkpoint evidence or glossary.
 Report to the principal design coordinator through the owner. Check live plan,
