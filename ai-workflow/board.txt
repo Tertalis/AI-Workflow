@@ -203,12 +203,12 @@ DONE 02.D coordinator review R1: accepted with DQ1-DQ7 qualifications.
 DONE 02.E synthesis evidence extraction assignment R1 issued; plan R65.
      Tertalis/Tertalis integration review/assignment commit:
      fa7bfbb25b36abcb475d64aa83448a7a0b540174
-DONE 02.E E3 checkpoint (R36 / plan R72), 14/31 files, 22462 lines.
-     Tertalis/Tertalis integration evidence commit:
-     bb3f5ff9109be8005c66e03c977cd75ca7d2a847
-NOW  02.E partial; E1-E3 mapped; CI-253 highest.
-NEXT Investigator begins alternatives/Architectural-Alternative-1,
-     00-comparison-basis.txt line 1, then E4-E6 reconciliation;
+DONE 02.E E4 first-family checkpoint (R37 / plan R73), 20/31 files,
+     25487 lines. Tertalis/Tertalis integration evidence commit:
+     1a8ae79cf3a1734cf7cedad9d83f4d0884ef174c
+NOW  02.E partial; E1-E3 and D1 mapped; CI-253 highest.
+NEXT Investigator begins alternatives/Architectural-Alternative-2,
+     01-architectural-comparison.txt line 1, then E4-E6 reconciliation;
      coordinator reviews before 02.F issuance. Stage 02 incomplete.
      No architecture adoption, runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
@@ -230,7 +230,7 @@ Completed 02.C: assignments/02C-modularity-stress-extraction.txt
 Completed 02.D: assignments/02D-modularity-free-design-extraction.txt
      reviews/02D-coordinator-review.txt (R1, accepted with qualifications)
 Current assignment: assignments/02E-synthesis-evidence-extraction.txt
-Stage 02 output: 03-scenario-extraction.txt (R36, E3 complete)
+Stage 02 output: 03-scenario-extraction.txt (R37, E4 partial)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
