@@ -161,8 +161,13 @@ DONE 02.C coordinator review R1: accepted with CQ1-CQ7 qualifications.
 DONE 02.D free-design/final-assessment assignment R1 issued; plan R55.
      Tertalis/Tertalis integration review/assignment commit:
      c5572ac8db96377da2402925621999512662ff43
-NOW  02.D awaiting fresh owner-designated Chat investigator start.
-NEXT Investigator reconstructs context and extracts ten frozen sources;
+DONE 02.D preparation recorded (scenario R21 / plan R56).
+     Ten frozen blobs and 29389 split lines verified; no extraction.
+     Tertalis/Tertalis integration evidence commit:
+     1f152f877baf37504d29edc0df5e2ac905ea6e2e
+NOW  02.D start barrier INCOMPLETE; no new CI or coverage claimed.
+NEXT Investigator completes prerequisite reading per scenario 53.02,
+     then extracts ten frozen sources;
      coordinator reviews before 02.E issuance. Stage 02 incomplete.
      No architecture adoption, runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
@@ -182,7 +187,7 @@ Completed 02.B: assignments/02B-modularity-core-extension-extraction.txt
 Completed 02.C: assignments/02C-modularity-stress-extraction.txt
      reviews/02C-coordinator-review.txt (R1, accepted with qualifications)
 Current assignment: assignments/02D-modularity-free-design-extraction.txt
-Stage 02 output: 03-scenario-extraction.txt (R20, 02.C reviewed)
+Stage 02 output: 03-scenario-extraction.txt (R21, preparation only)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
