@@ -123,6 +123,7 @@ DONE 02.B start barrier complete; plan R40, scenario R7.
 DONE AC pair first pass; plan R41, scenario R8, CI-246 provisional.
 DONE NC pair first pass; plan R42, scenario R9. CI-246 remains highest.
 DONE OH pair first pass; plan R43, scenario R10. CI-246 unchanged.
+DONE ON pair first pass; plan R44, scenario R11. CI-246 unchanged.
 DONE 02.B investigator audit; plan R46, scenario R13. CI-241..246.
      12/12 primary files, 33010/33010 split lines; prior evidence intact.
      Tertalis/Tertalis integration evidence commit:
@@ -144,7 +145,7 @@ Historical repair ledger: 02-checkpoint-extraction.txt R13, section 17
 Completed 02.A: assignments/02A-processing-orchestration-extraction.txt
      reviews/02A-coordinator-review.txt (R1, accepted with qualifications)
 Current assignment: assignments/02B-modularity-core-extension-extraction.txt
-Stage 02 output: 03-scenario-extraction.txt (R6, 02.A complete)
+Stage 02 output: 03-scenario-extraction.txt (R13, 02.B submitted)
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
      design/working/contract-inventory-01/02-checkpoint-extraction.txt
