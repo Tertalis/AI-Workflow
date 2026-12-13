@@ -1,0 +1,74 @@
+FILE-BACKED COORDINATION RELOCATION — CUTOVER RUNBOOK
+====================================================
+Status: PREPARED; NOT ACTIVATED.
+This document does not grant permission to begin a write pause or activate
+the destination. The existing operational authority remains
+Tertalis/Tertalis @ integration until the explicit transition below.
+
+Verified source baseline:
+  Tertalis/Tertalis integration 85377314e115f8b162ce357161ad9ee8b5d09811
+  ai-workflow tree fba31ea79e85f4f54950e37e1cd7788b2fa40461
+  410 tracked files.
+Verified exact destination copy: 0a48c30eb9ddea128de9140aece6d62aa76a706b.
+Routing preparation: 923be356df53ef87c270492641e7486bf133530f.
+Preparation edits are restricted to index, protocol and coordination STATE.
+No task, ownership, mail disposition or platform adoption is implied.
+
+BEFORE CUTOVER
+--------------
+1. User establishes a short shared coordination-write pause and ensures
+   participating writers know about it. Ordinary source work may continue
+   where it does not require coordination writes or bypass existing barriers.
+   Do not assume a GitHub commit notifies an already running conversation.
+   If a writer cannot acknowledge or be safely stopped, defer cutover.
+2. Re-read both remote heads and compare the old canonical subtree with
+   the verified source baseline. If changed, reconcile every added, removed
+   and modified path, preserving new mail, archive moves and STATE changes.
+   Apply preparation edits to current source versions, not vice versa.
+   Verify all remaining paths and modes against the final source tree.
+3. Prepare the destination activation commit: remove preparation banners,
+   establish current routing and precedence in index/protocol/STATE, and
+   distinguish file-backed relocation from future GitHub-native replacement.
+   Include durable source and destination provenance and activation evidence.
+4. Prepare the old source retirement commit: replace live index and protocol
+   with explicit redirects and mark other retained operational records
+   historical/read-only. Preserve original material in Git ancestry;
+   no bulk deletion without separate authorization. Update root AGENTS.md
+   with the new canonical links; preserve platform-local instructions.
+   Prepare all five application AGENTS.md and routing-stub changes separately.
+   Preserve references to platform source, design and accepted SHA.
+   Do not alter private repository visibility or copy private data.
+
+TRANSITION WHILE WRITES ARE PAUSED
+----------------------------------
+5. Publish old-source retirement/redirect first, explicitly stating that
+   operational writes remain paused until destination activation is verified.
+   Use fresh head checks and non-force fast-forward updates; if a race or
+   unexpected change occurs, stop and reconcile. No dual live authority.
+6. Publish the destination activation commit, verify both heads and markers.
+   There may be a short interval with no writable mailbox; this is intended.
+   If interrupted, maintain the pause and resume from verified commits,
+   rather than independently reopening either mailbox.
+7. Update all six participating repository entrypoints (platform entrypoint
+   may already be included in step 5). Verify exact changes and preserved
+   platform/application source trees. Old entrypoints must still reach a
+   clear redirect. Do not treat outdated main branches or cached instructions
+   as current authority.
+8. Verify current index/protocol, representative inbox reads, state and
+   handoff discovery, and an explicitly authorized relocation-verification
+   write in the destination. Verify that old location is retired and
+   reconcile any unexpected old-location writes before resuming.
+9. User releases the coordination-write pause after verification. Announce
+   the single canonical location and exact commits. No implementation
+   assignment or ownership change follows automatically.
+10. Record remaining limitations and any failed verification. Do not begin
+    the Implementer issue experiment as part of this relocation.
+
+If the transition fails before activation, keep writes paused until the
+user approves either completion or restoration of the old authority.
+After activation, any rollback is itself a coordinated transfer requiring
+preservation of intervening destination writes.
+
+No GitHub Projects, Actions, runtime tests or platform source adoption
+are necessary for this infrastructure-only relocation. Runtime compatibility
+is not established by this procedure.

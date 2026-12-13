@@ -2,10 +2,11 @@ TERTALIS SHARED COORDINATION SYSTEM — CURRENT STATE
 ==================================================
 Updated: 2026-11-27
 RELOCATION PREPARATION — NOT ACTIVE AUTHORITY
-Until the explicit cutover is published at Tertalis/Tertalis@integration,
-this copy is NOT an operational mailbox. Continue all operational reads and
-writes at the old canonical location. The routing below describes the intended
-post-cutover arrangement. No assignment, ownership or platform adoption changes.
+This copy is NOT an operational mailbox. The old canonical location remains
+Tertalis/Tertalis@integration until the explicit cutover procedure completes.
+During an announced cutover write pause, do not write to either location.
+The routing below describes the intended post-cutover arrangement.
+No assignment, ownership or platform adoption changes.
 
 
 Workstream/system ID: coordination
@@ -44,7 +45,9 @@ The file-based inbox/mail, workstream state, assignments, acceptance
 evidence and registry remain AUTHORITATIVE. GitHub-native coordination
 features may be developed as a SECONDARY, incomplete mirror until a
 separately verified, user-approved cutover. Preserve canonical files
-until then; no cutover has occurred.
+until then; no GitHub-native replacement has been accepted.
+The separate file-backed repository relocation does not replace these mechanisms.
+Preparation and activation procedure: relocation-cutover.txt.
 
 All assistants, designers, implementers, integrators and coordinators
 must read the current canonical ai-workflow and follow its ownership,

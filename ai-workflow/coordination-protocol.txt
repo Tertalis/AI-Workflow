@@ -2,10 +2,25 @@ TERTALIS COORDINATION PROTOCOL
 ============================
 
 RELOCATION PREPARATION — NOT ACTIVE AUTHORITY
-Until the explicit cutover is published at Tertalis/Tertalis@integration,
-this copy is NOT an operational mailbox. Continue all operational reads and
-writes at the old canonical location. The routing below describes the intended
-post-cutover arrangement. No assignment, ownership or platform adoption changes.
+This copy is NOT an operational mailbox. The old canonical location remains
+Tertalis/Tertalis@integration until the explicit cutover procedure completes.
+During an announced cutover write pause, do not write to either location.
+The routing below describes the intended post-cutover arrangement.
+No assignment, ownership or platform adoption changes.
+
+ROUTING PRECEDENCE AFTER ACTIVATION
+-----------------------------------
+Once the relocation is activated, the current canonical index and protocol
+at Tertalis/AI-Workflow integration govern coordination routing. Older routing
+instructions in STATE, HANDOFF, assignments, mail, knowledge, historical
+checkpoints and repository-local copies do not override this location.
+Interpret references according to their purpose: historical evidence and
+platform source/design references retain their original repository and ref;
+operational shared coordination reads/writes use the current canonical ref.
+This rule changes routing only, not task authorization, ownership, acceptance
+status, platform baseline, or the substantive meaning of existing records.
+If routing or activation is ambiguous, stop affected coordination writes and
+report the discrepancy rather than selecting a mailbox by inference.
 
 
 01. PURPOSE
