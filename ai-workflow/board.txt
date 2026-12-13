@@ -218,8 +218,10 @@ DONE 02.F preparatory review R1 / plan R78; 63 frozen identities match.
 DONE 02.F preparation R2 / plan R79; all 119795 split lines counted.
      Tertalis/Tertalis integration evidence commit:
      b91145f8d180d043912e34c72aef77d3036ed636
-NOW  02.F start barrier INCOMPLETE; R40 lines 1-4605 read.
-NEXT Continue R40 at 4606, remaining R13 context, then F1-F6.
+DONE 02.F review R3 / plan R80 preparation evidence verified.
+     Tertalis integration ea979a3e6b80f7422dc91275154db5c345595d47
+NOW  02.F start barrier INCOMPLETE; R40 lines 1-13869 read.
+NEXT Continue R40 at 13870, relevant R13 context, then F1-F6.
      Stage 02 incomplete; no Stage 03 or architecture adoption.
      No runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
@@ -245,7 +247,7 @@ Completed 02.E: assignments/02E-synthesis-evidence-extraction.txt
 Current assignment: assignments/02F-comprehensive-review.txt
 Stage 02 output: 03-scenario-extraction.txt (R40, 02.E reviewed)
 Independent review output: reviews/02F-independent-review.txt
-     (R2, preparation only)
+     (R3, preparation only)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
