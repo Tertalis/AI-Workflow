@@ -133,10 +133,14 @@ DONE 02.B coordinator review R1: accepted with BQ1-BQ7 qualifications.
 DONE 02.C stress extraction assignment R1 issued; plan R47.
      Tertalis/Tertalis integration review/assignment commit:
      ae4770cb9feb19e2fcd68db1552625a62fb07f05
-NOW  02.C awaiting owner-designated investigator start.
-NEXT Investigator reads assigned stress sources; coordinator reviews
-     before 02.D issuance. Stage 02 remains incomplete.
-     No architecture adoption, runtime changes or tests.
+DONE 02.C investigator start and stress task map (scenario R14, plan R48).
+     ST 1-559 read and mapped. Five frozen blobs verified.
+     Tertalis/Tertalis integration evidence commit:
+     186bb3c18bdc1dd5c5693384469973dd44c9cecd
+NOW  02.C partial, independent extraction investigator. CI-246 highest.
+NEXT Investigator reads AS 1-4005 and checks actual AC1/AC2 contracts.
+     Other three stress submissions and semantic audit follow.
+     Coordinator review follows delivery. Stage 02 remains incomplete.
 Reviews (relative to design/working/contract-inventory-01/):
      reviews/01B-coordinator-review.txt
      reviews/01C-coordinator-review.txt
@@ -152,7 +156,7 @@ Completed 02.A: assignments/02A-processing-orchestration-extraction.txt
 Completed 02.B: assignments/02B-modularity-core-extension-extraction.txt
      reviews/02B-coordinator-review.txt (R1, accepted with qualifications)
 Current assignment: assignments/02C-modularity-stress-extraction.txt
-Stage 02 output: 03-scenario-extraction.txt (R13, 02.B reviewed)
+Stage 02 output: 03-scenario-extraction.txt (R14, 02.C partial)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
