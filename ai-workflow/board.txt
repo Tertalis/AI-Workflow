@@ -185,8 +185,12 @@ DONE 02.D NewHigh pair mapped (R26 / plan R61).
      17348/29389 primary split lines; CI-249..251 provisional.
      Tertalis/Tertalis integration evidence commit:
      3768512f8216c3caa89d35059aefbb13ad6c2c62
-NOW  02.D partial extraction; four lineage submissions remain.
-NEXT HP/HF, XP/XF and final audit;
+DONE 02.D Opus55High pair mapped (R27 / plan R62).
+     21725/29389 primary split lines; CI-249..252 provisional.
+     Tertalis/Tertalis integration evidence commit:
+     12736fad06b9f146da9e183951f782eeff0e3900
+NOW  02.D partial extraction; two lineage submissions remain.
+NEXT XP/XF and final audit;
      coordinator reviews before 02.E issuance. Stage 02 incomplete.
      No architecture adoption, runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
@@ -206,7 +210,7 @@ Completed 02.B: assignments/02B-modularity-core-extension-extraction.txt
 Completed 02.C: assignments/02C-modularity-stress-extraction.txt
      reviews/02C-coordinator-review.txt (R1, accepted with qualifications)
 Current assignment: assignments/02D-modularity-free-design-extraction.txt
-Stage 02 output: 03-scenario-extraction.txt (R26, NewHigh pair mapped)
+Stage 02 output: 03-scenario-extraction.txt (R27, Opus55High pair mapped)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
