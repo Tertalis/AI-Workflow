@@ -249,8 +249,10 @@ DONE 02.F review R22 / plan R99; E3a SI/CF complete.
      Tertalis integration fffdd0026222878f99a11ae850afa39befdf8ded
 DONE 02.F review R23 / plan R100; E1-E3 complete.
      Tertalis integration c0e5cd5e83315711eef5fcecb69f15cd4fe6cea0
-NOW  02.F F5 in progress; 46/63 sources, 30/30 provisional dispositions.
-NEXT E4 D1 comparison basis line 1, then remaining E4/E5/F6.
+DONE 02.F review R24 / plan R101; E4 complete; NB-01 count correction.
+     Tertalis integration a09c8a03c0f805e84445857e9fe01b86dea921e4
+NOW  02.F F5 in progress; 55/63 sources, 30/30 provisional dispositions.
+NEXT E5 CE00 line 1, remaining CE/AT and F6.
      Stage 02 incomplete; no Stage 03 or architecture adoption.
      No runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
