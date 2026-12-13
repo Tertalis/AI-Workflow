@@ -1,6 +1,13 @@
 TERTALIS COORDINATION PROTOCOL
 ============================
 
+RELOCATION PREPARATION — NOT ACTIVE AUTHORITY
+Until the explicit cutover is published at Tertalis/Tertalis@integration,
+this copy is NOT an operational mailbox. Continue all operational reads and
+writes at the old canonical location. The routing below describes the intended
+post-cutover arrangement. No assignment, ownership or platform adoption changes.
+
+
 01. PURPOSE
 -----------
 
@@ -21,9 +28,10 @@ messages, ownership, and continuation point.
 
 02.01. The single canonical coordination repository and ref are:
 
-    Tertalis/Tertalis
+    Tertalis/AI-Workflow
     integration
 
+Tertalis/Tertalis integration is the former coordination location after cutover.
 The former EnterTheNameHere/Turnix actant-integration ref is a historical
 pre-migration coordination location. Do not use it for new operational reads
 or writes. All current coordination operations explicitly target the canonical
@@ -39,9 +47,8 @@ its integration branch, or its default branch. Every participating repository
 has its own integration development branch; this does NOT make those branches
 separate live coordination authorities.
 
-02.04. Using Tertalis/Tertalis integration as the coordination location does
-not make the platform implementation team the semantic owner of all
-coordination material. Ownership is declared per workstream/document/message.
+02.04. Using Tertalis/AI-Workflow integration separates shared workflow infrastructure
+from the platform implementation repository. Ownership is declared per workstream/document/message.
 
 02.05. The participating repositories currently include Tertalis/Tertalis,
 Tertalis/Tertalis-Completion, Tertalis/Tertalis-Experiment-Runner,
@@ -59,11 +66,11 @@ are discovery entrypoints, not alternative copies of canonical operational
 authority. Their repository-specific content may describe their own repository,
 its Tertalis dependency, and how to reach this canonical coordination ref.
 
-02.07. Only Tertalis/Tertalis integration stores active cross-repository
+02.07. Only Tertalis/AI-Workflow integration stores active cross-repository
 communication, inbox, state, workstream registry and routing. Application
 repositories MUST NOT carry operational inbox/mail copies or discover other
 applications through locally copied registries. To locate another application,
-read the canonical Tertalis registry rather than baking a sibling repository
+read the canonical AI-Workflow registry rather than baking a sibling repository
 location into application guidance.
 
 02.08. Copies of historical coordination data in imported platform snapshots
@@ -410,7 +417,7 @@ appropriate application or Integration baseline. No task requires its own branch
 12.02. Applications now have separate repositories with their own integration
 development branches. State and assignments SHOULD name the exact repository,
 branch/ref, Application commit and accepted Tertalis platform commit SHA.
-The single canonical coordination repository/ref is Tertalis/Tertalis integration
+The single canonical coordination repository/ref is Tertalis/AI-Workflow integration
 (section 02); neither an Application's integration branch nor its copied
 platform files establish a second coordination authority.
 
@@ -535,7 +542,7 @@ When a Tertalis platform change is accepted, Integration records its exact
 accepted platform SHA, changed interfaces/behavior/guarantees, relevant
 verification and limitations, and potentially affected Application
 consumers. If a consumer might need adaptation, publish an addressed
-notification to its workstream inbox on the CANONICAL Tertalis/Tertalis
+notification to its workstream inbox on the CANONICAL Tertalis/AI-Workflow
 integration ref. A compact shared knowledge record may be linked from
 multiple addressed notices; do not duplicate conflicting state. The
 notice identifies expected action or investigation, NOT automatic adoption
@@ -559,8 +566,8 @@ ranges; references here are exact Git commits only.
 In every participating Application repository's integration development
 tree, ai-workflow/index.txt is the sole tracked path under ai-workflow/.
 It is an Application-specific minimal routing entrypoint and MUST NOT be
-replaced by the canonical Tertalis index. The canonical repository
-Tertalis/Tertalis integration alone owns full ai-workflow operational
+replaced by the canonical AI-Workflow index. The canonical repository
+Tertalis/AI-Workflow integration alone owns full ai-workflow operational
 content (mail, STATE, assignments, handoffs, shared knowledge, registry
 and protocol). Application guidance is not an independent copy of these.
 Historical records persist in Git ancestry, but are not live authority.
@@ -573,7 +580,7 @@ tracked paths beginning with ai-workflow/ MUST be exactly
 check the committed target tree as well, not only a local working
 checkout. Missing local routing index or ANY additional copied
 ai-workflow path is an integration failure requiring correction BEFORE
-acceptance. Exclude the whole canonical ai-workflow/ subtree when
+acceptance. Exclude the whole platform ai-workflow/ subtree when
 copying/importing platform-owned files and preserve the existing
 Application-specific local index. Do not let a broad merge or subtree
 update reintroduce canonical operational records or overwrite the

@@ -1,6 +1,13 @@
 TERTALIS - SHARED WORK INDEX
 ==========================
 
+RELOCATION PREPARATION — NOT ACTIVE AUTHORITY
+Until the explicit cutover is published at Tertalis/Tertalis@integration,
+this copy is NOT an operational mailbox. Continue all operational reads and
+writes at the old canonical location. The routing below describes the intended
+post-cutover arrangement. No assignment, ownership or platform adoption changes.
+
+
 
 PUBLICATION UPDATE - 2026-12-03
 The user authorized commit and push. AI Buddy commit
@@ -12,10 +19,11 @@ at delivery was 2243 Python tests and 12 Node UI tests, plus Ruff
 and browser checks. Earlier local-only status describes the delivery
 checkpoints before publication. Independent review remains pending.
 
-CANONICAL COORDINATION LOCATION - USER CONFIRMED 2026-11-21
+CANONICAL COORDINATION LOCATION - RELOCATION PREPARATION
 -----------------------------------------------------------
 All new shared ai-workflow operational reads/writes target the explicit
-repository Tertalis/Tertalis, branch integration. The previous
+repository Tertalis/AI-Workflow, branch integration. The previous
+Tertalis/Tertalis integration coordination location becomes historical after cutover. The older
 EnterTheNameHere/Turnix actant-integration ref is historical.
 Every participating repository also has its own integration DEVELOPMENT
 branch, but these are not separate active ai-workflow inbox authorities.
@@ -42,7 +50,7 @@ These are WORKING REPOSITORY LOCATIONS verified by GitHub tree/branch checks,
 not formal release-version declarations or proof that the current HEAD is a
 tested accepted Application+Tertalis combination. Each repository uses main
 as its default branch. The global workstream state, mail, assignments and
-handoffs are ONLY in Tertalis/Tertalis integration; Application routing
+handoffs are ONLY in Tertalis/AI-Workflow integration; Application routing
 stubs intentionally do not duplicate sibling repository addresses.
 Historical branch/location entries below are superseded for routing
 by this registry. Do not infer task assignment, release of migration
@@ -100,10 +108,10 @@ Review newer shared changes for potential impact, but only a separately
 authorized Integrator may attempt to adopt a named platform SHA,
 adapt the Application and verify the combination before acceptance.
 Failed or unverified attempts leave the accepted baseline unchanged.
-Only Tertalis/Tertalis integration carries live shared coordination.
+Only Tertalis/AI-Workflow integration carries live shared coordination after cutover.
 Each Application's tracked ai-workflow/ tree must contain EXACTLY its
 own ai-workflow/index.txt routing stub. Platform source imports must
-exclude Tertalis's entire canonical ai-workflow/ tree and preserve the
+exclude Tertalis's entire ai-workflow/ tree (including routing stubs) and preserve the
 Application's stub. See coordination-protocol.txt sections 02 and 12.
 The following older EX-01/02 source reconciliation records are
 historical evidence, not a current source import assignment.
@@ -121,7 +129,7 @@ Application branch or import the whole Application source upstream.
 
 Canonical coordination ref
 --------------------------
-Tertalis/Tertalis integration
+Tertalis/AI-Workflow integration
 
 All shared coordination reads/writes MUST explicitly use this ref, even when the
 conversation is implementing on another branch. The coordination ref is a storage
@@ -312,7 +320,7 @@ Purpose: bounded Experiment Runner Application; EX-01 through EX-06 including
 required corrections independently accepted. Application-exclusive source/tests.
 Owner: Application implementer; Integration owns independent acceptance.
 Working repository/branch: Tertalis/Tertalis-Experiment-Runner integration.
-Coordination: Tertalis/Tertalis integration.
+Coordination: Tertalis/AI-Workflow integration.
 State/handoff: ai-workflow/state/experiment-runner.txt.
 Completed assignment: ai-workflow/assignments/experiment-runner-ex06.txt.
 EX-06 including App R1/R2 ACCEPTED2026-11-08 at
@@ -544,7 +552,7 @@ Purpose: AI Buddy application and independent Tertalis design/implementation
          pressure from a long-lived, concurrently running, event-driven AI application.
 Owner: AI Buddy thread.
 Working repository/branch: Tertalis/Tertalis-AI-Buddy integration
-Coordination: Tertalis/Tertalis integration (historical branch actant-ai-buddy)
+Coordination: Tertalis/AI-Workflow integration (historical branch actant-ai-buddy)
 Current 2026-12-03: accepted pair 9bfd07c4 / 9cb9b39e unchanged; user-authorized
   JSON5 prompts/metrics locally implemented by originating Codex assistant.
   2184 combined/161 App tests and Node UI 10 pass, zero skips; browser with
@@ -841,5 +849,5 @@ safe Git synchronization after checking coordination mail and task authority. Sh
 actant-integration; application-specific iteration remains application-owned.
 
 The canonical coordination ref is independent of those working branches. Mail/state
-routing MUST therefore specify actant-integration explicitly rather than relying on
+routing MUST therefore specify Tertalis/AI-Workflow integration explicitly rather than relying on
 the caller's currently checked-out branch.
