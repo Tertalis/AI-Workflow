@@ -237,8 +237,9 @@ DONE 02.F review R13 / plan R90; Opus55High stress analysis reviewed.
 DONE 02.F review R14 / plan R91; F3 stress source review complete.
 DONE 02.F review R15 / plan R92; FD/FA and ActualHigh pair reviewed.
 DONE 02.F review R16 / plan R93; NewHigh preferred design reviewed.
-NOW  02.F F4 partial; 27/63 sources, 26/30 provisional CI dispositions.
-NEXT ChatGPTNewHigh final assessment line 1, then HP/HF/XP/XF.
+DONE 02.F review R17 / plan R94; NewHigh final assessment reviewed.
+NOW  02.F F4 partial; 28/63 sources, 28/30 provisional CI dispositions.
+NEXT Opus55High preferred design line 1, then HF/XP/XF.
      Stage 02 incomplete; no Stage 03 or architecture adoption.
      No runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
@@ -264,7 +265,7 @@ Completed 02.E: assignments/02E-synthesis-evidence-extraction.txt
 Current assignment: assignments/02F-comprehensive-review.txt
 Stage 02 output: 03-scenario-extraction.txt (R40, 02.E reviewed)
 Independent review output: reviews/02F-independent-review.txt
-     (R16, F4c preferred design reviewed; partial)
+     (R17, F4c pair reviewed; partial)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
