@@ -1,9 +1,9 @@
 FILE-BACKED COORDINATION RELOCATION — CUTOVER RUNBOOK
 ====================================================
-Status: PREPARED; NOT ACTIVATED.
-This document does not grant permission to begin a write pause or activate
-the destination. The existing operational authority remains
-Tertalis/Tertalis @ integration until the explicit transition below.
+Status: EXECUTED; authority transferred, verification recorded, user release pending.
+This is the historical procedure for the completed transition, not a current
+routing instruction. Current authority is Tertalis/AI-Workflow @ integration.
+Evidence: ai-workflow/knowledge/coordination-relocation-2026-12-13.txt.
 
 Verified source baseline:
   Tertalis/Tertalis integration 85377314e115f8b162ce357161ad9ee8b5d09811

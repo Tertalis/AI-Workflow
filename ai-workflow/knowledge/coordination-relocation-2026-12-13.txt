@@ -1,0 +1,66 @@
+FILE-BACKED COORDINATION RELOCATION — VERIFICATION RECORD
+=======================================================
+Date: 2026-12-13
+Status: authority transferred; operational verification recorded;
+ordinary coordination writes remain paused pending user release.
+
+Canonical location: Tertalis/AI-Workflow @ integration, ai-workflow/.
+Former Tertalis/Tertalis location is retired for operational use.
+No change to implementation authorization, ownership, platform baselines,
+application compatibility, or GitHub-native registry status is implied.
+
+PROVENANCE
+----------
+Initial exact copy: 0a48c30eb9ddea128de9140aece6d62aa76a706b.
+Final source: Tertalis/Tertalis@55c9398f583e4346c2feff367644dcdacfd70102.
+Final source subtree: e4094141d0a5611a2733331b8c75d06333a77f12.
+Final board blob: 3581cc1d968cb4d37c23a5c305b730ada9219e06.
+Old authority retired: 115470d76fd0bd8827c181fc45d8f7f7ab72bb9d.
+Destination activation: 0497248650fe296cc68694ad97f7688145ffa098.
+Old retirement published before destination activation with fresh head checks.
+No force pushes. No source or runtime implementation changes.
+
+VERIFIED DEVELOPMENT ENTRYPOINTS
+--------------------------------
+Tertalis: 115470d76fd0bd8827c181fc45d8f7f7ab72bb9d
+Completion: b0839aa5eb56db181182fa5beacf30832002829d
+Experiment Runner: e437b5d6797572c804e5e5a317abf377b1df7d59
+AI Buddy: 93d8dd433e48db6c4671734d7f3dc955e3020eba
+Materialization Test: 549071705e9219584e42fe040c8d7c6a82123d85
+Personal participating application: routing change verified in its own repository.
+
+VERIFIED DEFAULT-BRANCH DISCOVERY
+---------------------------------
+All seven routing-only PRs merged by user; published AGENTS.md read back.
+Each points to AI-Workflow integration and expressly prohibits modifying main
+without explicit user authorization. No obsolete actant-integration references
+remain in these entrypoints. Main remains distinct from development integration.
+Tertalis main: 92d77be98556587c69f1586308add459874c3bf8
+Completion main: 4560f977e9d52884a79d14ec47ffaa3ddc38668e
+Experiment Runner main: 31fdce233e34935ab251475300b34c284ab8cf3f
+AI Buddy main: 1154bc9e62a6f41f363e34db42f01a2213657874
+Materialization Test main: cb28fe95d20429f0c25bc90af8fe2e2c0c3d9bb5
+AI-Workflow main: e5f780874de687c3673f0fed81f9715617738f69
+Personal participating application's main routing PR also verified.
+No private repository contents copied into this record.
+
+OPERATIONAL VERIFICATION
+------------------------
+Complete untruncated source/destination tree comparison: 410 files each.
+407 exact blob and mode matches. Only index, protocol and coordination STATE
+intentionally differ. No missing or unexpected paths. Final board preserved.
+Representative inbox files read at canonical ref and matched exact source
+blob hashes; STATE, recovery handoff and message template readable.
+Old ref remains at retirement commit; index explicitly redirects and forbids
+operational writes. This record serves as the scoped verification write;
+its published contents and commit must be independently read back.
+No synthetic assignment or inbox message introduced.
+
+LIMITATIONS AND NEXT ACTION
+---------------------------
+Cooperative routing, not enforced access control. Stale cached instructions
+and old branches can still cause misdirected writes; agents must refresh
+canonical discovery and report discrepancies. Historical source records
+remain in old trees, explicitly nonauthoritative; no bulk cleanup authorized.
+No runtime tests, no application adoption, no registry experiment initiated.
+User release of the coordination-write pause remains required.
