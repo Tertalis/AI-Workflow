@@ -1,16 +1,15 @@
 TERTALIS COORDINATION PROTOCOL
 ============================
 
-RELOCATION PREPARATION — NOT ACTIVE AUTHORITY
-This copy is NOT an operational mailbox. The old canonical location remains
-Tertalis/Tertalis@integration until the explicit cutover procedure completes.
-During an announced cutover write pause, do not write to either location.
-The routing below describes the intended post-cutover arrangement.
+FILE-BACKED COORDINATION RELOCATION — 2026-12-13
+Canonical authority: Tertalis/AI-Workflow integration.
+Operational writes remain paused until user releases the verified cutover.
+Source baseline: Tertalis/Tertalis@55c9398f583e4346c2feff367644dcdacfd70102.
 No assignment, ownership or platform adoption changes.
 
 ROUTING PRECEDENCE AFTER ACTIVATION
 -----------------------------------
-Once the relocation is activated, the current canonical index and protocol
+The current canonical index and protocol
 at Tertalis/AI-Workflow integration govern coordination routing. Older routing
 instructions in STATE, HANDOFF, assignments, mail, knowledge, historical
 checkpoints and repository-local copies do not override this location.

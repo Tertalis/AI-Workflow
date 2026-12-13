@@ -1,11 +1,10 @@
 TERTALIS SHARED COORDINATION SYSTEM — CURRENT STATE
 ==================================================
-Updated: 2026-11-27
-RELOCATION PREPARATION — NOT ACTIVE AUTHORITY
-This copy is NOT an operational mailbox. The old canonical location remains
-Tertalis/Tertalis@integration until the explicit cutover procedure completes.
-During an announced cutover write pause, do not write to either location.
-The routing below describes the intended post-cutover arrangement.
+Updated: 2026-12-13
+FILE-BACKED COORDINATION RELOCATION — 2026-12-13
+Canonical authority: Tertalis/AI-Workflow integration.
+Operational writes remain paused until user releases the verified cutover.
+Source baseline: Tertalis/Tertalis@55c9398f583e4346c2feff367644dcdacfd70102.
 No assignment, ownership or platform adoption changes.
 
 
@@ -15,7 +14,7 @@ Owner: shared cooperative ai-workflow protocol; ownership of each
 
 AUTHORITATIVE LOCATION
 ----------------------
-Repository: Tertalis/AI-Workflow (intended after explicit cutover)
+Repository: Tertalis/AI-Workflow
 Branch: integration
 Index: ai-workflow/index.txt
 Protocol: ai-workflow/coordination-protocol.txt
@@ -23,7 +22,7 @@ Mail template: ai-workflow/mail/message-template.txt
 Board projection: ai-workflow/board.txt
 Recovery handoff: ai-workflow/handoff/tertalis-coordination-thread.txt
 
-After explicit cutover, this repository/ref is the SINGLE authoritative file-backed
+This repository/ref is the SINGLE authoritative file-backed
 coordination location for participating Tertalis platform and
 Application repositories, including personal repositories. The
 legacy EnterTheNameHere/Turnix actant-integration ref is historical.

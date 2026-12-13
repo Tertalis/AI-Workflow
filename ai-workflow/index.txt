@@ -1,16 +1,15 @@
 TERTALIS - SHARED WORK INDEX
 ==========================
 
-RELOCATION PREPARATION — NOT ACTIVE AUTHORITY
-This copy is NOT an operational mailbox. The old canonical location remains
-Tertalis/Tertalis@integration until the explicit cutover procedure completes.
-During an announced cutover write pause, do not write to either location.
-The routing below describes the intended post-cutover arrangement.
+FILE-BACKED COORDINATION RELOCATION — 2026-12-13
+Canonical authority: Tertalis/AI-Workflow integration.
+Operational writes remain paused until user releases the verified cutover.
+Source baseline: Tertalis/Tertalis@55c9398f583e4346c2feff367644dcdacfd70102.
 No assignment, ownership or platform adoption changes.
 
 ROUTING PRECEDENCE AFTER ACTIVATION
 -----------------------------------
-Once the relocation is activated, the current canonical index and protocol
+The current canonical index and protocol
 at Tertalis/AI-Workflow integration govern coordination routing. Older routing
 instructions in STATE, HANDOFF, assignments, mail, knowledge, historical
 checkpoints and repository-local copies do not override this location.
@@ -34,7 +33,7 @@ at delivery was 2243 Python tests and 12 Node UI tests, plus Ruff
 and browser checks. Earlier local-only status describes the delivery
 checkpoints before publication. Independent review remains pending.
 
-CANONICAL COORDINATION LOCATION - RELOCATION PREPARATION
+CANONICAL COORDINATION LOCATION - 2026-12-13
 -----------------------------------------------------------
 All new shared ai-workflow operational reads/writes target the explicit
 repository Tertalis/AI-Workflow, branch integration. The previous
@@ -123,7 +122,7 @@ Review newer shared changes for potential impact, but only a separately
 authorized Integrator may attempt to adopt a named platform SHA,
 adapt the Application and verify the combination before acceptance.
 Failed or unverified attempts leave the accepted baseline unchanged.
-Only Tertalis/AI-Workflow integration carries live shared coordination after cutover.
+Only Tertalis/AI-Workflow integration carries live shared coordination.
 Each Application's tracked ai-workflow/ tree must contain EXACTLY its
 own ai-workflow/index.txt routing stub. Platform source imports must
 exclude Tertalis's entire ai-workflow/ tree (including routing stubs) and preserve the
