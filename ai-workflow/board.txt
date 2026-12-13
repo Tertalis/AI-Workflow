@@ -230,8 +230,9 @@ DONE 02.F review R7 / plan R84; ActualHigh core/extension reviewed.
      Tertalis integration 6f6c5d0878ef78591927bdefb230fb4a31b7d628
 DONE 02.F review R8 / plan R85; NewHigh core/extension reviewed.
 DONE 02.F review R9 / plan R86; Opus55High core/extension reviewed.
-NOW  02.F F2 partial; 15/63 sources, 17/30 provisional CI dispositions.
-NEXT Opus55NewExtra core line 1, extension, then final F2 audit.
+DONE 02.F review R10 / plan R87; NewExtra pair and final F2 audit.
+NOW  02.F F2 complete; 17/63 sources, 23/30 provisional CI dispositions.
+NEXT F3 common 04-stress-tasks.txt line 1, then four stress analyses.
      Stage 02 incomplete; no Stage 03 or architecture adoption.
      No runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
@@ -257,7 +258,7 @@ Completed 02.E: assignments/02E-synthesis-evidence-extraction.txt
 Current assignment: assignments/02F-comprehensive-review.txt
 Stage 02 output: 03-scenario-extraction.txt (R40, 02.E reviewed)
 Independent review output: reviews/02F-independent-review.txt
-     (R9, F2d reviewed; partial)
+     (R10, F2 reviewed; partial)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
