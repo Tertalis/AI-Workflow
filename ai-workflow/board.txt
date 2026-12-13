@@ -212,10 +212,12 @@ DONE 02.E coordinator review R1: accepted with EQ1-EQ7 qualifications.
 DONE 02.F comprehensive independent review R1 issued; plan R77.
      Tertalis/Tertalis integration review/assignment commit:
      fa94c72488e0e9bcb3e17e45634ad0827f324b55
-NOW  02.F awaiting fresh owner-designated independent reviewer start.
-NEXT Reviewer independently assesses all 63 sources and 30 scenario
-     candidates, relevant prior records and coordinator qualifications.
-     Stage 02 incomplete until closure review; no Stage 03.
+DONE 02.F preparatory review R1 / plan R78; 63 frozen identities match.
+     Tertalis/Tertalis integration evidence commit:
+     3acac505f88471444859dc8e230a96e0b2bc523a
+NOW  02.F start barrier INCOMPLETE; no substantive review yet.
+NEXT Finish F0 baseline reading per review R1, then F1-F6 independent
+     source and candidate review. Stage 02 incomplete; no Stage 03.
      No architecture adoption, runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
      reviews/01B-coordinator-review.txt
@@ -239,7 +241,8 @@ Completed 02.E: assignments/02E-synthesis-evidence-extraction.txt
      reviews/02E-coordinator-review.txt (R1, accepted with qualifications)
 Current assignment: assignments/02F-comprehensive-review.txt
 Stage 02 output: 03-scenario-extraction.txt (R40, 02.E reviewed)
-Independent review output: reviews/02F-independent-review.txt (pending)
+Independent review output: reviews/02F-independent-review.txt
+     (R1, preparation only)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
