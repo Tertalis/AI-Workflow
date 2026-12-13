@@ -2,7 +2,7 @@ FILE-BACKED COORDINATION RELOCATION — VERIFICATION RECORD
 =======================================================
 Date: 2026-12-13
 Status: authority transferred; operational verification recorded;
-ordinary coordination writes remain paused pending user release.
+ordinary coordination writes resumed by explicit user authorization.
 
 Canonical location: Tertalis/AI-Workflow @ integration, ai-workflow/.
 Former Tertalis/Tertalis location is retired for operational use.
@@ -63,4 +63,23 @@ and old branches can still cause misdirected writes; agents must refresh
 canonical discovery and report discrepancies. Historical source records
 remain in old trees, explicitly nonauthoritative; no bulk cleanup authorized.
 No runtime tests, no application adoption, no registry experiment initiated.
-User release of the coordination-write pause remains required.
+User released the coordination-write pause after cleanup verification.
+
+CLOSURE AND CLEANUP — 2026-12-13
+--------------------------------
+User authorized resumption of ordinary coordination after verified relocation
+and cleanup. The coordination-write pause is released. Normal start/resume,
+ownership, admission and finish barriers continue without modification.
+The sole canonical operational location is Tertalis/AI-Workflow@integration.
+All six participating repositories' main and integration trees were verified.
+2,283 retired file copies were removed in forward commits; no Git history
+was rewritten. Tertalis integration cleanup: 7dfe5e19b9e607d67cb3ba6afddfe9fabfb7358f.
+Main cleanup merges: Tertalis 450289f; Completion 3afa9f9; Experiment Runner
+c559aa5; AI Buddy 4524a32; Materialization Test fdefefb; personal participating
+application verified in its own repository. Each main retains two routing stubs;
+Tertalis integration retains two, each application integration retains one.
+No code, design, tests or setup changed in cleanup. All historical records remain
+in ancestry. AI-Workflow held 411 files before closure, including the verified
+relocation record at f37236bbe65d4be87893df7d66b3795c64b01854.
+Relocation is CLOSED. The Implementer issue-registry experiment is separate
+and has not begun. No task assignment or ownership release is implied.

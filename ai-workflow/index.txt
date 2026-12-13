@@ -3,11 +3,12 @@ TERTALIS - SHARED WORK INDEX
 
 FILE-BACKED COORDINATION RELOCATION — 2026-12-13
 Canonical authority: Tertalis/AI-Workflow integration.
-Operational writes remain paused until user releases the verified cutover.
+Relocation verified and closed; user released the coordination-write pause.
+Ordinary coordination resumes under the existing protocol.
 Source baseline: Tertalis/Tertalis@55c9398f583e4346c2feff367644dcdacfd70102.
 No assignment, ownership or platform adoption changes.
 
-ROUTING PRECEDENCE AFTER ACTIVATION
+CURRENT ROUTING PRECEDENCE
 -----------------------------------
 The current canonical index and protocol
 at Tertalis/AI-Workflow integration govern coordination routing. Older routing
@@ -37,7 +38,7 @@ CANONICAL COORDINATION LOCATION - 2026-12-13
 -----------------------------------------------------------
 All new shared ai-workflow operational reads/writes target the explicit
 repository Tertalis/AI-Workflow, branch integration. The previous
-Tertalis/Tertalis integration coordination location becomes historical after cutover. The older
+Tertalis/Tertalis integration coordination location is historical. The older
 EnterTheNameHere/Turnix actant-integration ref is historical.
 Every participating repository also has its own integration DEVELOPMENT
 branch, but these are not separate active ai-workflow inbox authorities.

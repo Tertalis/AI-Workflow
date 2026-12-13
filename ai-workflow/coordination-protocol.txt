@@ -3,11 +3,12 @@ TERTALIS COORDINATION PROTOCOL
 
 FILE-BACKED COORDINATION RELOCATION — 2026-12-13
 Canonical authority: Tertalis/AI-Workflow integration.
-Operational writes remain paused until user releases the verified cutover.
+Relocation verified and closed; user released the coordination-write pause.
+Ordinary coordination resumes under the existing protocol.
 Source baseline: Tertalis/Tertalis@55c9398f583e4346c2feff367644dcdacfd70102.
 No assignment, ownership or platform adoption changes.
 
-ROUTING PRECEDENCE AFTER ACTIVATION
+CURRENT ROUTING PRECEDENCE
 -----------------------------------
 The current canonical index and protocol
 at Tertalis/AI-Workflow integration govern coordination routing. Older routing
@@ -45,7 +46,7 @@ messages, ownership, and continuation point.
     Tertalis/AI-Workflow
     integration
 
-Tertalis/Tertalis integration is the former coordination location after cutover.
+Tertalis/Tertalis integration is the retired coordination location.
 The former EnterTheNameHere/Turnix actant-integration ref is a historical
 pre-migration coordination location. Do not use it for new operational reads
 or writes. All current coordination operations explicitly target the canonical

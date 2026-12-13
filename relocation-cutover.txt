@@ -1,6 +1,6 @@
 FILE-BACKED COORDINATION RELOCATION — CUTOVER RUNBOOK
 ====================================================
-Status: EXECUTED; authority transferred, verification recorded, user release pending.
+Status: CLOSED; authority transferred, verified, cleanup complete, user release recorded.
 This is the historical procedure for the completed transition, not a current
 routing instruction. Current authority is Tertalis/AI-Workflow @ integration.
 Evidence: ai-workflow/knowledge/coordination-relocation-2026-12-13.txt.

@@ -1,7 +1,9 @@
 AI-WORKFLOW RELOCATION PREPARATION
 ==================================
 
-Status: PREPARATION ONLY. Not an operational coordination protocol.
+Status: HISTORICAL. Relocation completed and closed 2026-12-13.
+Not an operational coordination protocol.
+Closure: ai-workflow/knowledge/coordination-relocation-2026-12-13.txt.
 Approved architecture: Tertalis/AI-Workflow owns shared development
 coordination. Repository-local development instructions remain local.
 
