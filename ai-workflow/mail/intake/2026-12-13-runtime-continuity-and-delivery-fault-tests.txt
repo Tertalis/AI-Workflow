@@ -1,0 +1,147 @@
+TERTALIS COORDINATION INTAKE
+============================
+FROM
+User-directed architecture discussion, 2026-12-13
+
+TO
+UNASSIGNED
+
+SUBJECT
+Future fault-injection tests: runtime continuity, execution finalization,
+delivery recovery and multi-client consistency
+
+STATUS
+intake / future test request
+
+CONTEXT
+The owner requests preservation of real-world assistant failure scenarios as
+future Tertalis test inputs. These are user-reported observations of an external
+product, not verified internal traces or existing Tertalis defects.
+
+Observed:
+- Earlier Chat investigations terminated before starting, after initial tool
+  operations, or after approximately seven minutes. The latest incomplete run
+  explicitly reported incomplete work. Its initial explanation was an execution
+  call limit, but on questioning it could not establish evidence for that limit.
+  Other runs continued; Work and Chat are different execution environments,
+  not a controlled comparison.
+- Earlier multi-client incidents included divergent/stale conversation histories
+  and a write on a stale client changing the continuation visible on another
+  client. Actual deletion versus hidden branching is unknown.
+- Android has exhibited prolonged loading, eventual network errors in some
+  conversations, and intermittent read-only state without user action.
+- Latest incident: an investigator's finishing report ended "Awaiting
+  coordinator review." An additional message was not expected by the user.
+  Web displayed "Connection interrupted. Waiting for the complete answer";
+  reload did not resolve it. A further final message appeared on Web while
+  the warning persisted, later changing to "Message delivery timed out.
+  Please try again."
+- Android initially loaded continuously without a network error, later
+  displayed "Stopped thinking" with an expandable log containing GitHub
+  operations and trailing text "The". There was no visible final answer;
+  "The" was INSIDE the log, not a partial final answer. Normal response
+  action icons appeared, but the conversation was read-only.
+- External tool effects were reported, not independently verified here.
+  The true execution boundaries, termination causes, message identities,
+  transport behavior and existence of a separate finalizer are unknown.
+
+REQUEST / INFORMATION
+Preserve the following candidate tests for later design/implementation review.
+Use deterministic fault injection, authoritative records and independently
+observable results; do not require reproducing the external product's internals.
+
+FT-01: Distinguish operation, application and execution outcomes.
+Inject failure before dispatch, after a successful tool call, during a long
+operation, and between operations. Test model-selected incomplete finish,
+externally imposed stop and orchestrator declining continuation as distinct
+synthetic causes. Preserve completion status, actual stop cause or UNKNOWN,
+committed effects, and precise resumability. No inferred limit presented as
+observed fact. A later diagnostic inference receives authoritative evidence
+or explicitly reports its absence.
+
+FT-02: Production error isolation versus debugging breakpoints.
+Inject a recoverable fault into background memory processing while a new
+user input arrives. Test debugger-enabled suspension of the affected scope,
+and production abort/recovery/degraded modes. Independent application work
+remains responsive where safe; failed transactions cannot publish partial
+authoritative changes. Test an indispensable dependency failure separately:
+expose degraded/unavailable capability honestly, with a usable status path
+where possible. Suspended scopes must not indefinitely retain resources or
+transactions needed by unrelated work. Do not prescribe global continuation
+when integrity or safety requires suspension.
+
+FT-03: Finalization and delivery are separate outcomes.
+Inject failure after committed work but before report generation, during
+report generation, after report generation but before delivery, and after
+delivery but before acknowledgment. Also inject finalizer failure (if the
+eventual architecture has one). Verify that a complete task can have failed
+delivery, and incomplete work can have successfully delivered finalization.
+Retain recoverable outcome and report identity; recovery must not rerun
+committed work solely to regenerate or redeliver a report. A terminal report
+must not accidentally schedule more substantive work. Legitimate separate
+status reports remain distinguishable from duplicate terminal reports.
+
+FT-04: Multi-client reconnection and consistent projection.
+Connect two clients to one authoritative application. Disconnect one or both
+during streaming, then deliver duplicate, delayed, missing and out-of-order
+events, including terminal status before final content and final content
+before transport acknowledgment. Reload/reconnect and reconcile from
+authoritative committed state. Verify final report, logs, status, error
+indicators and write eligibility converge; a stale transport warning must
+not imply work is incomplete after successful reconciliation. A genuinely
+missing response remains explicitly missing/recoverable rather than being
+rendered as a successful empty answer. Diagnostic text cannot silently
+become user-facing response content. Test stale clients and branching;
+no silent loss or overwrite of an accepted continuation.
+
+FT-05: Ambiguous delivery and safe retry of side-effecting requests.
+Inject a committed external operation with lost reply/acknowledgment and
+a user retry or duplicated request. Test stable request identity, effect
+reconciliation and explicit uncertainty when external systems cannot prove
+whether an effect occurred. Avoid automatic duplicate effects; do not
+promise exactly-once behavior across arbitrary external systems. Distinguish
+retrying delivery, resuming unfinished work, and intentionally rerunning work.
+
+FT-06: Distributed continuity (candidate related scenario, not an accepted
+architecture requirement).
+Model a continuously available phone/watch Runtime and intermittent PC
+Runtime, with capability delegation via appropriate contracts. Test local
+versus remote provider selection, loss/recovery of remote capability,
+late/duplicate results, and continued local interaction where capabilities
+permit. For a memory consolidation scenario, preserve observations made
+while the PC was offline or processing older revisions; returning derived
+interpretations must not overwrite newer authoritative observations.
+Authority and compute placement may differ. No fixed server/client roles,
+transparent latency equivalence or specific replication policy assumed.
+
+For each applicable scenario, define the fault boundary, expected
+authoritative state, user-visible projection, recovery action, and evidence
+required to distinguish observed outcome from inferred cause. Include
+negative cases, not just successful retries. Map to actual accepted contracts
+when available; identify unsupported scenarios and unresolved semantics
+rather than inventing APIs or imposing implementation details.
+
+OWNERSHIP EXPECTATION
+UNKNOWN; route to the design coordinator / appropriate future test owner.
+The intake author does not assume implementation ownership.
+
+BLOCKING
+No current assignment blocked. Deferred test input; no immediate execution
+or interruption of the current Contract Inventory investigation requested.
+
+RELEVANT MATERIAL
+Tertalis/AI-Workflow integration: canonical coordination protocol and index.
+Tertalis/Tertalis integration: future platform design/test mapping.
+Source: owner discussion of 2026-12-13 and earlier user-reported client
+incidents; not external product telemetry. No Tertalis implementation
+baseline or reproduction is asserted.
+
+REPORT BACK
+When triaged, identify accepted/deferred/rejected scenarios, owning
+workstream and relevant contract/test references. Record implemented test
+evidence at exact refs only when actually executed.
+
+NOTES
+No platform design acceptance, source changes, assignment creation, test
+execution, or claim of current platform defects. The observations motivate
+tests; proposed fault mechanisms are hypotheses/test inputs only.
