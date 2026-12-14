@@ -284,11 +284,16 @@ Independent review:
   design/working/contract-inventory-01/reviews/02F-independent-review.txt
 Coordinator review:
   design/working/contract-inventory-01/reviews/02F-coordinator-review.txt
-Stage 02 output: 03-scenario-extraction.txt (R40, reviewed).
-Ready for owner-directed Stage 02 closure; no active investigator.
-NB-01 corrected total: 63 sources, 120795 split lines.
-Design records and plan R104: Tertalis/Tertalis integration,
-2ba141842a591435858cae61d66bb5641302ff86.
+Stage 02 output: 03-scenario-extraction.txt (R40, closed).
+Stage 02 closed under owner direction; NB-01 corrected total:
+63 sources, 120795 split lines. All 253 original CI retained.
+Current assignment 03.A (awaiting investigator start):
+  design/working/contract-inventory-01/assignments/
+  03A-inventory-consolidation.txt
+Stage 03 output: 04-consolidated-inventory.txt (pending).
+03.B independent review awaits separate issuance.
+Design records and plan R105: Tertalis/Tertalis integration,
+159d20125d8b9928cb4977afb54ea762d88ac6f2.
 Operational board/index: Tertalis/AI-Workflow integration.
 No change to the completed checkpoint evidence or glossary.
 Report to the principal design coordinator through the owner. Check live plan,
