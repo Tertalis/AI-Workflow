@@ -423,10 +423,13 @@ DONE 05.B independent R5 / plan R176: original prior review controls,
 DONE 05.B independent R6 / plan R177: full frozen AC/RQ/AT read;
      all T01-T21 actual prospective contracts and oracles; CI retrieval.
      14476f5b3e67f9042d4f98b84901f707a4e6b6de
+DONE 05.B independent R7 / plan R178: actual original CI-001..086
+     and selected direct M primary clauses incl M129-139/141-156.
+     d274f566cb1a6aa771e17abac306946fc36e017b
 NOW  Stage 05 OPEN; B0 baseline reading partial; no substantive review.
-NEXT Independent reviewer reads actual CI fields and relevant frozen
-     discriminators (R13 CI-002 line 241, R40 CI-224 line 547),
-     completes B0, then challenges
+NEXT Independent reviewer reads R13 CI-087 line 3644 onward, R40
+     CI-224 line 547 onward and further P/AEX/BF/scenario primary
+     discriminators; completes B0, then challenges
      all 18 implications and IQ1-IQ7; repair/re-review if needed.
      Owner separately decides closure and subsequent design direction.
      No architecture adoption, implementation, tests or intake changes.
@@ -476,7 +479,7 @@ Stage 05 output: 06-architectural-implications.txt (R9)
 Coordinator review: reviews/05A-coordinator-review.txt (R1, IQ1-IQ7)
 Current assignment:
      assignments/05B-comprehensive-review.txt (R1, reviewer designated)
-Review: reviews/05B-independent-review.txt (R6, baseline reading partial)
+Review: reviews/05B-independent-review.txt (R7, baseline reading partial)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
