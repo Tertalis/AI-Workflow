@@ -395,9 +395,13 @@ DONE Stage 04 formally CLOSED under owner direction; all eight CPF
      Plan R161; Tertalis/Tertalis integration:
      76f0e558391f859d6e8b54903c40047a453f6660
 DONE Stage 05.A architectural implications assignment R1 issued.
-NOW  Stage 05 OPEN; awaiting owner-designated investigator start.
-NEXT 05.A evidence-linked implications, conditional capabilities,
-     placement alternatives, prospective validation and open questions.
+DONE 05.A independent investigator start checkpoint R1 / plan R162.
+     Tertalis/Tertalis integration:
+     b2d171afe0f357b3aea6528d261d0a36e2d042a4
+     Issuance heads and pinned blob identities verified.
+NOW  Stage 05 OPEN; 05.A A0 PARTIAL, no substantive conclusions.
+NEXT Independent investigator: R18 line 2079 onward, R12 and
+     remaining controls; complete A0 before A1 derivation.
      Coordinator review, then separate 05.B independent review.
      No architecture adoption, implementation, tests or intake changes.
 Reviews (relative to design/working/contract-inventory-01/):
@@ -441,8 +445,8 @@ Coordinator review: reviews/04B-coordinator-review.txt (R1)
 Completed assignment: assignments/04B-targeted-re-review.txt (R1)
 Targeted review: reviews/04B-targeted-re-review.txt (R1, accepted)
 Stage 04 closed. Current assignment:
-     assignments/05A-architectural-implications.txt (R1, awaiting start)
-Stage 05 pending output: 06-architectural-implications.txt
+     assignments/05A-architectural-implications.txt (R1, A0 partial)
+Stage 05 output: 06-architectural-implications.txt (R1, start checkpoint)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
