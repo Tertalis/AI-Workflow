@@ -395,13 +395,13 @@ DONE Stage 04 formally CLOSED under owner direction; all eight CPF
      Plan R161; Tertalis/Tertalis integration:
      76f0e558391f859d6e8b54903c40047a453f6660
 DONE Stage 05.A architectural implications assignment R1 issued.
-DONE 05.A independent investigator start barrier R2 / plan R163.
+DONE 05.A applicability map R3 / plan R164; A0-A1 complete.
      Tertalis/Tertalis integration:
-     05ccb4421f742120e7e36cf26127d6699eb09fba
-     Closed R18/R12, vision, plan, effective controls and tests read.
-NOW  Stage 05 OPEN; 05.A A0 COMPLETE, no substantive conclusions.
-NEXT Independent investigator: A1 global all-CO/CA applicability map,
-     then A2 evidence-linked implication comparisons.
+     7dec2c5557b16699c819b6ec8a336ff0baa50e29
+     107 CO, 17 CA and repair supplements linked to 18 AI questions.
+NOW  Stage 05 OPEN; A2 material derivations pending.
+NEXT Independent investigator: AI-001/002 selection/material,
+     then authority, persistence, Flow and further comparisons.
      Coordinator review, then separate 05.B independent review.
      No architecture adoption, implementation, tests or intake changes.
 Reviews (relative to design/working/contract-inventory-01/):
