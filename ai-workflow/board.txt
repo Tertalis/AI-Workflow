@@ -432,9 +432,12 @@ DONE 05.B independent R8 / plan R179: B0 start barrier complete;
 DONE 05.B independent R9 / plan R180: B1 AI-001..005 assessed;
      IPF-001/002 nonblocking precision; B0 remains complete.
      5a4728f4d085c1df637148639124cb427cb18254
-NOW  Stage 05 OPEN; substantive B1 complete, B2-B5 pending.
-NEXT Independent reviewer starts AI-006 R9 line 902 through AI-010;
-     IQ1/4/5, then B3-B5 and full coverage/disposition.
+DONE 05.B independent R10 / plan R181: B2 AI-006..010 assessed;
+     IPF-003 required IQ1 comparative supplement; no mechanism chosen.
+     c23e1545917704b7d6d923dc6f90e81ab01e2a47
+NOW  Stage 05 OPEN; B1-B2 complete, B3-B5 pending.
+NEXT Independent reviewer starts AI-011 R9 line 1166 through AI-014;
+     then B4-B5 and full coverage/disposition; prior repair retained.
      Owner separately decides closure and subsequent design direction.
      No architecture adoption, implementation, tests or intake changes.
 Reviews (relative to design/working/contract-inventory-01/):
@@ -483,7 +486,7 @@ Stage 05 output: 06-architectural-implications.txt (R9)
 Coordinator review: reviews/05A-coordinator-review.txt (R1, IQ1-IQ7)
 Current assignment:
      assignments/05B-comprehensive-review.txt (R1, reviewer designated)
-Review: reviews/05B-independent-review.txt (R9, B1 complete; B2-B5 pending)
+Review: reviews/05B-independent-review.txt (R10, B2 complete; B3-B5 pending)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
