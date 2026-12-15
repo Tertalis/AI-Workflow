@@ -378,11 +378,15 @@ DONE 04.B independent final review R9 / plan R158 published.
      Tertalis/Tertalis integration:
      58c2960306939f252cb0035d676c1b8f3055e050
      B0-B4 complete; 17 cases, 107 CO, 253 CI, AQ1-AQ7 assessed.
-NOW  Stage 04 OPEN; REPAIR REQUIRED BEFORE CLOSURE.
-     Required CPF-001/002/004/005/006/007; nonblocking CPF-003/008.
-NEXT Owner/coordinator assesses findings and authorizes bounded repair
-     and targeted re-review separately; no Stage 05.
-     Stage 04 output: 05-composition-analysis.txt (R10, unchanged).
+DONE 04.B coordinator accepted all eight CPF; owner authorized repairs.
+     Composition R11 / plan R159 published; four comparative supplements,
+     source wording and coverage corrected; 17 CA, 107 CO, 253 CI retained.
+     Tertalis/Tertalis integration:
+     c7950df6640fd3bc3510bad0fba47231b1c87ce5
+DONE 04.B targeted re-review assignment R1 issued.
+NOW  Stage 04 OPEN; awaiting independent targeted re-review.
+NEXT Owner designates independent reviewer; verify eight CPF and diff.
+     Stage 04 output: 05-composition-analysis.txt (R11, repaired).
      No Stage 05, architecture adoption, runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
      reviews/01B-coordinator-review.txt
@@ -417,10 +421,13 @@ Coordinator review: reviews/03B-coordinator-review.txt (R1)
 Completed assignment: assignments/03B-targeted-re-review.txt (R1)
 Targeted review: reviews/03B-targeted-re-review.txt (R1, complete)
 Stage 03 closed. Completed assignment: assignments/04A-composition-analysis.txt
-Stage 04 output: 05-composition-analysis.txt (R10, reviewed with AQ1-AQ7)
+Stage 04 output: 05-composition-analysis.txt (R11, repaired)
 Coordinator review: reviews/04A-coordinator-review.txt (R1)
-Current assignment: assignments/04B-comprehensive-review.txt (R1)
-Current output: reviews/04B-independent-review.txt (R9, independent review complete; repair required)
+Completed assignment: assignments/04B-comprehensive-review.txt (R1)
+Independent review: reviews/04B-independent-review.txt (R9, complete)
+Coordinator review: reviews/04B-coordinator-review.txt (R1)
+Current assignment: assignments/04B-targeted-re-review.txt (R1)
+Pending output: reviews/04B-targeted-re-review.txt
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
