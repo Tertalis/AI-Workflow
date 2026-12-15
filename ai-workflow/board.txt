@@ -384,8 +384,13 @@ DONE 04.B coordinator accepted all eight CPF; owner authorized repairs.
      Tertalis/Tertalis integration:
      c7950df6640fd3bc3510bad0fba47231b1c87ce5
 DONE 04.B targeted re-review assignment R1 issued.
-NOW  Stage 04 OPEN; awaiting independent targeted re-review.
-NEXT Owner designates independent reviewer; verify eight CPF and diff.
+DONE 04.B targeted independent re-review R1 / plan R160 published.
+     Tertalis/Tertalis integration:
+     a7538157dc791905be3a05377db24dccf8ab2d3c
+     Eight CPF satisfied (six required, two nonblocking); no new blocker.
+     Recommendation: READY FOR COORDINATOR CLOSURE REVIEW.
+NOW  Stage 04 OPEN; independent targeted review complete.
+NEXT Coordinator assesses R1; owner separately decides Stage 04 closure.
      Stage 04 output: 05-composition-analysis.txt (R11, repaired).
      No Stage 05, architecture adoption, runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
@@ -426,8 +431,8 @@ Coordinator review: reviews/04A-coordinator-review.txt (R1)
 Completed assignment: assignments/04B-comprehensive-review.txt (R1)
 Independent review: reviews/04B-independent-review.txt (R9, complete)
 Coordinator review: reviews/04B-coordinator-review.txt (R1)
-Current assignment: assignments/04B-targeted-re-review.txt (R1)
-Pending output: reviews/04B-targeted-re-review.txt
+Completed assignment: assignments/04B-targeted-re-review.txt (R1)
+Targeted review: reviews/04B-targeted-re-review.txt (R1, submitted)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
