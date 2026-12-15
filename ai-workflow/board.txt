@@ -395,13 +395,13 @@ DONE Stage 04 formally CLOSED under owner direction; all eight CPF
      Plan R161; Tertalis/Tertalis integration:
      76f0e558391f859d6e8b54903c40047a453f6660
 DONE Stage 05.A architectural implications assignment R1 issued.
-DONE 05.A implications R8 / plan R169; A0-A3 complete.
+DONE 05.A implications R9 / plan R170; A0-A4 complete.
      Tertalis/Tertalis integration:
-     4388b773c1b1c19cdb3023e66655dde4cca650f1
-     Integrated placement, dependencies, T01-T21 and open questions.
-NOW  Stage 05 OPEN; independent 05.A in progress.
-NEXT A4 independent provenance, counterexample and coverage audit,
-     then explicit delivery for coordinator assessment.
+     78238e72f62dace1676b2a3447443cd736a5acb0
+     18 implications, 107 CO / 17 CA / 253 CI; T01-T21 prospective.
+NOW  Stage 05 OPEN; independent 05.A delivered, awaiting review.
+NEXT Coordinator assessment; separate owner-authorized independent
+     05.B after assessment. No operative selection or tests run.
      Coordinator review, then separate 05.B independent review.
      No architecture adoption, implementation, tests or intake changes.
 Reviews (relative to design/working/contract-inventory-01/):
