@@ -281,10 +281,14 @@ DONE 03.A preparation R4 / plan R109; checkpoint R13 complete,
      scenario R40 1-5950 read; CI-001..246 bodies read, not mapped.
      Tertalis/Tertalis integration:
      ac13b25bc6eed95193bbdd69d6aad593500579cd
+DONE 03.A preparation R5 / plan R110; both inventories complete
+     actual reading, CI-001..253 bodies read, not mapped.
+     Tertalis/Tertalis integration:
+     2c4e6c209692f4228b50a98ee8d6299a9c16448d
 NOW  03.A independent investigator, C0 start barrier INCOMPLETE.
      No semantic dispositions or CO IDs; preparation only.
-NEXT Read scenario R40 5951 onward and remaining C0 ranges in
-     04-consolidated-inventory.txt R4; then global comparison C1.
+NEXT Read controlling review and final review disposition records,
+     remaining plan/coordination ranges in inventory R5; then C1.
      Coordinator review, then separately issued 03.B after completion.
      No Stage 04, architecture adoption, runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
@@ -312,7 +316,7 @@ Completed 02.F: assignments/02F-comprehensive-review.txt
      reviews/02F-coordinator-review.txt (R1, closure recommended)
 Stage 02 output: 03-scenario-extraction.txt (R40, closed)
 Current assignment: assignments/03A-inventory-consolidation.txt
-Stage 03 output: 04-consolidated-inventory.txt (R4, preparation only)
+Stage 03 output: 04-consolidated-inventory.txt (R5, preparation only)
 03.B independent review pending separate issuance.
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
