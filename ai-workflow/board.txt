@@ -365,13 +365,14 @@ DONE Stage 03 formally closed under owner direction; all six CRF verified.
      Plan R138; Tertalis/Tertalis integration:
      621ad6dd8d3ece9f6c943a9d7b1eecd3601b67cf
 DONE Stage 04 assignment 04.A R1 issued; one global composition analysis.
-DONE 04.A R9 / plan R147 published and verified; CA-001..017.
+DONE 04.A R10 / plan R148 submitted and verified; CA-001..017.
      Tertalis/Tertalis integration:
-     d02977dad3af24639a864cf215dab2e7f2ea5b02
-     Supplemental comparison and cross-case synthesis materialized.
-NOW  A4 final semantic coverage/counterexample/provenance audit pending.
-NEXT Investigator: finish scoped audit, then submit for review.
-     Stage 04 output: 05-composition-analysis.txt (R9, A4 pending).
+     8fedcdc2be08e6fa0f3b32bead7d00025e7f9ce5
+     A0..A4 complete; 107 CO / 253 CI; investigator submission.
+NOW  Awaiting coordinator review; Stage 04 OPEN.
+NEXT Coordinator/owner review, then separately assigned 04.B review.
+     No 04.B or Stage 05 initiation by investigator.
+     Stage 04 output: 05-composition-analysis.txt (R10, submitted).
      Coordinator review and separate independent 04.B follow delivery.
      No Stage 05, architecture adoption, runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
@@ -407,7 +408,7 @@ Coordinator review: reviews/03B-coordinator-review.txt (R1)
 Completed assignment: assignments/03B-targeted-re-review.txt (R1)
 Targeted review: reviews/03B-targeted-re-review.txt (R1, complete)
 Stage 03 closed. Current assignment: assignments/04A-composition-analysis.txt
-Stage 04 output: 05-composition-analysis.txt (R9, A4 pending)
+Stage 04 output: 05-composition-analysis.txt (R10, submitted)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
