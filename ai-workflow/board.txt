@@ -269,10 +269,14 @@ DONE 03.A preparation R1 / plan R106; 253/253 CI headings verified
      structurally, all issued evidence/review blob identities match.
      Tertalis/Tertalis integration:
      1e02cb1dd1f93bf0bdd7eb4bd232be0966760332
+DONE 03.A preparation R2 / plan R107; checkpoint R13 1-5950 read,
+     CI-001..130 definitions read (not mapped).
+     Tertalis/Tertalis integration:
+     ece77405416b3e8a2acdd3be459ba1eb0a7eab30
 NOW  03.A independent investigator, C0 start barrier INCOMPLETE.
      No semantic dispositions or CO IDs; preparation only.
-NEXT Read checkpoint R13 401 onward and remaining C0 ranges in
-     04-consolidated-inventory.txt R1; then global comparison C1.
+NEXT Read checkpoint R13 5951 onward and remaining C0 ranges in
+     04-consolidated-inventory.txt R2; then global comparison C1.
      Coordinator review, then separately issued 03.B after completion.
      No Stage 04, architecture adoption, runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
