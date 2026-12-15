@@ -355,9 +355,13 @@ DONE Coordinator accepted all six CRF dispositions and repaired R17.
      Plan R136; two required and four nonblocking repairs materialized.
      Tertalis/Tertalis integration:
      2b2360c15ab2d78e38feb97ad959ab31b8e83e2d
-NOW  Stage 03 open; targeted independent re-review issued, awaiting start.
-NEXT Owner designates independent reviewer; verify six repairs and diff.
-     Stage 03 remains open until actual closure gate.
+DONE Independent 03.B targeted re-review R1 / plan R137 complete.
+     Tertalis/Tertalis integration:
+     305a32fd42e8546ea8853817df46cc8de28daee6
+     All six CRF satisfied; both required and four nonblocking repairs.
+     Exact R16/R17 diff and 253 CI/107 CO mappings verified.
+NOW  Stage 03 OPEN; READY FOR COORDINATOR CLOSURE REVIEW.
+NEXT Coordinator/owner reviews targeted R1 and separately decides closure.
      No Stage 04, adoption, runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
      reviews/01B-coordinator-review.txt
@@ -386,11 +390,11 @@ Stage 02 output: 03-scenario-extraction.txt (R40, closed)
 Completed 03.A: assignments/03A-inventory-consolidation.txt
      reviews/03A-coordinator-review.txt (R1, accepted with qualifications)
 Completed assignment: assignments/03B-comprehensive-review.txt
-Stage 03 output: 04-consolidated-inventory.txt (R17, repairs pending review)
+Stage 03 output: 04-consolidated-inventory.txt (R17, repairs verified)
 Independent review: reviews/03B-independent-review.txt (R13, complete)
 Coordinator review: reviews/03B-coordinator-review.txt (R1)
-Current assignment: assignments/03B-targeted-re-review.txt (R1)
-Pending output: reviews/03B-targeted-re-review.txt
+Completed assignment: assignments/03B-targeted-re-review.txt (R1)
+Targeted review: reviews/03B-targeted-re-review.txt (R1, complete)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
