@@ -369,11 +369,14 @@ DONE 04.A R10 / plan R148 submitted and verified; CA-001..017.
      Tertalis/Tertalis integration:
      8fedcdc2be08e6fa0f3b32bead7d00025e7f9ce5
      A0..A4 complete; 107 CO / 253 CI; investigator submission.
-NOW  Awaiting coordinator review; Stage 04 OPEN.
-NEXT Coordinator/owner review, then separately assigned 04.B review.
-     No 04.B or Stage 05 initiation by investigator.
-     Stage 04 output: 05-composition-analysis.txt (R10, submitted).
-     Coordinator review and separate independent 04.B follow delivery.
+DONE 04.A coordinator review R1 accepted delivery with AQ1-AQ7.
+     Plan R149; Tertalis/Tertalis integration:
+     faed454619d68565c6f485d27f3fc28eecd9b990
+     AQ2 renewed need/cancel supplement and AQ3 BF wording for review.
+DONE 04.B comprehensive independent composition review R1 issued.
+NOW  Stage 04 OPEN; awaiting fresh independent reviewer.
+NEXT Independently challenge R10 and AQ1-AQ7; classify repairs.
+     Stage 04 output: 05-composition-analysis.txt (R10, unchanged).
      No Stage 05, architecture adoption, runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
      reviews/01B-coordinator-review.txt
@@ -407,8 +410,11 @@ Independent review: reviews/03B-independent-review.txt (R13, complete)
 Coordinator review: reviews/03B-coordinator-review.txt (R1)
 Completed assignment: assignments/03B-targeted-re-review.txt (R1)
 Targeted review: reviews/03B-targeted-re-review.txt (R1, complete)
-Stage 03 closed. Current assignment: assignments/04A-composition-analysis.txt
-Stage 04 output: 05-composition-analysis.txt (R10, submitted)
+Stage 03 closed. Completed assignment: assignments/04A-composition-analysis.txt
+Stage 04 output: 05-composition-analysis.txt (R10, reviewed with AQ1-AQ7)
+Coordinator review: reviews/04A-coordinator-review.txt (R1)
+Current assignment: assignments/04B-comprehensive-review.txt (R1)
+Pending output: reviews/04B-independent-review.txt
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt

@@ -305,13 +305,18 @@ Completed targeted re-review assignment:
   03B-targeted-re-review.txt
 Targeted review: reviews/03B-targeted-re-review.txt (R1, accepted).
 Stage 03 closed under owner direction; no operative adoption.
-Current assignment (awaiting owner-designated investigator):
+Completed assignment 04.A:
   design/working/contract-inventory-01/assignments/
   04A-composition-analysis.txt
-Stage 04 output: 05-composition-analysis.txt (pending).
-Coordinator review and separate independent 04.B follow delivery.
-Design records and plan R138: Tertalis/Tertalis integration,
-621ad6dd8d3ece9f6c943a9d7b1eecd3601b67cf.
+Stage 04 output: 05-composition-analysis.txt (R10, reviewed).
+Coordinator review: reviews/04A-coordinator-review.txt (AQ1-AQ7).
+Current assignment (awaiting fresh independent reviewer):
+  design/working/contract-inventory-01/assignments/
+  04B-comprehensive-review.txt
+Pending output: reviews/04B-independent-review.txt.
+Stage 04 open; independent review and any required repairs before closure.
+Design records and plan R149: Tertalis/Tertalis integration,
+faed454619d68565c6f485d27f3fc28eecd9b990.
 Operational board/index: Tertalis/AI-Workflow integration.
 No change to the completed checkpoint evidence or glossary.
 Report to the principal design coordinator through the owner. Check live plan,
