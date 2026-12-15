@@ -389,10 +389,17 @@ DONE 04.B targeted independent re-review R1 / plan R160 published.
      a7538157dc791905be3a05377db24dccf8ab2d3c
      Eight CPF satisfied (six required, two nonblocking); no new blocker.
      Recommendation: READY FOR COORDINATOR CLOSURE REVIEW.
-NOW  Stage 04 OPEN; independent targeted review complete.
-NEXT Coordinator assesses R1; owner separately decides Stage 04 closure.
-     Stage 04 output: 05-composition-analysis.txt (R11, repaired).
-     No Stage 05, architecture adoption, runtime changes or tests.
+DONE Stage 04 formally CLOSED under owner direction; all eight CPF
+     independently verified, coordinator accepts targeted R1.
+     R12 administrative closure; R11 semantic baseline unchanged.
+     Plan R161; Tertalis/Tertalis integration:
+     76f0e558391f859d6e8b54903c40047a453f6660
+DONE Stage 05.A architectural implications assignment R1 issued.
+NOW  Stage 05 OPEN; awaiting owner-designated investigator start.
+NEXT 05.A evidence-linked implications, conditional capabilities,
+     placement alternatives, prospective validation and open questions.
+     Coordinator review, then separate 05.B independent review.
+     No architecture adoption, implementation, tests or intake changes.
 Reviews (relative to design/working/contract-inventory-01/):
      reviews/01B-coordinator-review.txt
      reviews/01C-coordinator-review.txt
@@ -426,13 +433,16 @@ Coordinator review: reviews/03B-coordinator-review.txt (R1)
 Completed assignment: assignments/03B-targeted-re-review.txt (R1)
 Targeted review: reviews/03B-targeted-re-review.txt (R1, complete)
 Stage 03 closed. Completed assignment: assignments/04A-composition-analysis.txt
-Stage 04 output: 05-composition-analysis.txt (R11, repaired)
+Stage 04 output: 05-composition-analysis.txt (R12, closed; R11 reviewed)
 Coordinator review: reviews/04A-coordinator-review.txt (R1)
 Completed assignment: assignments/04B-comprehensive-review.txt (R1)
 Independent review: reviews/04B-independent-review.txt (R9, complete)
 Coordinator review: reviews/04B-coordinator-review.txt (R1)
 Completed assignment: assignments/04B-targeted-re-review.txt (R1)
-Targeted review: reviews/04B-targeted-re-review.txt (R1, submitted)
+Targeted review: reviews/04B-targeted-re-review.txt (R1, accepted)
+Stage 04 closed. Current assignment:
+     assignments/05A-architectural-implications.txt (R1, awaiting start)
+Stage 05 pending output: 06-architectural-implications.txt
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
