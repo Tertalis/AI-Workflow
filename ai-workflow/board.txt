@@ -374,13 +374,14 @@ DONE 04.A coordinator review R1 accepted delivery with AQ1-AQ7.
      faed454619d68565c6f485d27f3fc28eecd9b990
      AQ2 renewed need/cancel supplement and AQ3 BF wording for review.
 DONE 04.B comprehensive independent composition review R1 issued.
-DONE 04.B independent review R2 / plan R151 preparation published.
+DONE 04.B independent review R3 / plan R152 preparation published.
      Tertalis/Tertalis integration:
-     42e4e796b91473c80159629c894cf98b79849519
-     R18/R10 fully read; R17 semantic baseline verified.
+     ca4fea63650b15162c88bb10bdd2558f34aeafe7
+     R18/R10, plan and prior controlling review texts read.
 NOW  Stage 04 OPEN; 04.B B0 preparation only, barrier incomplete.
-NEXT Independent reviewer: finish prior plan/review/repair controls;
-     then original CI and frozen checks, challenge R10 and AQ1-AQ7.
+     REVIEW INCOMPLETE / EVIDENCE INSUFFICIENT.
+NEXT Independent reviewer: R13/R40 registers, original CI bodies,
+     frozen discriminator checks; then B1-B4 and AQ1-AQ7.
      Stage 04 output: 05-composition-analysis.txt (R10, unchanged).
      No Stage 05, architecture adoption, runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
@@ -419,7 +420,7 @@ Stage 03 closed. Completed assignment: assignments/04A-composition-analysis.txt
 Stage 04 output: 05-composition-analysis.txt (R10, reviewed with AQ1-AQ7)
 Coordinator review: reviews/04A-coordinator-review.txt (R1)
 Current assignment: assignments/04B-comprehensive-review.txt (R1)
-Current output: reviews/04B-independent-review.txt (R2, preparation only)
+Current output: reviews/04B-independent-review.txt (R3, preparation only)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
