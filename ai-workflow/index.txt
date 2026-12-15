@@ -298,14 +298,20 @@ Completed assignment 03.B (independent review R13):
   03B-comprehensive-review.txt
 Independent review: reviews/03B-independent-review.txt (R13).
 Coordinator review: reviews/03B-coordinator-review.txt (R1).
-Stage 03 output: 04-consolidated-inventory.txt (R17; all six CRF repaired).
-Current assignment (awaiting independent reviewer):
+Stage 03 output: 04-consolidated-inventory.txt (R18, closed).
+R17 remains exact reviewed semantic baseline; all six CRF verified.
+Completed targeted re-review assignment:
   design/working/contract-inventory-01/assignments/
   03B-targeted-re-review.txt
-Pending output: reviews/03B-targeted-re-review.txt.
-Stage 03 remains open pending targeted review and owner closure.
-Design records and plan R136: Tertalis/Tertalis integration,
-2b2360c15ab2d78e38feb97ad959ab31b8e83e2d.
+Targeted review: reviews/03B-targeted-re-review.txt (R1, accepted).
+Stage 03 closed under owner direction; no operative adoption.
+Current assignment (awaiting owner-designated investigator):
+  design/working/contract-inventory-01/assignments/
+  04A-composition-analysis.txt
+Stage 04 output: 05-composition-analysis.txt (pending).
+Coordinator review and separate independent 04.B follow delivery.
+Design records and plan R138: Tertalis/Tertalis integration,
+621ad6dd8d3ece9f6c943a9d7b1eecd3601b67cf.
 Operational board/index: Tertalis/AI-Workflow integration.
 No change to the completed checkpoint evidence or glossary.
 Report to the principal design coordinator through the owner. Check live plan,

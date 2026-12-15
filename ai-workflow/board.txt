@@ -360,9 +360,16 @@ DONE Independent 03.B targeted re-review R1 / plan R137 complete.
      305a32fd42e8546ea8853817df46cc8de28daee6
      All six CRF satisfied; both required and four nonblocking repairs.
      Exact R16/R17 diff and 253 CI/107 CO mappings verified.
-NOW  Stage 03 OPEN; READY FOR COORDINATOR CLOSURE REVIEW.
-NEXT Coordinator/owner reviews targeted R1 and separately decides closure.
-     No Stage 04, adoption, runtime changes or tests.
+DONE Stage 03 formally closed under owner direction; all six CRF verified.
+     R18 administrative closure only; R17 semantic baseline unchanged.
+     Plan R138; Tertalis/Tertalis integration:
+     621ad6dd8d3ece9f6c943a9d7b1eecd3601b67cf
+DONE Stage 04 assignment 04.A R1 issued; one global composition analysis.
+NOW  Awaiting owner-designated 04.A investigator.
+NEXT Concrete comparative traces, scope/evidence/capability analysis.
+     Stage 04 output: 05-composition-analysis.txt (pending).
+     Coordinator review and separate independent 04.B follow delivery.
+     No Stage 05, architecture adoption, runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
      reviews/01B-coordinator-review.txt
      reviews/01C-coordinator-review.txt
@@ -390,11 +397,13 @@ Stage 02 output: 03-scenario-extraction.txt (R40, closed)
 Completed 03.A: assignments/03A-inventory-consolidation.txt
      reviews/03A-coordinator-review.txt (R1, accepted with qualifications)
 Completed assignment: assignments/03B-comprehensive-review.txt
-Stage 03 output: 04-consolidated-inventory.txt (R17, repairs verified)
+Stage 03 output: 04-consolidated-inventory.txt (R18, closed; R17 reviewed)
 Independent review: reviews/03B-independent-review.txt (R13, complete)
 Coordinator review: reviews/03B-coordinator-review.txt (R1)
 Completed assignment: assignments/03B-targeted-re-review.txt (R1)
 Targeted review: reviews/03B-targeted-re-review.txt (R1, complete)
+Stage 03 closed. Current assignment: assignments/04A-composition-analysis.txt
+Stage 04 output: 05-composition-analysis.txt (pending)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
