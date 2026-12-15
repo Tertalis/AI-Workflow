@@ -399,10 +399,15 @@ DONE 05.A implications R9 / plan R170; A0-A4 complete.
      Tertalis/Tertalis integration:
      78238e72f62dace1676b2a3447443cd736a5acb0
      18 implications, 107 CO / 17 CA / 253 CI; T01-T21 prospective.
-NOW  Stage 05 OPEN; independent 05.A delivered, awaiting review.
-NEXT Coordinator assessment; separate owner-authorized independent
-     05.B after assessment. No operative selection or tests run.
-     Coordinator review, then separate 05.B independent review.
+DONE 05.A coordinator assessment R1 accepts R9 with IQ1-IQ7,
+     specific modification-without-prior-seam comparison for challenge
+     and bounded supplement as applicable; AEX precision candidate.
+     Plan R171 and 05.B independent review assignment issued:
+     97759007886f44dcbe301a518d2d04baccfe30d4
+NOW  Stage 05 OPEN; 05.A reviewed; 05.B awaits independent reviewer.
+NEXT Owner designates fresh reviewer for comprehensive 05.B; challenge
+     all 18 implications and IQ1-IQ7; repair/re-review if needed.
+     Owner separately decides closure and subsequent design direction.
      No architecture adoption, implementation, tests or intake changes.
 Reviews (relative to design/working/contract-inventory-01/):
      reviews/01B-coordinator-review.txt
@@ -444,9 +449,13 @@ Independent review: reviews/04B-independent-review.txt (R9, complete)
 Coordinator review: reviews/04B-coordinator-review.txt (R1)
 Completed assignment: assignments/04B-targeted-re-review.txt (R1)
 Targeted review: reviews/04B-targeted-re-review.txt (R1, accepted)
-Stage 04 closed. Current assignment:
-     assignments/05A-architectural-implications.txt (R1, A0 partial)
-Stage 05 output: 06-architectural-implications.txt (R1, start checkpoint)
+Stage 04 closed. Completed investigator assignment:
+     assignments/05A-architectural-implications.txt (R1, delivered)
+Stage 05 output: 06-architectural-implications.txt (R9)
+Coordinator review: reviews/05A-coordinator-review.txt (R1, IQ1-IQ7)
+Current assignment:
+     assignments/05B-comprehensive-review.txt (R1, awaits reviewer)
+Pending review: reviews/05B-independent-review.txt
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
