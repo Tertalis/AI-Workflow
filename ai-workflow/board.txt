@@ -395,13 +395,13 @@ DONE Stage 04 formally CLOSED under owner direction; all eight CPF
      Plan R161; Tertalis/Tertalis integration:
      76f0e558391f859d6e8b54903c40047a453f6660
 DONE Stage 05.A architectural implications assignment R1 issued.
-DONE 05.A implications R6 / plan R167; A0-A1 complete.
+DONE 05.A implications R7 / plan R168; A0-A2 complete.
      Tertalis/Tertalis integration:
-     167ab1c05cd37bf9e59d39916fbb2fab45bfa4de
-     AI-001..014 derived and compared; A2 PARTIAL.
+     25b23ec93327b9de66a99d6fd280f56163664449
+     All 18 implication comparisons materialized.
 NOW  Stage 05 OPEN; independent 05.A in progress.
-NEXT AI-015..018 domain law, frontend, execution and trace;
-     then A3 placement/validation and A4 audit.
+NEXT A3 cross-implication placement, prospective tests and open
+     questions; then A4 provenance, counterexample/coverage audit.
      Coordinator review, then separate 05.B independent review.
      No architecture adoption, implementation, tests or intake changes.
 Reviews (relative to design/working/contract-inventory-01/):
