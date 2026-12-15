@@ -404,8 +404,11 @@ DONE 05.A coordinator assessment R1 accepts R9 with IQ1-IQ7,
      and bounded supplement as applicable; AEX precision candidate.
      Plan R171 and 05.B independent review assignment issued:
      97759007886f44dcbe301a518d2d04baccfe30d4
-NOW  Stage 05 OPEN; 05.A reviewed; 05.B awaits independent reviewer.
-NEXT Owner designates fresh reviewer for comprehensive 05.B; challenge
+DONE 05.B independent preparation R1 / plan R172 published:
+     60baef8c444df90f9f2665b6d9e895d5b16b06df
+     Live issuance refs verified; closure-only differences verified.
+NOW  Stage 05 OPEN; 05.B B0 preparation partial; no substantive review.
+NEXT Independent reviewer finishes B0 baseline reading, then challenges
      all 18 implications and IQ1-IQ7; repair/re-review if needed.
      Owner separately decides closure and subsequent design direction.
      No architecture adoption, implementation, tests or intake changes.
@@ -454,8 +457,8 @@ Stage 04 closed. Completed investigator assignment:
 Stage 05 output: 06-architectural-implications.txt (R9)
 Coordinator review: reviews/05A-coordinator-review.txt (R1, IQ1-IQ7)
 Current assignment:
-     assignments/05B-comprehensive-review.txt (R1, awaits reviewer)
-Pending review: reviews/05B-independent-review.txt
+     assignments/05B-comprehensive-review.txt (R1, reviewer designated)
+Review: reviews/05B-independent-review.txt (R1, preparation partial)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
