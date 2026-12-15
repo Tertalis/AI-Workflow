@@ -287,13 +287,18 @@ Coordinator review:
 Stage 02 output: 03-scenario-extraction.txt (R40, closed).
 Stage 02 closed under owner direction; NB-01 corrected total:
 63 sources, 120795 split lines. All 253 original CI retained.
-Current assignment 03.A (awaiting investigator start):
+Completed assignment 03.A (reviewed, with KQ1-KQ7 qualifications):
   design/working/contract-inventory-01/assignments/
   03A-inventory-consolidation.txt
-Stage 03 output: 04-consolidated-inventory.txt (pending).
-03.B independent review awaits separate issuance.
-Design records and plan R105: Tertalis/Tertalis integration,
-159d20125d8b9928cb4977afb54ea762d88ac6f2.
+Coordinator review:
+  design/working/contract-inventory-01/reviews/03A-coordinator-review.txt
+Current assignment 03.B (awaiting fresh independent reviewer):
+  design/working/contract-inventory-01/assignments/
+  03B-comprehensive-review.txt
+Stage 03 output: 04-consolidated-inventory.txt (R16, 03.A reviewed).
+Review output: reviews/03B-independent-review.txt (pending).
+Design records and plan R122: Tertalis/Tertalis integration,
+36220db76b82e21110b86db2be055cec3d8a070e.
 Operational board/index: Tertalis/AI-Workflow integration.
 No change to the completed checkpoint evidence or glossary.
 Report to the principal design coordinator through the owner. Check live plan,

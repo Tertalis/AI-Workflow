@@ -328,9 +328,16 @@ DONE 03.A C4 complete, R16 / plan R121:
      253/253 dispositions; 107 CO, including supplemental I.
      Tertalis/Tertalis integration:
      3321b28ca481c60a9377ab95a215f4c3e4b36801
-NOW  03.A investigation submitted; coordinator review pending.
-NEXT Coordinator review, then separate 03.B only when authorized.
-     No Stage 03 closure, Stage 04, adoption, runtime changes or tests.
+DONE 03.A coordinator review R1; accepted with KQ1-KQ7.
+     No blocking repair identified; R16 unchanged.
+DONE 03.B comprehensive independent review R1 issued; plan R122.
+     Tertalis/Tertalis integration review/assignment commit:
+     36220db76b82e21110b86db2be055cec3d8a070e
+NOW  03.B awaiting fresh owner-designated independent reviewer start.
+NEXT Review all 253 CI and 107 CO, semantic fidelity and usability,
+     prior qualifications and KQ1-KQ7; recommend closure or repair.
+     Stage 03 remains open until actual closure gate.
+     No Stage 04, adoption, runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
      reviews/01B-coordinator-review.txt
      reviews/01C-coordinator-review.txt
@@ -355,9 +362,11 @@ Completed 02.F: assignments/02F-comprehensive-review.txt
      reviews/02F-independent-review.txt (R26, accepted)
      reviews/02F-coordinator-review.txt (R1, closure recommended)
 Stage 02 output: 03-scenario-extraction.txt (R40, closed)
-Current assignment: assignments/03A-inventory-consolidation.txt
-Stage 03 output: 04-consolidated-inventory.txt (R16, submitted for review)
-03.B independent review pending separate issuance.
+Completed 03.A: assignments/03A-inventory-consolidation.txt
+     reviews/03A-coordinator-review.txt (R1, accepted with qualifications)
+Current assignment: assignments/03B-comprehensive-review.txt
+Stage 03 output: 04-consolidated-inventory.txt (R16, 03.A reviewed)
+Independent review: reviews/03B-independent-review.txt (pending)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
