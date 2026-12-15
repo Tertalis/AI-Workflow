@@ -265,9 +265,15 @@ DONE Stage 02 closed under owner direction, 2026-12-14.
 DONE 03.A inventory consolidation assignment R1 issued; plan R105.
      Tertalis/Tertalis integration closure/assignment commit:
      159d20125d8b9928cb4977afb54ea762d88ac6f2
-NOW  03.A awaiting owner-designated investigator start.
-NEXT Consolidate all 253 findings, preserve source/status distinctions.
-     Coordinator review, then separate 03.B independent review.
+DONE 03.A preparation R1 / plan R106; 253/253 CI headings verified
+     structurally, all issued evidence/review blob identities match.
+     Tertalis/Tertalis integration:
+     1e02cb1dd1f93bf0bdd7eb4bd232be0966760332
+NOW  03.A independent investigator, C0 start barrier INCOMPLETE.
+     No semantic dispositions or CO IDs; preparation only.
+NEXT Read checkpoint R13 401 onward and remaining C0 ranges in
+     04-consolidated-inventory.txt R1; then global comparison C1.
+     Coordinator review, then separately issued 03.B after completion.
      No Stage 04, architecture adoption, runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
      reviews/01B-coordinator-review.txt
@@ -294,7 +300,7 @@ Completed 02.F: assignments/02F-comprehensive-review.txt
      reviews/02F-coordinator-review.txt (R1, closure recommended)
 Stage 02 output: 03-scenario-extraction.txt (R40, closed)
 Current assignment: assignments/03A-inventory-consolidation.txt
-Stage 03 output: 04-consolidated-inventory.txt (pending)
+Stage 03 output: 04-consolidated-inventory.txt (R1, preparation only)
 03.B independent review pending separate issuance.
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
