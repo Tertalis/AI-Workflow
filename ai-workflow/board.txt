@@ -429,10 +429,12 @@ DONE 05.B independent R7 / plan R178: actual original CI-001..086
 DONE 05.B independent R8 / plan R179: B0 start barrier complete;
      all 253 CI bodies and direct primary discriminators read.
      c3be85707a6ae49a21d212efb09a5e9efeaf856d
-NOW  Stage 05 OPEN; B0 complete; substantive review pending B1.
-NEXT Independent reviewer starts AI-001 R9 line 392 through AI-005,
-     then B2-B5, all 18 implications and IQ1-IQ7; repair/re-review
-     if needed.
+DONE 05.B independent R9 / plan R180: B1 AI-001..005 assessed;
+     IPF-001/002 nonblocking precision; B0 remains complete.
+     5a4728f4d085c1df637148639124cb427cb18254
+NOW  Stage 05 OPEN; substantive B1 complete, B2-B5 pending.
+NEXT Independent reviewer starts AI-006 R9 line 902 through AI-010;
+     IQ1/4/5, then B3-B5 and full coverage/disposition.
      Owner separately decides closure and subsequent design direction.
      No architecture adoption, implementation, tests or intake changes.
 Reviews (relative to design/working/contract-inventory-01/):
@@ -481,7 +483,7 @@ Stage 05 output: 06-architectural-implications.txt (R9)
 Coordinator review: reviews/05A-coordinator-review.txt (R1, IQ1-IQ7)
 Current assignment:
      assignments/05B-comprehensive-review.txt (R1, reviewer designated)
-Review: reviews/05B-independent-review.txt (R8, B0 complete; B1 pending)
+Review: reviews/05B-independent-review.txt (R9, B1 complete; B2-B5 pending)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
