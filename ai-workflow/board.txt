@@ -333,13 +333,13 @@ DONE 03.A coordinator review R1; accepted with KQ1-KQ7.
 DONE 03.B comprehensive independent review R1 issued; plan R122.
      Tertalis/Tertalis integration review/assignment commit:
      36220db76b82e21110b86db2be055cec3d8a070e
-DONE 03.B independent review R1 / plan R123 preparation checkpoint.
+DONE 03.B independent review R2 / plan R124 preparation checkpoint.
      Tertalis/Tertalis integration:
-     25e2ab537f3da424733bf16855dc4c5fd225c579
-     All baseline blobs and 253 CI/107 CO headings verified structurally.
+     db434335bcf35f14e0f406d55f6ee2daa4495577
+     All R13 lines and 223 checkpoint findings read; RF register read.
 NOW  03.B R0 start barrier incomplete; no substantive dispositions.
-NEXT Independent reviewer: checkpoint R13 line 401 onward, then R40,
-     R16 and all controlling reviews; complete R0 before semantic audit.
+NEXT Independent reviewer: scenario R40 line 1 onward, then R16
+     line 401 and remaining controls; complete R0 before semantic audit.
      Stage 03 remains open until actual closure gate.
      No Stage 04, adoption, runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
@@ -370,7 +370,7 @@ Completed 03.A: assignments/03A-inventory-consolidation.txt
      reviews/03A-coordinator-review.txt (R1, accepted with qualifications)
 Current assignment: assignments/03B-comprehensive-review.txt
 Stage 03 output: 04-consolidated-inventory.txt (R16, 03.A reviewed)
-Independent review: reviews/03B-independent-review.txt (R1, preparation)
+Independent review: reviews/03B-independent-review.txt (R2, preparation)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
