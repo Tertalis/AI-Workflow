@@ -414,10 +414,13 @@ DONE 05.B independent R3 / plan R174: R18 complete actual read,
      all CO-001..107 and CI-001..253 forward allocations, effective
      crosswalk, navigation and closure ledger read (not re-audited).
      696a375791c30aae65b416333cb05b6abb3ecf71
+DONE 05.B independent R4 / plan R175: R12 complete actual read,
+     all 17 CA and coverage, integrated comparisons, eight CPF repairs.
+     e4db36570d3b7ad2b6414dfadea86ab05f66b6e3
 NOW  Stage 05 OPEN; B0 baseline reading partial; no substantive review.
-NEXT Independent reviewer reads R12 from line 1, prior controls,
-     actual CI fields, frozen discriminators and AC/RQ/AT; completes B0,
-     then challenges
+NEXT Independent reviewer starts 04.A coordinator R1 line 1, prior
+     controls, plan requirements, AC/RQ/AT, CI fields and relevant frozen
+     discriminators; completes B0, then challenges
      all 18 implications and IQ1-IQ7; repair/re-review if needed.
      Owner separately decides closure and subsequent design direction.
      No architecture adoption, implementation, tests or intake changes.
@@ -467,7 +470,7 @@ Stage 05 output: 06-architectural-implications.txt (R9)
 Coordinator review: reviews/05A-coordinator-review.txt (R1, IQ1-IQ7)
 Current assignment:
      assignments/05B-comprehensive-review.txt (R1, reviewer designated)
-Review: reviews/05B-independent-review.txt (R3, baseline reading partial)
+Review: reviews/05B-independent-review.txt (R4, baseline reading partial)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
