@@ -1,0 +1,55 @@
+TERTALIS GAME - WORKSTREAM STATE
+===============================
+2026-12-15
+
+IDENTITY
+--------
+Workstream ID: game
+Purpose: playable tabletop-like dungeon game and execution/debugging prototype.
+Owner: user-directed Game design/development conversation.
+Working repository: Tertalis/Tertalis-Game
+Working branch: integration; main is informational (not authorized for development).
+Initial platform source target:
+  Tertalis/Tertalis@01900d8234ae2d9b2c4ed51a6e43bff5f94907f4
+No accepted platform baseline yet.
+
+CURRENT POSITION
+----------------
+Repository exists, public, default branch main.
+main: 8c91e34734d58390dd9de9c885979228b547eeda (informational README).
+integration: c6144bb18971ecfd52884e63c8d63b0a9eb51e8c
+(Application README, AGENTS.md, sole local routing stub).
+Source import pending: independent-repository Git tree reuse rejected by
+GitHub API (422 invalid tree). Normal Git transfer including LFS required.
+No implementation or tests performed; main protection not verified.
+
+PROVIDES
+--------
+No runtime capabilities yet.
+
+REQUIRES
+--------
+Initial exact platform snapshot and LFS transfer, projection verification,
+local setup and baseline tests. No changes to Tertalis proper required.
+Existing Tertalis facilities may be used wherever suitable. AI Buddy is
+reference code, not an Application dependency.
+
+CURRENT OBJECTIVE
+-----------------
+Build the game first. Keep all prototype additions, alternative behavior
+and duplicate implementations inside Application-owned code. Do not
+change Tertalis proper or AI Buddy. Contract investigation and later
+architectural evaluation/adaptation are separate endeavors.
+
+OPEN COORDINATION
+-----------------
+Main protection remains user-controlled. No integration/adoption task for
+shared platform source changes; no new platform requirements imposed.
+
+CONTINUATION
+------------
+Import exact initial source target, excluding root docs/, design/ and
+ai-workflow/; preserve Game README, AGENTS.md and sole routing stub.
+Verify source projection, LFS availability and local baseline tests.
+Record actual import commit and verification, then plan initial playable
+and debuggable scenario. See handoff for agreed requirements.

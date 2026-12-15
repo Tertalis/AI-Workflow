@@ -58,6 +58,7 @@ Tertalis proper: Tertalis/Tertalis, development branch integration.
 Completion: Tertalis/Tertalis-Completion, development branch integration.
 Experiment Runner: Tertalis/Tertalis-Experiment-Runner, development branch integration.
 AI Buddy: Tertalis/Tertalis-AI-Buddy, development branch integration.
+Game: Tertalis/Tertalis-Game, development branch integration (initial source import pending).
 Materialization Test: Tertalis/Tertalis-Materialization-Test, development branch integration.
 Evil Analysis: EnterTheNameHere/Evil-Analysis (private), development branch integration.
 
@@ -306,6 +307,24 @@ assignment and board on start/resume; follow applicable coordination protocol.
 
 Workstream registry
 -------------------
+Workstream: game
+Purpose: playable tabletop-like dungeon prototype with independent AI players,
+composable/reorderable Packs, deterministic and inference processing, and
+interactive debugging.
+Owner: user-directed Game design/development conversation.
+Working repository: Tertalis/Tertalis-Game
+Working branch: integration; main is informational, no development authorization.
+State: ai-workflow/state/game.txt
+Handoff: ai-workflow/handoff/game.txt
+Inbox: ai-workflow/mail/game/inbox/
+Archive: ai-workflow/mail/game/archive/
+Initial target platform SHA: 01900d8234ae2d9b2c4ed51a6e43bff5f94907f4.
+Repository and branches created; source import and tests pending.
+Prototype-only boundary: use existing Tertalis where suitable; duplicate or
+implement missing/different behavior within Game. No Tertalis proper or AI
+Buddy modifications, platform integration, or redesign assignment implied.
+Later architectural evaluation and adaptation are separate endeavors.
+
 Workstream: audio-provider-exploration
 Purpose: characterize audio.cpp and expose provider-neutral architectural pressure.
 Owner: user-directed coordinator/design conversation; local Codex agent is the

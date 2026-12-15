@@ -28,6 +28,20 @@ No prior 'import latest platform' direction in this historical projection is
 automatic adoption authority. Application upgrades require explicit Integrator
 scope and accepted SHA-based verification.
 
+GAME APPLICATION BOOTSTRAP - 2026-12-15
+Owner: user-directed Game design/development conversation.
+DONE Repository Tertalis/Tertalis-Game exists; default main informational
+     README at 8c91e34734d58390dd9de9c885979228b547eeda.
+DONE integration initialized with local routing stub and Application guidance
+     at c6144bb18971ecfd52884e63c8d63b0a9eb51e8c.
+NOW Initial platform source import pending; cross-repository tree reference
+    rejected by GitHub API. Target Tertalis commit 01900d8234ae2d9b2c4ed51a6e43bff5f94907f4.
+NEXT Owner transfers exact platform snapshot and LFS objects, excluding root
+     docs/, design/, ai-workflow/ (preserve Game stub) and preserving Game
+     orientation; verify projection, setup and tests. User protects main.
+     No platform changes or adoption acceptance; no game code yet.
+State: ai-workflow/state/game.txt; handoff: ai-workflow/handoff/game.txt.
+
 COMBINED MODULARITY INVESTIGATION - 2026-12-06
 Owner: principal combined-design investigation (user-assigned; design only).
 DONE Step 02.02: all four independent extractions materialized, source

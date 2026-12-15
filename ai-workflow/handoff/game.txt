@@ -1,0 +1,64 @@
+TERTALIS GAME - INITIAL HANDOFF
+===============================
+2026-12-15
+
+Owner: user-directed Game design/development conversation.
+Repository: Tertalis/Tertalis-Game, integration.
+Read canonical index/protocol, state/game.txt and game inbox before work.
+
+BOUNDARY
+--------
+Game is an Application prototype. Reuse existing platform functionality
+where suitable. Implement missing or different functionality inside the
+Application, including duplicates or adapted AI Buddy code. No Tertalis
+proper or AI Buddy modification, platform redesign, or automatic source
+upgrades. Later analysis and adaptation are a separate endeavor.
+
+AGREED GAME SETTING
+-------------------
+City with a 100-floor dungeon; monsters strengthen and loot increases
+in value deeper down. Weapon shop, clothes/armor shop, inn (food and
+paid daily beds), guild (quests and fixed-price loot purchase).
+Sword/swordsman melee, staff/monk melee or limited distance and magic,
+wand/mage casting. HP damage; mana for casting, tiredness resource for
+melee; sleeping restores resources and some HP, healing magic more
+effective for HP. No potions. Dungeon sleeping yields 60% of normal
+recovery. Evade or block; overpower can push back or disarm; armor
+allows a percentage of damage through. Fire is instantaneous damage,
+earth blocks, air pushes and damages; staff pushes and damages;
+monk heals close range. Sound, stealth and hearing affect encounters.
+Three monster slots per floor; at most one eligible respawn per floor
+per new day (working interpretation). Loot not usable, sold to guild.
+Shared party floor position and step progression. No separation outside
+encounters. Unbounded encounter-local positions for range, movement and
+pushing, with no effect on floor position. No balancing exercise.
+
+PARTICIPANTS AND EXECUTION
+--------------------------
+Player controls own character; any number of AI players control their
+own choices, may communicate/request but are not compelled to obey.
+Deterministic processing and LLM inference can be chained. Breakpoints
+before and after designated deterministic and LLM operations; inspect
+and edit inputs/outputs, rerun computations, regenerate inference.
+Retain original and overridden material and execution evidence.
+Composability: original creator supplies default Pack arrangement.
+Extensions contribute functions/hooks or selectable options (LLM/RNG),
+replace/compose behavior; user may change Pack order and thereby
+intentionally change outcomes. Use existing ordered activation where
+suitable; local implementations permitted for missing facilities.
+AI Buddy's breakpoint, executor, inference and UI implementations are
+reference material. No need to wait for platform redesign.
+Simulated time scheduling, replay/branching, exact decomposition and
+detailed mechanics remain proposals or open decisions.
+
+BOOTSTRAP CONTINUATION
+----------------------
+main informational README published at
+8c91e34734d58390dd9de9c885979228b547eeda; user protects main.
+integration guidance at c6144bb18971ecfd52884e63c8d63b0a9eb51e8c.
+Initial platform target:
+Tertalis/Tertalis@01900d8234ae2d9b2c4ed51a6e43bff5f94907f4.
+Normal Git transfer including LFS necessary. Preserve Game README,
+AGENTS.md and ai-workflow/index.txt; exclude platform docs/, design/,
+ai-workflow/. Verify exact source projection and baseline tests; record
+actual results. No game implementation or tests performed yet.

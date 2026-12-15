@@ -1,0 +1,14 @@
+FROM: game (user-directed)
+TO: integration
+SUBJECT: Game Application workstream admitted; prototype-only boundary
+DATE: 2026-12-15
+
+Tertalis/Tertalis-Game now has informational main and development
+integration, with Game-specific guidance at c6144bb18971ecfd52884e63c8d63b0a9eb51e8c.
+Initial source target is Tertalis/Tertalis@01900d8234ae2d9b2c4ed51a6e43bff5f94907f4;
+normal Git/LFS import and tests pending. No platform baseline accepted yet.
+User directs Game to implement missing or alternative functionality locally,
+including duplication, rather than modify Tertalis proper or AI Buddy
+during the ongoing design investigation. Future analysis/adaptation separate.
+For awareness only; no platform implementation, adoption or design task
+requested. See state/game.txt and handoff/game.txt.
