@@ -324,11 +324,13 @@ DONE 03.A C3 complete, R15 / plan R120:
      59 qualifications, 7 RF, controlling open and terminology maps.
      Tertalis/Tertalis integration:
      a0eae49480136e78e448f380b354531a0f8a77c9
-NOW  03.A independent investigator, C0-C3 complete; C4 pending.
-NEXT C4 two-direction fidelity audit and submission if complete.
-     No 03.B, Stage 04 or architecture adoption.
-     Coordinator review, then separately issued 03.B after completion.
-     No Stage 04, architecture adoption, runtime changes or tests.
+DONE 03.A C4 complete, R16 / plan R121:
+     253/253 dispositions; 107 CO, including supplemental I.
+     Tertalis/Tertalis integration:
+     3321b28ca481c60a9377ab95a215f4c3e4b36801
+NOW  03.A investigation submitted; coordinator review pending.
+NEXT Coordinator review, then separate 03.B only when authorized.
+     No Stage 03 closure, Stage 04, adoption, runtime changes or tests.
 Reviews (relative to design/working/contract-inventory-01/):
      reviews/01B-coordinator-review.txt
      reviews/01C-coordinator-review.txt
@@ -354,7 +356,7 @@ Completed 02.F: assignments/02F-comprehensive-review.txt
      reviews/02F-coordinator-review.txt (R1, closure recommended)
 Stage 02 output: 03-scenario-extraction.txt (R40, closed)
 Current assignment: assignments/03A-inventory-consolidation.txt
-Stage 03 output: 04-consolidated-inventory.txt (R15, C3 complete)
+Stage 03 output: 04-consolidated-inventory.txt (R16, submitted for review)
 03.B independent review pending separate issuance.
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
