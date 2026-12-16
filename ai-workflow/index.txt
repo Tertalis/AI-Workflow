@@ -325,16 +325,22 @@ Stage 04 closed under owner direction; no operative adoption.
 Completed assignment 05.A:
   design/working/contract-inventory-01/assignments/
   05A-architectural-implications.txt
-Output: 06-architectural-implications.txt (R9, unchanged).
+Output: 06-architectural-implications.txt (R10, R9 reviewed).
 Coordinator review: reviews/05A-coordinator-review.txt (R1, IQ1-IQ7).
-Current assignment (awaiting owner-designated independent reviewer):
+Completed independent assignment:
   design/working/contract-inventory-01/assignments/
   05B-comprehensive-review.txt
-Pending review: reviews/05B-independent-review.txt.
-Stage 05 open; independent review and any repair/re-review before
-separate owner closure. No architecture adoption, implementation or tests.
-Design records and plan R171: Tertalis/Tertalis integration,
-97759007886f44dcbe301a518d2d04baccfe30d4.
+Independent review: reviews/05B-independent-review.txt (R13).
+Coordinator review: reviews/05B-coordinator-review.txt (R1).
+All seven IPF findings repaired (IPF-003 required, six nonblocking).
+Current assignment (awaiting owner-designated independent reviewer):
+  design/working/contract-inventory-01/assignments/
+  05B-targeted-re-review.txt
+Pending review: reviews/05B-targeted-re-review.txt.
+Stage 05 open; targeted independent review before separate owner
+closure. No architecture adoption, implementation or tests.
+Design records and plan R185: Tertalis/Tertalis integration,
+cb23745192de6daf24e7bcd5f9a1d0768489d323.
 Operational board/index: Tertalis/AI-Workflow integration.
 No change to the completed checkpoint evidence or glossary.
 Report to the principal design coordinator through the owner. Check live plan,

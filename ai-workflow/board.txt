@@ -444,12 +444,15 @@ DONE 05.B independent R12 / plan R183: B4 AI-015..018 assessed;
 DONE 05.B independent R13 / plan R184: B0-B5 COMPLETE, all implications,
      exact 253 CI/107 CO/17 CA, prior controls and T01-T21 assessed.
      79d0ccc76e7517e2d2653d02d3e796f0d7a5d34d
-NOW  Stage 05 OPEN; independent recommendation REPAIR REQUIRED BEFORE
-     CLOSURE. IPF-003 required; IPF-001/002/004/005/006/007 nonblocking.
-NEXT Owner/coordinator assesses review, separately authorizes bounded
-     IPF-003 analysis repair and targeted re-review; owner decides
-     closure and future design direction. No further assignment,
-     architecture adoption, implementation, tests or intake changes.
+DONE Owner/coordinator accepted all seven IPF findings on 2026-12-16.
+     Required IPF-003 and six nonblocking repairs materialized in R10;
+     coordinator review R1, targeted review assignment R1, plan R185.
+     cb23745192de6daf24e7bcd5f9a1d0768489d323
+NOW  Stage 05 OPEN; targeted independent re-review pending.
+NEXT Owner-designated independent reviewer verifies the bounded repairs
+     and regressions, materializes recommendation; separate owner
+     closure and direction decision. No architecture adoption,
+     implementation, tests or intake changes.
 Reviews (relative to design/working/contract-inventory-01/):
      reviews/01B-coordinator-review.txt
      reviews/01C-coordinator-review.txt
@@ -492,11 +495,14 @@ Completed assignment: assignments/04B-targeted-re-review.txt (R1)
 Targeted review: reviews/04B-targeted-re-review.txt (R1, accepted)
 Stage 04 closed. Completed investigator assignment:
      assignments/05A-architectural-implications.txt (R1, delivered)
-Stage 05 output: 06-architectural-implications.txt (R9)
+Stage 05 output: 06-architectural-implications.txt (R10; R9 reviewed)
 Coordinator review: reviews/05A-coordinator-review.txt (R1, IQ1-IQ7)
 Completed independent assignment:
      assignments/05B-comprehensive-review.txt (R1, review delivered)
 Review: reviews/05B-independent-review.txt (R13, repair required)
+Coordinator review: reviews/05B-coordinator-review.txt (R1)
+Current assignment: assignments/05B-targeted-re-review.txt (R1)
+Pending: reviews/05B-targeted-re-review.txt (owner-designated reviewer)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
