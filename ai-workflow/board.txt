@@ -438,9 +438,12 @@ DONE 05.B independent R10 / plan R181: B2 AI-006..010 assessed;
 DONE 05.B independent R11 / plan R182: B3 AI-011..014 assessed;
      real effect fences, callback progress, claim and demand lifetime.
      d52f7e5cebf44f9370c7f9cc0cc08566e3df8a3b
-NOW  Stage 05 OPEN; B1-B3 complete, B4-B5 pending.
-NEXT Independent reviewer starts AI-015 R9 line 1396 through AI-018;
-     then B5 and full coverage/disposition; IPF-003 repair retained.
+DONE 05.B independent R12 / plan R183: B4 AI-015..018 assessed;
+     all 18 assessed; IPF-004/005 nonblocking; IPF-003 required.
+     b4b360f45b474f3224eaabe47ef5893e30812658
+NOW  Stage 05 OPEN; B1-B4 complete, B5 integrated audit pending.
+NEXT Independent reviewer assesses full coverage, questions, tests,
+     IQ1-IQ7 and prior controls; explicit final recommendation.
      Owner separately decides closure and subsequent design direction.
      No architecture adoption, implementation, tests or intake changes.
 Reviews (relative to design/working/contract-inventory-01/):
@@ -489,7 +492,7 @@ Stage 05 output: 06-architectural-implications.txt (R9)
 Coordinator review: reviews/05A-coordinator-review.txt (R1, IQ1-IQ7)
 Current assignment:
      assignments/05B-comprehensive-review.txt (R1, reviewer designated)
-Review: reviews/05B-independent-review.txt (R11, B3 complete; B4-B5 pending)
+Review: reviews/05B-independent-review.txt (R12, B4 complete; B5 pending)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
