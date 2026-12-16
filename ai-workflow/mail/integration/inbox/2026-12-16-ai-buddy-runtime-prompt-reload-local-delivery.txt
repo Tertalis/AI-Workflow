@@ -1,0 +1,60 @@
+TERTALIS COORDINATION MESSAGE
+=============================
+
+FROM
+Principal design coordinator, delegated AI Buddy implementer delivery
+
+TO
+integration
+
+SUBJECT
+Runtime prompt composition increments 1-2 local candidate
+
+STATUS
+completion
+
+CONTEXT
+Owner authorized delegation. Approved plan R1 and request/delegation
+in ai-buddy inbox. The delegated agent completed the first usable
+increment on an exact local checkout of Tertalis/Tertalis-AI-Buddy
+integration 9e556184d6cca99ec42f30f07af3a6fd1f845822.
+Local committed candidate:
+  2f838daa3115b373c4685b0bf9ef7a583ae0cbdb
+Direct parent 9e556184d6cca99ec42f30f07af3a6fd1f845822.
+Working tree clean; no push, verified remote remains 9e556184.
+Pinned platform 9cb9b39e unchanged; all 12 changed paths are owned
+Application code/docs/config or Application tests. 416 added,
+40 removed lines. No changes to shared platform or main.
+
+DELIVERY
+Manual terminal /prompt-config and /prompt-reload [on|off], browser
+Developer tools Inspect active and Reload from disk/with/without editor.
+Committed/base local selection, explicit path compatibility, partial
+hand overrides and distinct ignored editor overlay, source/mask
+inspection, validated reload proposals, staged run-local activation
+after actual accepted Job, revision/digest, existing prepared inference
+text/offered actions retained. Existing startup structural validation;
+representative reload render probes, real per-context checks retained.
+No preview, editor write/visual UI, filesystem watcher or independent
+Pack contributions yet. Remaining increments require further work.
+
+VERIFICATION AND LIMITS
+Delegated implementer reports final focused 50 Python tests in
+test_promptTemplates.py and test_checkpointG.py passed; 13 Node UI
+tests passed. Linux Python 3.13.5 using external test-only stand-ins
+for Python 3.15 sentinel and uuid.uuid7, scripted provider. No stand-in
+source committed. Earlier full app suite (before final probe
+refinement and extra browser bridge test) 243 passed and four
+checkpointE failures; all four reproduced in pristine baseline
+under identical stand-ins. Final focused tests rerun, not second full
+suite. Compileall, diff/ignore checks passed. Real RuntimeHost with
+stub provider and bridge exercised; not actual browser/real model or
+Windows Python 3.15. Coordinator inspected actual diff and local
+commit/parent/clean tree; independently ran 13 passing Node tests
+during review. No target-environment validation or acceptance inferred.
+
+NEXT
+Owner publication decision, then Windows Python 3.15 verification
+and actual browser/VSCode live use before Integration acceptance.
+Retain existing owner, no competing implementer or further increment
+started. Local candidate only; do not infer published branch status.
