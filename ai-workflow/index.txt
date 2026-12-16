@@ -222,7 +222,7 @@ Practical templates
 
 Design investigation navigation (existing principal design activity)
 --------------------------------------------------------------------
-Contract Inventory 01: design-only, Tertalis/Tertalis integration.
+Contract Inventory 01: COMPLETE; design-only, Tertalis/Tertalis integration.
 Design coordinator: principal architecture/design conversation; design owner
 retains terminology and architecture decisions. A separate owner-designated
 investigator performs bounded extraction assignments. No new implementation
@@ -325,7 +325,7 @@ Stage 04 closed under owner direction; no operative adoption.
 Completed assignment 05.A:
   design/working/contract-inventory-01/assignments/
   05A-architectural-implications.txt
-Output: 06-architectural-implications.txt (R10, R9 reviewed).
+Output: 06-architectural-implications.txt (R11, closed; R10 reviewed).
 Coordinator review: reviews/05A-coordinator-review.txt (R1, IQ1-IQ7).
 Completed independent assignment:
   design/working/contract-inventory-01/assignments/
@@ -333,14 +333,15 @@ Completed independent assignment:
 Independent review: reviews/05B-independent-review.txt (R13).
 Coordinator review: reviews/05B-coordinator-review.txt (R1).
 All seven IPF findings repaired (IPF-003 required, six nonblocking).
-Current assignment (awaiting owner-designated independent reviewer):
+Completed targeted re-review assignment:
   design/working/contract-inventory-01/assignments/
   05B-targeted-re-review.txt
-Pending review: reviews/05B-targeted-re-review.txt.
-Stage 05 open; targeted independent review before separate owner
-closure. No architecture adoption, implementation or tests.
-Design records and plan R185: Tertalis/Tertalis integration,
-cb23745192de6daf24e7bcd5f9a1d0768489d323.
+Targeted review: reviews/05B-targeted-re-review.txt (R1, accepted).
+Stage 05 and Contract Inventory 01 closed under owner direction.
+No further assignment; existing principal design investigation open.
+No architecture adoption, implementation or tests.
+Design records and plan R187: Tertalis/Tertalis integration,
+5e2734090738f366122cae55e51201b02b4a91dc.
 Operational board/index: Tertalis/AI-Workflow integration.
 No change to the completed checkpoint evidence or glossary.
 Report to the principal design coordinator through the owner. Check live plan,
