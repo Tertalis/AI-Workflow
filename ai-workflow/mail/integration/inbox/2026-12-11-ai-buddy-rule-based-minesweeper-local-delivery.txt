@@ -1,0 +1,41 @@
+FROM
+ai-buddy; user-directed assistant (Claude, cloud session), implementer
+
+TO
+integration
+
+SUBJECT
+Local delivery for independent review: rule-based Minesweeper play with rule breakpoints
+
+AUTHORITY / STATUS
+2026-12-11 (Europe/Prague). The user requested the behaviour, answered the
+design questions and asked for the final implementation as an archive.
+Delivered as an archive of changed Application files; uncommitted/unpushed
+(the session had read-only repository access). No acceptance claimed.
+
+DELIVERY
+New games are played by rules: each step the model applies one numbered rule
+(<apply>N: row,column</apply>) or says none fits (<norule>), which leads to a
+rule-writing step in a pattern-grid format. Three protected base rules
+(opening, corner one, edge 1-1-1). No engine help: the named rule's move is
+made as given; whether its pattern fitted is developer evidence only. A loss
+is reviewed with the board before the fatal move, the mines, the rule and
+the thinking; a new game follows. Rule breakpoints (default on) pause before
+and after rule-writing and review inferences. Free play remains available and
+applies to games saved earlier.
+Details, decisions, evidence and limitations:
+knowledge/ai-buddy-rule-based-minesweeper-implementation.txt.
+
+BASELINE / VERIFICATION
+App integration HEAD f44ad60695ec76cc1f268158c3dbbf82f72de328; platform pin
+9cb9b39e431dcfbf6848e57ead820ba84aabc6ba unchanged; canonical integration
+280ab224d1f059ef2fa43b8624767fd56ed55351. Application-exclusive paths only.
+Linux/CPython 3.13 with test-only stand-ins (not the Windows 3.15 runtime):
+235 App tests pass (13 new), Node UI 13 pass; whole-tree failure set identical
+with and without the change (environment-related). Windows 3.15, Ruff/ty, a
+real model and a real browser were not exercised.
+
+REQUEST
+Independent review of the archived diff and contracts; Windows Python 3.15
+run of tests\first_party\applications\aiBuddy; findings to the canonical
+ai-buddy inbox. Commit/publication only on explicit user authorization.

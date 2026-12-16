@@ -1,3 +1,12 @@
+CURRENT HANDOFF - RULE-BASED MINESWEEPER, 2026-12-11
+--------------------------------------------------
+Read knowledge/ai-buddy-rule-based-minesweeper-implementation.txt and the
+delivery mail/integration/inbox/2026-12-11-ai-buddy-rule-based-minesweeper-local-delivery.txt.
+The change arrived as an archive of Application files on top of App
+integration f44ad60695ec76cc1f268158c3dbbf82f72de328; apply it, run the AI
+Buddy tests on Windows Python 3.15, then review. Next: independent review;
+findings to the canonical ai-buddy inbox. No commit/push authorized yet.
+
 CURRENT HANDOFF - COMPOSITION HOLD FOLLOW-UP, 2026-12-03
 ------------------------------------------------------
 

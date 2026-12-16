@@ -1,6 +1,22 @@
 TERTALIS AI BUDDY WORKSTREAM STATE
 =================================
 
+RULE-BASED MINESWEEPER - LOCAL DELIVERY, 2026-12-11
+--------------------------------------------------
+User requested rule-based Minesweeper play and breakpoints around rule work,
+answered design questions, and asked for the result as an archive. Implemented
+by a user-directed assistant (Claude); Application-exclusive paths only. Moves
+apply numbered rules (<apply>/<norule>), new rules use a pattern-grid format,
+three protected base rules, no engine help (match recorded as developer
+evidence only), loss review with the board before the fatal move then a new
+game, rule breakpoints on by default. Free play kept for earlier games.
+Baseline App f44ad606 / platform 9cb9b39e unchanged. Linux CPython 3.13 with
+test-only stand-ins: 235 App tests (13 new) and Node UI 13 pass; Windows 3.15,
+Ruff/ty, real model and browser not exercised. Uncommitted/unpushed archive.
+Evidence: knowledge/ai-buddy-rule-based-minesweeper-implementation.txt.
+Delivery: mail/integration/inbox/2026-12-11-ai-buddy-rule-based-minesweeper-local-delivery.txt.
+Independent review pending.
+
 INDEPENDENT REVIEW CORRECTIONS R2 AND R3
 --------------------------------------
 User authorized implementation and publication. App integration commit

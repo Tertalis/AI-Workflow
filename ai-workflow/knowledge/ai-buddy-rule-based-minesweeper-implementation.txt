@@ -1,0 +1,140 @@
+AI BUDDY - RULE-BASED MINESWEEPER LOCAL DELIVERY
+================================================
+Owner/implementer: user-directed assistant (Claude, cloud session), AI Buddy thread.
+Date: 2026-12-11 (Europe/Prague).
+Authority: the user requested this behaviour, answered the implementer's design
+questions on 2026-12-11 and asked for the final implementation as an archive.
+Status: local implementation, delivered as an archive of changed files. No commit,
+push, remote receipt, new accepted SHA or shared-source change is claimed. The
+session had read-only access to both repositories. Independent review pending.
+
+BASELINE / OWNERSHIP
+Application repository Tertalis/Tertalis-AI-Buddy, branch integration, HEAD
+f44ad60695ec76cc1f268158c3dbbf82f72de328. Accepted platform pin unchanged:
+9cb9b39e431dcfbf6848e57ead820ba84aabc6ba. Canonical coordination read at
+Tertalis/Tertalis integration 280ab224d1f059ef2fa43b8624767fd56ed55351.
+Changed paths are Application-exclusive only: first-party/applications/aiBuddy/
+and tests/first_party/applications/aiBuddy/. No backend/, shared first-party,
+root setup or platform design file changed. Tertalis is reused, not extended.
+
+USER REQUIREMENTS (as agreed)
+- While a Minesweeper game runs, moves are made by applying rules.
+- Base rules: (1) every cell hidden -> reveal a random cell; (2) corner one:
+  in the 3x3 "... / .11 / .1#" the centre 1 has one hidden neighbour, so the
+  # is a mine -> flag (all orientations); (3) edge 1-1-1: with the board edge
+  just beyond the first "#1." row, the third # beside the third 1 is safe ->
+  reveal (all orientations). Readings confirmed by the user.
+- The LLM sees the rules and the board and must apply one rule, or, when none
+  applies, create a new rule. No help: the LLM makes the choice.
+- New and revised rules are written as a pattern grid plus text (user choice).
+- After a loss: review with the board before the fatal move, the cell, the
+  rule, and the mines; then a new game (user choice).
+- Breakpoints before the prompt is sent and after the response for rule
+  creation and rule change, to see the natural-language prompt and response.
+
+DELIVERED BEHAVIOUR / CONTRACT DECISIONS
+- Game record field play "rules" | "free". aiBuddy.minesweeper.play default
+  "rules"; aiBuddy.debug.game.start@1 accepts play; /game ... rules|free.
+  Games saved earlier have no field and remain free play (unchanged
+  behaviour, including related user input acting on the game).
+- Definition format (parseRuleDefinition / ruleDefinitionText): name, why,
+  action reveal|flag, symmetry all|none, pattern rows of <= 7x7 symbols
+  # F . 1-8 n o - ? R M. Base rules may use "when: every cell is hidden".
+  Parse errors are short reasons shown to the model in the next prompt.
+- pack/rules.json gains three protected base rules with stable baseIds
+  (minesweeper.opening, minesweeper.corner-one, minesweeper.edge-one-one-one).
+  They are seeded when a rules game is first prepared, once per instance
+  (a retired base rule is never recreated), so existing instances, rule
+  numbering of free play and the Checkpoint E contracts are unchanged.
+- Rules undertaking phases (work.rulePhase): play offers only
+  <apply>N: row,column</apply> (appliesPerStep, default 1) and
+  <norule>why</norule> (plus say/remember/intend/stop); write-rule offers
+  <rule>, <revise>N: definition</revise>, <retire>; then play again. Rule play
+  shows only active minesweeper rules with a definition, with their grids.
+  User review 2026-12-11: play prompts omit who started the game and the
+  "(protected)" markers (neither helps choose a rule); rule writing and the
+  review keep "(protected)" so the model knows what it cannot change.
+  Instructions live in prompt-parts.json5 (user requirement): rule-format
+  error reasons are phrases ruleDefinition.<code>, refused applications
+  applyRefused.*, the empty-<norule> fallback rulePlay.no_reason. Rules are
+  generated content; parser keywords/symbols remain syntax in code. Outcome
+  reports (move results, "new rule ...") stay in code like the existing ones.
+- No help: the engine makes the move the named rule specifies at the cell the
+  model gave, without checking the pattern. ruleTargets() records whether the
+  pattern really was there (move.ruleMatched) as developer evidence only;
+  never rendered in prompts. /board! and the browser game panel show it.
+- Loss: game.lostBy keeps the board before the move, cell, op, rule id/name/
+  text as applied and the step's thinking. The investigation of a rules game
+  (phase "review") shows that board, the same board with all mines and the
+  fatal cell (*), the rule text and the thinking, plus the format; it may
+  write/revise/retire rules. On completion (newGameAfterReview, default true)
+  a new rules game undertaking starts with the lost game's size.
+- Rule breakpoints: inference inputs.ruleWork marks write-rule and review
+  inferences. Run-scoped debugger ruleBreakpoints (default
+  aiBuddy.ruleBreakpointsAtStart true; capability action rule-mode). The
+  step pauses before execution and after generation exactly as breakpoint
+  mode does, pause reason "rule"; edit/continue/retry unchanged. Host:
+  setBreakOnRuleWork, loop flag ruleBreakpoints, bridge target
+  aiBuddy.ruleBreakpoints, header toggle "Rule breaks", panel title
+  "Rule work: ...". Terminal: /break rules on|off, --no-rule-break; a rule
+  prompt pause prints the prompt, an output pause prints the response.
+- Prompt configuration: actions apply/norule; parts action.apply,
+  action.norule, action.patternRule, action.patternRuleEdits; the rules part
+  branches on fact minesweeperRules; new facts minesweeperRules,
+  playsByRules, writesPatternRules; scalar appliesPerStep; rulePlay.* and two
+  stepLines phrases. All new text is ASCII.
+- Developer rules in the minesweeper scope with a "pattern:"/"when:" line are
+  parsed as definitions (/rule, /revise-rule; write \n between lines).
+
+BREAKPOINT INTERVENTIONS (user request 2026-12-11, same delivery)
+- Continue sends an edited prompt (prompt pause) or response (output
+  pause); the browser "Replace prompt"/"Replace response" button is gone
+  (capabilities replace-prompt/replace-output and terminal /edit remain).
+- Follow up (browser button, terminal /ask <text>) at any response pause,
+  valid or invalid: pause phase "follow-up" shows the conversation; the
+  message is sent as one tertalis.llm.messages@1 query (existing Tertalis
+  structured messages; the llama.cpp driver accepts it on both paths):
+  prompt as submitted, the model's own response, earlier follow-up turns,
+  the message. Reply stored in inference.followUp; the response to act on
+  is unchanged unless "Use this reply" (/use [n]) replaces it. Agreed with
+  the user: later prompts never contain the follow-up conversation; each
+  follow-up carries all earlier ones. Empty message returns to the
+  response; interrupting keeps the message at the follow-up breakpoint;
+  Retry moves the turns into the rejected attempt.
+- Accept anyway (browser button, /accept) only for responses failing the
+  format check: lenient reader, intervention accepted-unchecked, warning
+  accepted-without-format-check. A valid response is refused (use Continue).
+
+SOURCE AREAS
+pack/codeEntry.py (version 17): settings, newGame play, definition parser,
+symmetries, diagnostic matcher, seeding, prepare/situation/rules rendering,
+_applyRule, processing, debugger. pack/prompt-parts.json5, pack/rules.json,
+pack/ui/model.mjs, panels/header.mjs, panels/game.mjs, host/buddyLoop.py,
+host/frontendBridge.py, run.py, README.md, prompt-configuration.md,
+ai-buddy-implementation-design.txt (section 21). Tests: new test_rulePlay.py
+(13 cases); test_checkpointD/E use play "free" for free-play contracts;
+test_checkpointG loop flags include ruleBreakpoints; conftest fixture knows
+apply/norule; ui.test.mjs adds one case.
+
+EVIDENCE (implementer environment; NOT the project's Windows runtime)
+Linux, CPython 3.13.18 (no 3.15 available, no network for installs), with a
+test-only stand-in outside the repository for 3.15 builtin sentinel,
+uuid.uuid7 and the json5 package (a minimal JSON5 reader). Node 22.
+- tests/first_party/applications/aiBuddy: 244 passed (222 before; 22 new:
+  test_rulePlay.py 13, test_breakpointFollowUp.py 9),
+  including the Node UI suite (13 Node tests pass directly as well).
+- Whole tests/ tree with and without the change: identical failure sets
+  apart from one timing-flaky telemetry test that failed only in the
+  baseline run (passes 3/3 alone). The remaining 34 failures and 6
+  collection errors are environment-related (Linux/3.13) and pre-exist.
+- Rendered play, rule-writing and review prompts were read in full.
+Not verified: Windows Python 3.15 runs, Ruff/ty (not installed), a real
+model or llama-server run, actual browser rendering of the new toggle/panel.
+
+LIMITATIONS / FOLLOW-UPS
+- Loss review -> new game repeats while games are lost; there is no limit
+  besides stopping or abandoning the undertaking (/abandon game).
+- The opening rule always picks the random cell; a cell given with it is
+  ignored. Guess rules written by the model are allowed and reviewed on loss.
+- Base rules are protected; a misapplied protected rule can only lead to a
+  new or revised rule of the model's own (developer may /unprotect).
