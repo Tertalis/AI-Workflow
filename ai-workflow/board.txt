@@ -1,6 +1,17 @@
 TERTALIS DEVELOPMENT BOARD
 =========================
 
+AI BUDDY RUNTIME PROMPT COMPOSITION - 2026-12-16
+DONE Owner-approved plan and delegated increments 1-2 local delivery.
+DONE Owner authorized candidate publication; App integration
+     8950af0fa7bb7b4dfe8abb4fa5a9c175b3916091
+     exact reviewed local tree, pinned platform unchanged.
+NOW  Manual reload and config inspection published; 50 focused Python
+     (Linux 3.13 with stand-ins), 13 Node tests passed. Windows 3.15
+     and actual browser/VSCode not verified. Not Integration accepted.
+NEXT User tests live reload; review before separate next increment.
+     Preview, visual editor, writing and auto-watch not started.
+
 
 PUBLICATION UPDATE - 2026-12-03
 The user authorized commit and push. AI Buddy commit

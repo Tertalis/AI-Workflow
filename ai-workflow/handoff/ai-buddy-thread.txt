@@ -1,3 +1,20 @@
+CURRENT HANDOFF - PROMPT RELOAD PUBLICATION, 2026-12-16
+-------------------------------------------------------
+Owner authorized publication of increments 1-2. Current observed
+Tertalis/Tertalis-AI-Buddy integration:
+  8950af0fa7bb7b4dfe8abb4fa5a9c175b3916091
+Identical complete tree d398268255c960d3cba3a3269a8ec2c8105753a1
+to reviewed local 2f838daa3115b373c4685b0bf9ef7a583ae0cbdb;
+pinned Tertalis 9cb9b39e unchanged. Verified remote parent/tree and
+12 changed Application-only paths. Read current STATE, plan at
+knowledge/ai-buddy-runtime-prompt-composition-plan.txt, integration
+inbox local delivery 2026-12-16 and publication record.
+NEXT: owner tests on Windows Python 3.15 and actual browser/VSCode,
+then assess acceptance and authorize subsequent increments separately.
+Manual reload completed; preview, editor write/visual UI and watch
+not started. No new platform adoption or source change. Prior local
+delivery handoffs remain historical, not current branch status.
+
 CURRENT HANDOFF - RULE-BASED MINESWEEPER, 2026-12-11
 --------------------------------------------------
 Read knowledge/ai-buddy-rule-based-minesweeper-implementation.txt and the

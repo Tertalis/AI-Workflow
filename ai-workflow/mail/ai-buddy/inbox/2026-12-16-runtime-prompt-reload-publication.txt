@@ -1,0 +1,44 @@
+TERTALIS COORDINATION MESSAGE
+=============================
+
+FROM
+Principal design coordinator
+
+TO
+ai-buddy
+
+SUBJECT
+Owner-authorized runtime prompt reload candidate published
+
+STATUS
+completion
+
+CONTEXT
+Local candidate 2f838daa3115b373c4685b0bf9ef7a583ae0cbdb was reviewed
+and owner authorized publication. Ordinary Git push could not obtain
+write credentials. Authorized GitHub connection published the exact
+same full tree and direct parent with different commit metadata.
+Published App integration 8950af0fa7bb7b4dfe8abb4fa5a9c175b3916091
+Parent 9e556184d6cca99ec42f30f07af3a6fd1f845822
+Tree d398268255c960d3cba3a3269a8ec2c8105753a1
+Verified expected parent, one forward/zero behind, exactly 12 App-only
+changed paths and exact tree identity. Pinned Tertalis unchanged.
+
+REQUEST / INFORMATION
+Try /prompt-config, edit a local prompt file in VS Code, save, then
+/prompt-reload (or browser Developer tools Reload from disk).
+Confirm a newly prepared prompt uses the new configuration while an
+existing prepared prompt/permissions remain unaffected. Invalid
+candidate should leave prior active revision/digest intact.
+
+VERIFICATION AND LIMITS
+50 focused Python tests and 13 Node tests passed; Linux 3.13 with
+external test-only compatibility stand-ins; earlier 243 passed and
+four inherited baseline failures under same stand-ins. Target Windows
+Python 3.15, full final suite, real browser and model unverified.
+Not Integration acceptance or platform adoption.
+
+NEXT
+Owner verifies live behavior and target environment. Preview,
+visual composer, editor overlay writing and automatic file watching
+remain separate subsequent increments, not started. No new assignment.
