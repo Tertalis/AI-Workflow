@@ -448,11 +448,14 @@ DONE Owner/coordinator accepted all seven IPF findings on 2026-12-16.
      Required IPF-003 and six nonblocking repairs materialized in R10;
      coordinator review R1, targeted review assignment R1, plan R185.
      cb23745192de6daf24e7bcd5f9a1d0768489d323
-NOW  Stage 05 OPEN; targeted independent re-review pending.
-NEXT Owner-designated independent reviewer verifies the bounded repairs
-     and regressions, materializes recommendation; separate owner
-     closure and direction decision. No architecture adoption,
-     implementation, tests or intake changes.
+DONE 05.B targeted independent re-review R1 / plan R186 complete.
+     All seven IPF repairs satisfied; no additional required repair.
+     3856eb9dda4c860bce92ed1f1ac1ed3b75627d51
+NOW  Stage 05 OPEN; READY FOR COORDINATOR CLOSURE REVIEW.
+NEXT Owner/coordinator assesses targeted review and separately decides
+     Stage 05 closure and subsequent design direction. No further
+     assignment, architecture adoption, implementation, tests or
+     intake changes.
 Reviews (relative to design/working/contract-inventory-01/):
      reviews/01B-coordinator-review.txt
      reviews/01C-coordinator-review.txt
@@ -499,10 +502,10 @@ Stage 05 output: 06-architectural-implications.txt (R10; R9 reviewed)
 Coordinator review: reviews/05A-coordinator-review.txt (R1, IQ1-IQ7)
 Completed independent assignment:
      assignments/05B-comprehensive-review.txt (R1, review delivered)
-Review: reviews/05B-independent-review.txt (R13, repair required)
+Review: reviews/05B-independent-review.txt (R13, historical disposition)
 Coordinator review: reviews/05B-coordinator-review.txt (R1)
-Current assignment: assignments/05B-targeted-re-review.txt (R1)
-Pending: reviews/05B-targeted-re-review.txt (owner-designated reviewer)
+Completed assignment: assignments/05B-targeted-re-review.txt (R1)
+Targeted review: reviews/05B-targeted-re-review.txt (R1, complete)
 Design paths above are in Tertalis/Tertalis, integration.
 State/handoff for Contract Inventory:
      design/working/contract-inventory-01/01-investigation-plan.txt
