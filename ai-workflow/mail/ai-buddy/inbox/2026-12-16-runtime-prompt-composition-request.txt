@@ -1,0 +1,46 @@
+TERTALIS COORDINATION MESSAGE
+=============================
+
+FROM
+Principal design coordinator (owner-approved prompt composition scope)
+
+TO
+ai-buddy
+
+SUBJECT
+Implement runtime prompt composition and local configuration layers
+
+STATUS
+request
+
+CONTEXT
+The owner approved a bounded implementation plan to make the current
+AI Buddy prompt system editable and reloadable while running. The
+owner specifically confirmed the name.local.ext ignored-file convention
+and allowed a third kind where overwriting hand-edited local is undesirable.
+
+REQUEST / INFORMATION
+Read ai-workflow/knowledge/ai-buddy-runtime-prompt-composition-plan.txt
+R1. Existing ai-buddy workstream owns implementation. Start with manual
+reload and validated active snapshot; preview, UI composer and safe
+save/restore follow. Preserve existing JSON5 syntax, existing explicit
+path/overrides and selected inference semantics. Separate generated
+prompt-editor.local.json5 from hand-authored local/default files.
+No new generalized prompt facility or actual platform change.
+
+OWNERSHIP EXPECTATION
+Existing AI Buddy owner-designated implementer, no new workstream.
+Observed published App 9e556184d6cca99ec42f30f07af3a6fd1f845822,
+recorded platform 9cb9b39e431dcfbf6848e57ead820ba84aabc6ba.
+Confirm actual local state and previous review/delivery statuses before
+starting; do not overwrite local work or infer acceptance/upgrade.
+
+BLOCKING
+No new platform dependency planned. Escalate genuine capability gaps
+or unresolved file/activation semantics before violating scope.
+No claim of a started session, code publication, or new acceptance.
+
+REPORT BACK
+Report bounded increments, exact refs, code/test evidence, limitations,
+and user-testable behavior through canonical workflow. Keep current
+state/handoff accurate; follow ordinary publication/acceptance gates.

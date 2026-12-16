@@ -1,0 +1,145 @@
+AI BUDDY - RUNTIME PROMPT COMPOSITION
+=====================================
+
+Revision: 1. Owner approved bounded implementation plan, 2026-12-16.
+Semantic owner: existing ai-buddy application workstream.
+Working repository: Tertalis/Tertalis-AI-Buddy, integration.
+Observed published Application baseline:
+  9e556184d6cca99ec42f30f07af3a6fd1f845822
+Recorded pinned platform:
+  9cb9b39e431dcfbf6848e57ead820ba84aabc6ba
+Canonical coordination: Tertalis/AI-Workflow, integration.
+Existing principal design coordinator routes this scope to the
+existing Application owner; no new workstream or active session
+presumed. The observed App HEAD is not a new acceptance assertion.
+
+01. Objective and scope
+-----------------------
+
+Make prompt experimentation usable while Buddy continues to run:
+edit from VS Code or developer UI, preview against actual state,
+reload/activate without restart, keep original prepared inference
+text and actual permissions. Use existing JSON5 renderer and
+executor; no platform change, dependency adoption, general contract
+framework, independent Pack contribution or model behavior claim.
+Closed Contract Inventory is design pressure, not operative change.
+
+02. Files and ownership
+-----------------------
+
+Follow the existing name.local.ext convention for ignored local
+configuration. Retain committed prompt-template.json5 and
+prompt-parts.json5 as defaults. In absence of an explicitly selected
+base path, optional prompt-template.local.json5 and
+prompt-parts.local.json5 replace their respective defaults.
+Existing --prompt-template, --prompt-parts and --prompt-overrides
+selection and format compatibility must continue to work; explicit
+path selection beats default/local discovery for its base.
+Optional prompt-overrides.local.json5 is a hand-authored partial
+override when no explicit override path was selected. Use existing
+named-definition replacement, not new deep merge semantics.
+
+Use a separate prompt-editor.local.json5 (same partial JSON5
+override format) for UI-generated saved overrides, not a rewrite
+of committed defaults or hand-edited local files. Explicitly show
+effective precedence: selected/default-or-local base, selected
+hand-authored partial override, then explicitly active UI overlay.
+Show which source supplies each edited definition, differences and
+UI overrides masking lower changes. Offer clear/reset per definition
+and disable/clear the UI overlay; reload lower files without silently
+discarding UI changes, show conflict/masking rather than pretending
+the underlying change took effect. Preserve the existing CLI override
+meaning and document how to disable the editor layer. No arbitrary
+browser file path writes; only a fixed, application-owned ignored
+editor overlay (verify ignore rules). Keep draft, saved and active
+identities distinct. A generated overlay may be JSON-compatible
+JSON5; never reserialize the hand-authored JSON5/comment source.
+Atomic write of editor overlay only after validation; compare
+observed file content/hash and reject stale multi-tab/external edits.
+Do not claim filesystem-wide compare-and-swap if not supported by
+actual managed I/O; explain the remaining external-write race and
+fail on observed conflicts. If implementation reveals a materially
+different ownership/precedence need, escalate to owner before change.
+
+03. Increment sequence and behavior
+-----------------------------------
+
+1: Reuse _PromptBundle, _loadPromptBundle, _promptBundle and existing
+   render validation. Store validated active snapshot and revision/
+   digest with run-local owner. Load candidate through managed I/O,
+   validate before activation. A failed parse, reference, mandatory
+   context or action validation keeps the active snapshot unchanged.
+   Validate representative supported active/passive contexts; retain
+   actual render-time checks, no claim testing every future state.
+   Serialize publication on the actual executor lane; no in-flight
+   inference interruption or mutation of a prepared/generated record.
+   Snapshot identity and actual offered actions remain attached to
+   the old inference on retry, follow-up, resume and restart. New
+   preparation uses newly activated configuration; distinguish
+   processing-time wording from already selected interpretation.
+   No implicit replay, reschedule or hidden lifecycle changes.
+2: Add terminal and browser manual Reload with active digest,
+   pending/result/error and actual activation status. No success
+   before completion. Use existing BuddyLoop query/developerJob,
+   explicit bridge allow-lists; no new unrestricted IO capability.
+   Snapshot consistency per render, including helper phrases.
+3: Preview real selected/specified context using the same renderer.
+   Refactor context gathering away from prepareCycle mutations:
+   no Job scheduling changes, cursor/notice consumption, inference
+   allocation, memory writes, provider call or delivery. Preview
+   exact rendered text, ordered section/source/omission evidence,
+   eligible/offered actions, digest, characters and exact tokens only
+   where actually available; label estimates or absence separately.
+   Preview does not claim a later changing state will match it.
+4: Developer Prompt Composer panel, active/memory-processing/
+   salient-subjects roots, reorder/add/remove and conditional
+   inclusion, edit named definitions/text/references; advanced JSON5
+   editor for constructs not covered visually. Required context and
+   action prerequisites preserved by actual validator. Draft preview,
+   Apply, Save, Discard, Reload and reset controls with source status.
+   Follow module manifest and existing frontend conventions.
+5: Save/restore fixed editor overlay, stale revision and external
+   changes conflict detection, clear overrides; explicit Apply and
+   Save semantics (unsaved active changes not promised after restart).
+6: Optional automatic file watching after manual reload works.
+   Debounced/coherent candidate read and same activation gate;
+   never compounding invalid intermediate multi-file writes. No
+   provider calls just because files changed. Avoid polling on idle
+   executor lane; if support needs platform change, defer/report.
+
+Each increment should leave a usable feature; no mandatory wait for
+all six steps before owner tries manual reload. Prefer small changes
+and concrete behavior over generic abstraction. Do not select or
+implement future independent Pack contributions now.
+
+04. Verification
+----------------
+
+Use existing application tests and scripted provider, Node UI tests,
+and Windows Python 3.15 plus real browser checks where accessible.
+Verify unchanged configuration parity; startup/local/explicit/overlay
+precedence; invalid file and runtime prerequisites reject; reload
+while idle/paused/running, old prepared/generated/retry permissions,
+new prep, restart, two Apps/configuration isolation; read-only preview
+with no committed effects or model calls; actual reordered content
+and selected data; editor save/readback/restore, comments and lower
+files unchanged; external edits and stale browser revisions, overlay
+reset, invalid drafts not activated or saved; optional watch errors
+and debounce. State actual tests and environment, do not misrepresent
+Linux stand-ins as Windows/Python 3.15 confirmation. Inspect actual
+source paths and existing tests before edits. No real model required
+to prove mechanical orchestration; user can perform behavior checks.
+
+05. Handoff and boundaries
+--------------------------
+
+Existing ai-buddy workstream remains source owner; confirm current
+local repository/dirty work and reconcile latest published HEAD vs
+older local-only coordination records. This is the owner-approved
+scope, not authorization to overwrite any local files, claim a new
+implementation owner, directly publish unreviewed App code or
+change platform ownership. Report actual implementation, test
+results, limits, and any reusable platform pressure separately.
+No unrelated work, prior-review rewriting, shared runtime edits or
+platform adoption. Publication/acceptance follows ordinary workflow
+and owner direction. Existing principal design investigation open.
