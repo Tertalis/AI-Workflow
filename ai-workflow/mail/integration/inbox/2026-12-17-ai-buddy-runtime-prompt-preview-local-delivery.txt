@@ -1,0 +1,39 @@
+TERTALIS COORDINATION MESSAGE
+=============================
+FROM Principal design coordinator (delegated AI Buddy implementation)
+TO integration
+SUBJECT AI Buddy runtime prompt revision correction and preview local delivery
+STATUS completion (local delivery only)
+
+RUNTIME PROMPT COMPOSITION - INCREMENT 3 LOCAL DELIVERY, 2026-12-17
+-------------------------------------------------------------------
+Owner reported prior Windows tests green and manual testing as far as
+possible, with unchanged reload revision defect; authorized continuation.
+Delegated implementation complete at local App commit
+42af9507cc32aa7dd99317af421d6e43eaff91bc, tree
+c846c2008127cced5c90f7fe674ee8d322d2609e, direct parent/current
+published App integration 7cd6e28bc1175222dfb56cd2003c936979deae3c.
+11 App-owned paths; rule restoration and diagnostics preserved, platform
+9cb9b39e unchanged. No App publication or Integration acceptance.
+Stable effective-content revision, provenance-only metadata changes,
+distinct activation token, restored marker across saved-instance restart;
+true no-op writes nothing. Older absent markers start at revision 1.
+Read-only actual renderer preview (terminal /prompt-preview [workId]
+and browser Developer tools), frozen vs fresh/current committed live
+context, trace for fresh render, no state writes/provider/tokenizer calls.
+No deterministic/new unmaterialized game prompt; 256 KiB browser limit,
+terminal fallback. Composer, editor saving and watch remain later.
+Final local App suite 261 passed, Linux Python 3.13 external test-only
+sentinel and uuid7 stand-ins; 14 Node tests passed (independently rerun
+by coordinator); affected Ruff and diff check passed. Coordinator
+reviewed exact parent/tree, scope, revision/rollback and preview logic,
+tests and caveats. Chromium launcher missing payload, actual browser
+unverified; Windows Python 3.15, full platform and real model unverified.
+Next: owner authorizes publication of reviewed candidate, then target
+verification. Separate platform capability-check request unaffected.
+
+Plan increment 3 only; no further assignment or platform adoption.
+Owner publication authorization pending. Coordinator reviewed the local
+candidate; Integration acceptance not claimed. Actual browser verification
+blocked by missing Chromium payload (exit 127). Source hashes and exact
+revision details are in local commit and App prompt-configuration.md.

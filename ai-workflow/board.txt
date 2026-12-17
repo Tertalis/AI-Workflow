@@ -26,12 +26,16 @@ NEXT Independent review if required by owner; no platform adoption.
      See state/ai-buddy.txt for verification limits.
 
 AI BUDDY RUNTIME PROMPT COMPOSITION - 2026-12-17
-DONE Increments 1-2 published at App 8950af0f; owner reports Windows tests
-     green and manual reload testing, with unchanged-revision defect.
-NOW  Owner-authorized delegated revision correction and increment 3
-     read-only preview; implementation based on App 7cd6e28b.
-NEXT Local verification and coordinator review before App publication;
-     composer, editor overlay writes and watch remain later.
+DONE Increments 1-2 published; owner reported green Windows tests
+     and manual testing, with unchanged revision defect.
+DONE Delegated correction and read-only preview local commit 42af9507
+     based on published App integration 7cd6e28b; platform unchanged.
+NOW  Coordinator-reviewed local candidate; 261 App tests (Linux 3.13
+     with stand-ins), 14 Node, affected Ruff/diff check pass.
+     Actual browser, Windows 3.15, real model not verified.
+NEXT Owner authorizes publication and target testing; composer,
+     editor saving and watch remain later. See state/ai-buddy.txt.
+
 
 
 
