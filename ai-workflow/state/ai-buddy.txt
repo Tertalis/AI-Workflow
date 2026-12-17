@@ -1,6 +1,21 @@
 TERTALIS AI BUDDY WORKSTREAM STATE
 =================================
 
+RUNTIME PROMPT COMPOSITION - INCREMENT 4 DELEGATED, 2026-12-17
+---------------------------------------------------------------
+Owner authorized beginning visual Prompt Composer. Delegated to existing
+AI Buddy implementation workstream from published App integration
+637640002b516c7cc878d35e03f92b6b503e6deb (verify current head).
+Plan increment 4: visual editing and ordering of root nodes/conditions,
+named definitions/text/references, advanced JSON5, actual draft preview
+and explicit Apply/Discard/Reload/reset with source status. Draft and
+applied in-memory overlay are separate; no file writes or persistent
+Save until increment 5, no automatic watch. Preserve prepared inference
+records, validate candidate and stale active identities; no platform change.
+Owner explicitly requests no test execution. Tests may be authored but
+not executed; static review only. No target verification of increment 3
+reported in this turn. Local candidate first, separate publication decision.
+
 RUNTIME PROMPT COMPOSITION - INCREMENT 3 PUBLISHED, 2026-12-17
 -------------------------------------------------------------------
 Owner reported prior Windows tests green and manual testing as far as

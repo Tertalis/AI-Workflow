@@ -1,0 +1,28 @@
+TERTALIS COORDINATION MESSAGE
+=============================
+FROM Principal design coordinator
+TO ai-buddy
+SUBJECT Owner-authorized visual prompt composer (increment 4)
+STATUS assignment
+
+RUNTIME PROMPT COMPOSITION - INCREMENT 4 DELEGATED, 2026-12-17
+---------------------------------------------------------------
+Owner authorized beginning visual Prompt Composer. Delegated to existing
+AI Buddy implementation workstream from published App integration
+637640002b516c7cc878d35e03f92b6b503e6deb (verify current head).
+Plan increment 4: visual editing and ordering of root nodes/conditions,
+named definitions/text/references, advanced JSON5, actual draft preview
+and explicit Apply/Discard/Reload/reset with source status. Draft and
+applied in-memory overlay are separate; no file writes or persistent
+Save until increment 5, no automatic watch. Preserve prepared inference
+records, validate candidate and stale active identities; no platform change.
+Owner explicitly requests no test execution. Tests may be authored but
+not executed; static review only. No target verification of increment 3
+reported in this turn. Local candidate first, separate publication decision.
+
+Follow knowledge/ai-buddy-runtime-prompt-composition-plan.txt R1.
+Actual preview and activation use existing validator and executor
+commit evidence. Show masking/provenance and reject stale edits.
+No silent clobbering of active drafts on reload. Preserve lower files
+and ignored local inputs. Unsaved applied changes are run-local only.
+No remote App publication, no platform adoption or later increment.
