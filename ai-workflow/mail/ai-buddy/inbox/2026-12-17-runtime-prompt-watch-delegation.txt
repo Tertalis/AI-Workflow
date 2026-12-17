@@ -1,0 +1,8 @@
+TERTALIS COORDINATION MESSAGE
+=============================
+FROM Principal design coordinator
+TO ai-buddy
+SUBJECT Owner-authorized optional prompt file watching (increment 6)
+STATUS assignment
+
+Owner authorizes final increment 6 per knowledge/ai-buddy-runtime-prompt-composition-plan.txt. Base App integration 9e085ca6e9543398a3bce07de711ce790279c617, previous baseline verification reused. Default-off host watch, debounced coherent file observation, one pending reload, existing validator/executor commit, preserve applied overrides/old inference prompts, explicit status/disable/manual reload. No idle executor polling, model calls, interrupts, file writes, platform changes or adoption. Author cases without test execution. Local delivery then separate publication decision.
