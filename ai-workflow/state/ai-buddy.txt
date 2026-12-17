@@ -1,6 +1,22 @@
 TERTALIS AI BUDDY WORKSTREAM STATE
 =================================
 
+TEST PROMPT ISOLATION CORRECTION - PUBLISHED, 2026-12-17
+----------------------------------------------------
+Fetched App integration cac179d6 and canonical workflow before correction.
+Owner reported 11 failures: reproduced all 11 (71 passed) in affected modules.
+Live ignored prompt-editor.local.json5 disables remember/rule; harness used
+live pack and inherited it, also changing editor-toggle content revisions.
+App integration 1aad9d29e8cd1c0b0f493220a34fdbda497a01b9 pushed/remote verified.
+Default harness now copies pack to per-test temporary root, excluding local
+files and bytecode caches; shares root across test restarts. Explicit custom
+pack roots retained; managed provider grants use the actual isolated root.
+Added regression with invalid local template/parts/override/editor files.
+Windows Python 3.15.0b4: all 272 App tests pass (77.55s); affected Ruff and
+diff checks pass. Only two test files changed. Production/local settings and
+accepted platform snapshot unchanged; no browser/model/full platform run.
+Next: owner reruns tests; no remaining failure in exercised App suite.
+
 RUNTIME PROMPT COMPOSITION - INCREMENT 6 PUBLISHED, 2026-12-17
 -------------------------------------------------------------------
 Owner authorized final planned increment, optional prompt file watching.

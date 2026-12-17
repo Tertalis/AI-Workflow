@@ -1,6 +1,13 @@
 TERTALIS DEVELOPMENT BOARD
 =========================
 
+AI BUDDY TEST PROMPT ISOLATION - 2026-12-17
+DONE Reproduced 11 failures from live local prompt overlay; isolated default
+     test pack. App 1aad9d29 published, 272 App tests/Ruff/diff checks pass.
+NOW  Test-only correction verified on Windows Python 3.15.0b4; local settings
+     and platform unchanged. See state/ai-buddy.txt for scope/limits.
+NEXT Owner reruns target tests; no remaining exercised App failure.
+
 AI BUDDY LOCAL FAILURE CAUSE - 2026-12-17
 DONE Actual configured server capability probe: identity-mismatch.
 NOW  Required pinned source 060b2fea vs actual executable ce045362e;

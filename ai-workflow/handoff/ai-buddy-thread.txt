@@ -1,4 +1,13 @@
-CURRENT HANDOFF - LOCAL CAPABILITY IDENTITY MISMATCH, 2026-12-17
+CURRENT HANDOFF - TEST PROMPT ISOLATION, 2026-12-17
+------------------------------------------------
+App 1aad9d29e8cd1c0b0f493220a34fdbda497a01b9 published after fetch.
+All 11 reported failures reproduced from inherited developer local prompt
+settings; default harness now uses isolated pack excluding local files.
+Explicit custom roots and restart sharing preserved; local settings untouched.
+272 App tests, affected Ruff and diff checks pass on Windows Python 3.15.0b4.
+STATE contains evidence/limits. Next: owner reruns tests. Platform unchanged.
+
+PREVIOUS HANDOFF - LOCAL CAPABILITY IDENTITY MISMATCH, 2026-12-17
 ------------------------------------------------------------
 Actual local capability probe returns identity-mismatch, missingFlags empty:
 configured server ce045362e vs required platform source 060b2fea4ed528810ddc91d48fb22b3e4d63eb85.
