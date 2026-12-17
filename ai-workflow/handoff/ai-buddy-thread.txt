@@ -1,4 +1,13 @@
-CURRENT HANDOFF - RULE COMMAND REGRESSION, 2026-12-17
+CURRENT HANDOFF - EXECUTION FAILURE DIAGNOSTICS, 2026-12-17
+-------------------------------------------------------
+User-directed investigation/diagnostics published at App integration
+7cd6e28bc1175222dfb56cd2003c936979deae3c. 250 App tests and affected Ruff pass.
+Exact failed denial reproduced through simulated launch failure; no proven
+causal link to prompt snapshot commit. STATE records comparison and limits.
+Next: owner obtains stage/conflict/prompt identifiers from actual error and
+llama-server console evidence; no shared platform change or recovery-policy change.
+
+PREVIOUS HANDOFF - RULE COMMAND REGRESSION, 2026-12-17
 --------------------------------------------------
 User-directed local correction on App integration 8950af0f restores
 action.rule wording in pack/prompt-parts.json5, re-enabling rule permission.

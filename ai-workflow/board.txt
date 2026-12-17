@@ -1,6 +1,13 @@
 TERTALIS DEVELOPMENT BOARD
 =========================
 
+AI BUDDY EXECUTION FAILURE DIAGNOSTICS - 2026-12-17
+DONE Compared snapshot commit with parent; reproduced failed admission by
+     simulating launch failure. Published diagnostics App 7cd6e28b.
+NOW  250 App tests/Ruff pass; actual machine cause unconfirmed.
+NEXT Owner reproduces failure with new diagnostics and server console evidence.
+     See state/ai-buddy.txt. No platform adoption or acceptance inferred.
+
 AI BUDDY RULE COMMAND CORRECTION - 2026-12-17
 DONE User-directed implementer restored default action.rule instructions
      and permission; 248 Application tests pass on Windows Python 3.15.0b4.

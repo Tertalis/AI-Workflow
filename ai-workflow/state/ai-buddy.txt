@@ -1,6 +1,24 @@
 TERTALIS AI BUDDY WORKSTREAM STATE
 =================================
 
+EXECUTION FAILURE DIAGNOSTICS - PUBLISHED, 2026-12-17
+--------------------------------------------------
+User requested comparison of prompt snapshot 8950af0f with parent 9e556184
+and investigation of LlmExecutionConflictError: LLM execution denied: failed.
+No shared execution/provider change in that commit; default prompt files only
+changed comments. Local prompt discovery/layering changes may change actual
+prompt content. No causal link to the reported machine failure established.
+Regression reproduces exact failed denial by simulating managed Popen failure:
+transition returns a failed outcome, existing _ensureModel ignores its status,
+then llm.run admission rejects. The ignored return predates snapshot changes.
+App 7cd6e28bc1175222dfb56cd2003c936979deae3c published/remote verified.
+Added safe conflict state/counts, failure stage, model/provider, prompt hash/size
+and prepared configuration identifiers; llm-run records retain errorDiagnostics.
+Windows Python 3.15.0b4: 250 App tests passed (54.77s); affected Ruff passed.
+Platform 9cb9b39e unchanged; no real server/browser/full platform tests claimed.
+Next: owner reproduces actual failure and inspects diagnostics plus server
+console. Adapter-private startup cause remains unavailable to App diagnostics.
+
 RULE COMMAND REGRESSION - PUBLISHED CORRECTION, 2026-12-17
 ----------------------------------------------------
 User designated this assistant implementer for four checkpoint-E failures.
