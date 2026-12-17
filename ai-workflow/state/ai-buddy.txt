@@ -1,13 +1,16 @@
 TERTALIS AI BUDDY WORKSTREAM STATE
 =================================
 
-RUNTIME PROMPT COMPOSITION - INCREMENT 4 LOCAL DELIVERY, 2026-12-17
+RUNTIME PROMPT COMPOSITION - INCREMENT 4 PUBLISHED, 2026-12-17
 -------------------------------------------------------------------
 Owner authorized visual Prompt Composer; delegated implementation complete.
 Local App commit b18cc4f6fb3a5e6a246732af67131874c56a2441,
-tree 80179c9fe6d968e5f6892c0b255fefc82c15738a, direct parent/current
-App integration 637640002b516c7cc878d35e03f92b6b503e6deb.
-12 App-owned paths; platform unchanged. No App publication or acceptance.
+tree 80179c9fe6d968e5f6892c0b255fefc82c15738a, direct parent
+637640002b516c7cc878d35e03f92b6b503e6deb.
+Owner-authorized App integration publication:
+cb073c418e62af26067c411c03489db80945f97b (identical tree/parent,
+remote fetched and verified). 12 App-owned paths; platform unchanged.
+No Integration acceptance claimed.
 Visual editor for three roots, ordered nodes, conditions, references, named
 parts/phrases, advanced JSON5. Browser-local draft; explicit Preview (real
 renderer isolated context), Apply (validated Job commit), Discard, Rebase,
@@ -22,8 +25,8 @@ on text editing then reorder; corrected using current path lookups. Exact
 commit/parent/tree, scope, source review and Git diff check verified.
 Four Python + two Node regression cases authored; NO tests executed at
 explicit owner request (no runtime/browser/target verification). Candidate
-is unverified in operation. Next: owner publication decision, then target
-verification. Increment 5 persistence and 6 watching remain later.
+is unverified in operation. No tests run during publication. Next: owner
+target verification. Increment 5 persistence and 6 watching remain later.
 
 RUNTIME PROMPT COMPOSITION - INCREMENT 3 PUBLISHED, 2026-12-17
 -------------------------------------------------------------------

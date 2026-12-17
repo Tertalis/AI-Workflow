@@ -26,13 +26,13 @@ NEXT Independent review if required by owner; no platform adoption.
      See state/ai-buddy.txt for verification limits.
 
 AI BUDDY RUNTIME PROMPT COMPOSITION - 2026-12-17
-DONE Increments 1-3 published; current App integration 63764000.
-DONE Delegated visual composer local candidate b18cc4f6, static review
-     and Git diff check; no platform changes or file persistence.
+DONE Increments 1-3 published at App integration 63764000.
+DONE Delegated visual composer candidate b18cc4f6, owner-authorized
+     publication App integration cb073c41, exact tree verified.
 NOW  Owner-requested no test execution; 6 regression cases authored
-     but not run. No runtime verification or remote App publication.
-NEXT Owner publication decision, then target verification. Persistent
-     Save and watch remain later. See state/ai-buddy.txt.
+     but not run. No runtime verification or platform changes.
+NEXT Owner target testing. Persistent Save and watch remain later.
+     See state/ai-buddy.txt.
 
 
 
