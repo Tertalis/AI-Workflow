@@ -1,4 +1,14 @@
-CURRENT HANDOFF - PROMPT RELOAD PUBLICATION, 2026-12-16
+CURRENT HANDOFF - RULE COMMAND REGRESSION, 2026-12-17
+--------------------------------------------------
+User-directed local correction on App integration 8950af0f restores
+action.rule wording in pack/prompt-parts.json5, re-enabling rule permission.
+All 248 Application tests pass on Windows Python 3.15.0b4; diff check passes.
+One Application file changed; platform unchanged. User authorized publication;
+App integration ec46b3ffd62e21996871d979f77800f05693378c pushed and verified.
+Next: independent review if required by owner. No further prompt increment
+started. STATE contains exact baseline and verification limits.
+
+PREVIOUS HANDOFF - PROMPT RELOAD PUBLICATION, 2026-12-16
 -------------------------------------------------------
 Owner authorized publication of increments 1-2. Current observed
 Tertalis/Tertalis-AI-Buddy integration:

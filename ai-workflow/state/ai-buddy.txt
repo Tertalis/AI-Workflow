@@ -1,6 +1,20 @@
 TERTALIS AI BUDDY WORKSTREAM STATE
 =================================
 
+RULE COMMAND REGRESSION - PUBLISHED CORRECTION, 2026-12-17
+----------------------------------------------------
+User designated this assistant implementer for four checkpoint-E failures.
+At App integration 8950af0fa7bb7b4dfe8abb4fa5a9c175b3916091,
+restored action.rule text in pack/prompt-parts.json5. Empty action text
+had suppressed both instructions and offered rule permission. Initial run
+reproduced four failures/four passes. After correction, Windows embedded
+Python 3.15.0b4: all 248 AI Buddy tests passed (53.33s); diff check passed.
+Only this Application JSON5 file changed; platform 9cb9b39e unchanged.
+User authorized fetch, commit and push. Published App integration
+ec46b3ffd62e21996871d979f77800f05693378c; remote SHA verified.
+No full platform, browser or real-model run claimed. No Integration
+acceptance inferred. Next: independent review if required by owner.
+
 RUNTIME PROMPT COMPOSITION - PUBLISHED INCREMENTS 1-2, 2026-12-16
 ----------------------------------------------------------------
 Owner authorized publication after delegated implementation delivery.

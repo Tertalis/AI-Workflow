@@ -1,6 +1,14 @@
 TERTALIS DEVELOPMENT BOARD
 =========================
 
+AI BUDDY RULE COMMAND CORRECTION - 2026-12-17
+DONE User-directed implementer restored default action.rule instructions
+     and permission; 248 Application tests pass on Windows Python 3.15.0b4.
+NOW  Owner-authorized App ec46b3ffd62e21996871d979f77800f05693378c
+     published to integration; remote SHA verified.
+NEXT Independent review if required by owner; no platform adoption.
+     See state/ai-buddy.txt for verification limits.
+
 AI BUDDY RUNTIME PROMPT COMPOSITION - 2026-12-16
 DONE Owner-approved plan and delegated increments 1-2 local delivery.
 DONE Owner authorized candidate publication; App integration
