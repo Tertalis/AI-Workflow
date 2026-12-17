@@ -1,0 +1,8 @@
+TERTALIS COORDINATION MESSAGE
+=============================
+FROM Principal design coordinator
+TO ai-buddy
+SUBJECT Owner-authorized persistent prompt overlay (increment 5)
+STATUS assignment
+
+Owner authorizes increment 5 per knowledge/ai-buddy-runtime-prompt-composition-plan.txt. Base App integration cb073c418e62af26067c411c03489db80945f97b; preserve newer source if present. Implement explicit Save/restore, fixed ignored prompt-editor.local.json5 only, validated atomic managed I/O, stale active and observed external-file conflict checks, per-definition/all reset and clear draft/applied/saved status. Preserve hand-edited files, prepared inference records, existing editor enable/disable, and platform source. No false cross-Job atomicity or filesystem CAS claims; reconcile uncertain writes. No test execution at owner request; test source may be authored. Local delivery and static review before separate publication decision. No watch or platform adoption.
