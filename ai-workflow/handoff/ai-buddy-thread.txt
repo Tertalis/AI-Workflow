@@ -9,14 +9,16 @@ provenance. Filed integration inbox request
 2026-12-17-llamacpp-capability-check-incorrectly-pins-commit.txt.
 Next: Integration implements/reports platform fix; no automatic adoption.
 
-RUNTIME PROMPT COMPOSITION - INCREMENT 6 LOCAL DELIVERY, 2026-12-17
+RUNTIME PROMPT COMPOSITION - INCREMENT 6 PUBLISHED, 2026-12-17
 -------------------------------------------------------------------
 Owner authorized final planned increment, optional prompt file watching.
 Delegated implementation complete at local App commit
 0925d9a0a7599d8003a8c40fbdbe4fcf0bd6a5cb, tree
-e955ff4cecdb489acce16d653a0d35314e0dc4aa, direct parent/current
-App integration 9e085ca6e9543398a3bce07de711ce790279c617.
-9 App-owned paths; no platform modification or App publication.
+e955ff4cecdb489acce16d653a0d35314e0dc4aa, direct parent
+9e085ca6e9543398a3bce07de711ce790279c617.
+Owner-authorized App integration publication:
+cac179d6c9171402c5cc9f486019c356c1dc0ab5 (identical tree/parent).
+9 App-owned paths; no platform modification.
 Default-off host-only managed observation every 350ms while enabled,
 at least 750ms stable debounce, one pending Job, selected and optional
 discovery file creation/deletion. Exact accepted baseline and generation/
@@ -30,8 +32,8 @@ requests, not already staging/committing Jobs. Browser and terminal
 controls/status; browser status refreshed on demand. No filesystem CAS.
 Three Python regression cases authored, no tests or hooks executed at
 owner request. Static review and diff check only; operation unverified.
-Prior base HEAD identity reused. Next: owner publication decision, then
-target testing; all six planned implementation increments complete locally.
+Prior base HEAD identity reused. All six planned increments published.
+Next: owner practical target testing and feedback; no further assignment.
 No Integration acceptance or platform adoption.
 
 RUNTIME PROMPT COMPOSITION - INCREMENT 5 PUBLISHED, 2026-12-17

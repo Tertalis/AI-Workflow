@@ -26,12 +26,12 @@ NEXT Independent review if required by owner; no platform adoption.
      See state/ai-buddy.txt for verification limits.
 
 AI BUDDY RUNTIME PROMPT COMPOSITION - 2026-12-17
-DONE Increments 1-5 published; App integration 9e085ca6.
-DONE Delegated final increment 6 optional watch local 0925d9a0;
-     platform unchanged, previous base HEAD verification reused.
-NOW  Static review only; three regression cases authored, no tests
-     run. No runtime verification or remote App publication.
-NEXT Owner publication decision, followed by practical target testing.
+DONE All six planned increments published; final optional watch
+     App integration cac179d6, exact reviewed local tree 0925d9a0.
+NOW  Owner-requested no test execution in final increments; platform
+     unchanged; actual runtime verification pending.
+NEXT Owner practical testing and feedback. No further increment
+     assigned; no platform adoption/acceptance claimed.
      See state/ai-buddy.txt.
 
 
