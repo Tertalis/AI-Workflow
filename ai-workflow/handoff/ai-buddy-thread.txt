@@ -1,4 +1,12 @@
-CURRENT HANDOFF - EXECUTION FAILURE DIAGNOSTICS, 2026-12-17
+CURRENT HANDOFF - LOCAL CAPABILITY IDENTITY MISMATCH, 2026-12-17
+------------------------------------------------------------
+Actual local capability probe returns identity-mismatch, missingFlags empty:
+configured server ce045362e vs required platform source 060b2fea4ed528810ddc91d48fb22b3e4d63eb85.
+Local config requires check; this blocks startup before inference. No model
+loaded or files/config changed. STATE records exact evidence. Next: owner
+chooses pinned binary or explicitly opts out of check for newer executable.
+
+PREVIOUS HANDOFF - EXECUTION FAILURE DIAGNOSTICS, 2026-12-17
 -------------------------------------------------------
 User-directed investigation/diagnostics published at App integration
 7cd6e28bc1175222dfb56cd2003c936979deae3c. 250 App tests and affected Ruff pass.

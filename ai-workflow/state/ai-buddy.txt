@@ -1,6 +1,20 @@
 TERTALIS AI BUDDY WORKSTREAM STATE
 =================================
 
+ACTUAL EXECUTION FAILURE CAUSE - VERIFIED, 2026-12-17
+--------------------------------------------------
+Owner supplied failed/no-residency llm-run diagnostics for three models.
+Read local ignored llama.local.json5: capabilityCheck required. Ran the actual
+configured driver's checkCapabilities(default model), without model startup:
+status identity-mismatch, missingFlags empty. Expected pinned llama.cpp source
+060b2fea4ed528810ddc91d48fb22b3e4d63eb85. Configured executable --version:
+1.2.0-dev build 13438 commit ce045362e, Windows AMD64/MSVC 19.44.35208.0.
+Required identity check blocks _startModel; failed materialization is then
+reported by inference admission as failed. This explains the local shared
+failure across model choices. No model run or compatibility claim; no source
+or local configuration changed. Next: owner chooses expected binary or
+explicitly disables the optional capability check for their newer build.
+
 EXECUTION FAILURE DIAGNOSTICS - PUBLISHED, 2026-12-17
 --------------------------------------------------
 User requested comparison of prompt snapshot 8950af0f with parent 9e556184

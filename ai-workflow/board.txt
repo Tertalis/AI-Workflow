@@ -1,6 +1,13 @@
 TERTALIS DEVELOPMENT BOARD
 =========================
 
+AI BUDDY LOCAL FAILURE CAUSE - 2026-12-17
+DONE Actual configured server capability probe: identity-mismatch.
+NOW  Required pinned source 060b2fea vs actual executable ce045362e;
+     startup blocked. No model execution or local config change.
+NEXT Owner chooses pinned binary or opts out of optional capability check.
+     See state/ai-buddy.txt for evidence and verification limits.
+
 AI BUDDY EXECUTION FAILURE DIAGNOSTICS - 2026-12-17
 DONE Compared snapshot commit with parent; reproduced failed admission by
      simulating launch failure. Published diagnostics App 7cd6e28b.
