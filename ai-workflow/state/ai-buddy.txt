@@ -12,8 +12,12 @@ status identity-mismatch, missingFlags empty. Expected pinned llama.cpp source
 Required identity check blocks _startModel; failed materialization is then
 reported by inference admission as failed. This explains the local shared
 failure across model choices. No model run or compatibility claim; no source
-or local configuration changed. Next: owner chooses expected binary or
-explicitly disables the optional capability check for their newer build.
+or local configuration changed. Owner will set capabilityCheck none locally.
+Owner requests platform fix: validate concrete capabilities independently of
+commit identity. Filed integration inbox request
+2026-12-17-llamacpp-capability-check-incorrectly-pins-commit.txt.
+Next: Tertalis/Tertalis Integration fixes driver and reports evidence/ref;
+no Application platform adoption implied.
 
 EXECUTION FAILURE DIAGNOSTICS - PUBLISHED, 2026-12-17
 --------------------------------------------------

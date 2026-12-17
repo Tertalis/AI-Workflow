@@ -1,0 +1,77 @@
+TERTALIS COORDINATION MESSAGE
+=============================
+
+FROM
+AI Buddy implementer, explicitly requested by owner
+
+TO
+integration (Tertalis/Tertalis shared llama.cpp driver owner)
+
+SUBJECT
+BUG: required capability check rejects concrete supported features solely on source commit
+
+STATUS
+request
+
+CONTEXT
+Owner explicitly requests a platform-owned fix: capabilities must describe
+concrete supported features, not a particular source commit. The llama.cpp
+driver belongs to Tertalis/Tertalis; do not implement a competing Application
+driver or modify AI Buddy's accepted platform snapshot to fix this locally.
+
+REQUEST / INFORMATION
+Separate capability validation from build provenance. capabilityCheck required
+must evaluate the concrete capabilities needed by the selected configuration.
+A different reported source commit alone must not reject an executable.
+Keep version/commit as diagnostic provenance. Any strict build pin, if retained,
+must be a separate explicit policy, not implicit in capabilityCheck.
+Use concrete advertised support and, where needed, bounded behavioral checks;
+do not equate help text with proof of runtime semantics. Errors should identify
+the actual missing/unsupported capability or failed check, rather than hiding
+the cause behind generic LlmExecutionConflictError: execution denied: failed.
+
+REPRODUCTION / VERIFIED EVIDENCE
+AI Buddy App integration 7cd6e28bc1175222dfb56cd2003c936979deae3c,
+accepted platform snapshot 9cb9b39e431dcfbf6848e57ead820ba84aabc6ba.
+Windows local config has capabilityCheck required. Configured executable reports
+version 1.2.0-dev, build 13438, commit ce045362e, Windows AMD64/MSVC 19.44.35208.0.
+Actual driver.checkCapabilities(default model) returns identity-mismatch and
+missingFlags []. Hardcoded expected SOURCE_COMMIT is
+060b2fea4ed528810ddc91d48fb22b3e4d63eb85.
+configuration.py probeCapabilities compares --version claims to SOURCE_COMMIT;
+codeEntry.py _startModel refuses any status other than advertised-pinned-surface.
+This blocks model startup before inference, across three selected models.
+Observed conflict: failed state, no residency, operations 0, retainedContexts 0,
+exclusive false. App _ensureModel also ignores unsuccessful transition outcome,
+so llm.run subsequently reports the generic failed admission. Improve causal
+reporting at the appropriate platform boundary; Application follow-up can be
+coordinated separately.
+
+ACCEPTANCE EXPECTATIONS
+- A different commit with all required concrete capabilities is not rejected
+  solely for its commit identity.
+- Missing concrete capabilities still fail required validation and are named.
+- Probe execution failures and malformed evidence remain explicit failures.
+- Version/commit provenance remains inspectable without becoming capability.
+- Cover a newer/different build and missing-capability regressions; report actual
+  executable verification and limits separately from simulated tests.
+
+OWNERSHIP EXPECTATION
+Tertalis/Tertalis Integration owns shared first-party/llmDrivers/llamaCpp and
+related platform tests/contracts. AI Buddy retains its App code and pinned
+snapshot. A later platform adoption requires the usual explicit verification.
+
+BLOCKING
+Required validation currently blocks the owner's managed models. Owner will
+set capabilityCheck none locally as a temporary workaround; this assistant did
+not edit that file. Workaround is not a resolution of the platform bug.
+
+REPORT BACK
+Return platform fix/ref, concrete capability policy, regression evidence and
+any Application adaptation requirements to the canonical ai-buddy inbox.
+
+VERIFICATION AND LIMITS
+Local actual --version and capability probes only, no model loaded. No claim
+that the newer binary's runtime behavior is fully compatible. App diagnostics
+were previously verified with 250 App tests and affected Ruff passing; no
+platform implementation or platform adoption performed for this request.

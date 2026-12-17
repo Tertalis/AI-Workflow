@@ -5,7 +5,9 @@ AI BUDDY LOCAL FAILURE CAUSE - 2026-12-17
 DONE Actual configured server capability probe: identity-mismatch.
 NOW  Required pinned source 060b2fea vs actual executable ce045362e;
      startup blocked. No model execution or local config change.
-NEXT Owner chooses pinned binary or opts out of optional capability check.
+NEXT Tertalis Integration fixes capability/build-identity coupling per
+     integration inbox 2026-12-17-llamacpp-capability-check-incorrectly-pins-commit.txt.
+     Owner will use none locally as workaround; no local config edit by agent.
      See state/ai-buddy.txt for evidence and verification limits.
 
 AI BUDDY EXECUTION FAILURE DIAGNOSTICS - 2026-12-17

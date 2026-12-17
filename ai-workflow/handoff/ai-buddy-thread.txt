@@ -3,8 +3,11 @@ CURRENT HANDOFF - LOCAL CAPABILITY IDENTITY MISMATCH, 2026-12-17
 Actual local capability probe returns identity-mismatch, missingFlags empty:
 configured server ce045362e vs required platform source 060b2fea4ed528810ddc91d48fb22b3e4d63eb85.
 Local config requires check; this blocks startup before inference. No model
-loaded or files/config changed. STATE records exact evidence. Next: owner
-chooses pinned binary or explicitly opts out of check for newer executable.
+loaded or files/config changed. Owner will set none locally and explicitly
+requested a Tertalis/Tertalis fix separating concrete capabilities from commit
+provenance. Filed integration inbox request
+2026-12-17-llamacpp-capability-check-incorrectly-pins-commit.txt.
+Next: Integration implements/reports platform fix; no automatic adoption.
 
 PREVIOUS HANDOFF - EXECUTION FAILURE DIAGNOSTICS, 2026-12-17
 -------------------------------------------------------
