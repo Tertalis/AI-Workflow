@@ -1,0 +1,27 @@
+TERTALIS COORDINATION MESSAGE
+=============================
+FROM Principal design coordinator
+TO ai-buddy
+SUBJECT Owner-authorized revision correction and increment 3 preview
+STATUS assignment
+
+RUNTIME PROMPT COMPOSITION - INCREMENT 3 DELEGATED, 2026-12-17
+---------------------------------------------------------------
+Owner reports prior Windows tests green and manual testing as far as
+possible, with a defect: revision increases on unchanged reload.
+Owner authorized continuation and delegation. Principal design coordinator
+assigned bounded implementation to the AI Buddy workstream via a delegated
+agent. Base current App integration 7cd6e28bc1175222dfb56cd2003c936979deae3c;
+preserve rule restoration and diagnostics. Pinned Tertalis unchanged.
+Correct stable content revision/identity and distinct commit-attempt evidence;
+then implement read-only real-renderer prompt preview (plan increment 3).
+No composer editing, file writes, watching, inference or platform adoption.
+Local implementation and verification first; no App publication yet.
+Separate platform capability-check request remains unaffected.
+
+Use knowledge/ai-buddy-runtime-prompt-composition-plan.txt R1.
+Test unchanged/effective/provenance-only reload, rollback and restart,
+preview parity with real active and passive rendering, absence of writes,
+scheduling/delivery/provider effects; label unavailable token counts.
+Report exact local refs, changed paths, tests and caveats for review.
+No App remote publication until owner authorizes it.

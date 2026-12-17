@@ -1,6 +1,20 @@
 TERTALIS AI BUDDY WORKSTREAM STATE
 =================================
 
+RUNTIME PROMPT COMPOSITION - INCREMENT 3 DELEGATED, 2026-12-17
+---------------------------------------------------------------
+Owner reports prior Windows tests green and manual testing as far as
+possible, with a defect: revision increases on unchanged reload.
+Owner authorized continuation and delegation. Principal design coordinator
+assigned bounded implementation to the AI Buddy workstream via a delegated
+agent. Base current App integration 7cd6e28bc1175222dfb56cd2003c936979deae3c;
+preserve rule restoration and diagnostics. Pinned Tertalis unchanged.
+Correct stable content revision/identity and distinct commit-attempt evidence;
+then implement read-only real-renderer prompt preview (plan increment 3).
+No composer editing, file writes, watching, inference or platform adoption.
+Local implementation and verification first; no App publication yet.
+Separate platform capability-check request remains unaffected.
+
 ACTUAL EXECUTION FAILURE CAUSE - VERIFIED, 2026-12-17
 --------------------------------------------------
 Owner supplied failed/no-residency llm-run diagnostics for three models.

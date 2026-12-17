@@ -25,16 +25,14 @@ NOW  Owner-authorized App ec46b3ffd62e21996871d979f77800f05693378c
 NEXT Independent review if required by owner; no platform adoption.
      See state/ai-buddy.txt for verification limits.
 
-AI BUDDY RUNTIME PROMPT COMPOSITION - 2026-12-16
-DONE Owner-approved plan and delegated increments 1-2 local delivery.
-DONE Owner authorized candidate publication; App integration
-     8950af0fa7bb7b4dfe8abb4fa5a9c175b3916091
-     exact reviewed local tree, pinned platform unchanged.
-NOW  Manual reload and config inspection published; 50 focused Python
-     (Linux 3.13 with stand-ins), 13 Node tests passed. Windows 3.15
-     and actual browser/VSCode not verified. Not Integration accepted.
-NEXT User tests live reload; review before separate next increment.
-     Preview, visual editor, writing and auto-watch not started.
+AI BUDDY RUNTIME PROMPT COMPOSITION - 2026-12-17
+DONE Increments 1-2 published at App 8950af0f; owner reports Windows tests
+     green and manual reload testing, with unchanged-revision defect.
+NOW  Owner-authorized delegated revision correction and increment 3
+     read-only preview; implementation based on App 7cd6e28b.
+NEXT Local verification and coordinator review before App publication;
+     composer, editor overlay writes and watch remain later.
+
 
 
 PUBLICATION UPDATE - 2026-12-03
