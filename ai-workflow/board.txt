@@ -26,14 +26,13 @@ NEXT Independent review if required by owner; no platform adoption.
      See state/ai-buddy.txt for verification limits.
 
 AI BUDDY RUNTIME PROMPT COMPOSITION - 2026-12-17
-DONE Increments 1-4 published; App integration cb073c41.
-DONE Delegated increment 5 persistent Save/reset/restore candidate
-     local 60b92760; coordinator recovered and committed after agent
-     usage limit. Platform unchanged; prior base HEAD unchanged.
+DONE Increments 1-4 published; previous App integration cb073c41.
+DONE Increment 5 persistent Save/reset/restore published at 9e085ca6;
+     exact reviewed local tree 60b92760, platform unchanged.
 NOW  Static review only; regression cases authored, no tests run at
-     owner request; no App publication or runtime verification.
-NEXT Owner publication decision, then target testing. Optional watch
-     remains later. See state/ai-buddy.txt.
+     owner request; no runtime verification.
+NEXT Owner target testing. Optional watch remains later.
+     See state/ai-buddy.txt.
 
 
 

@@ -9,15 +9,17 @@ provenance. Filed integration inbox request
 2026-12-17-llamacpp-capability-check-incorrectly-pins-commit.txt.
 Next: Integration implements/reports platform fix; no automatic adoption.
 
-RUNTIME PROMPT COMPOSITION - INCREMENT 5 LOCAL DELIVERY, 2026-12-17
+RUNTIME PROMPT COMPOSITION - INCREMENT 5 PUBLISHED, 2026-12-17
 -------------------------------------------------------------------
 Owner authorized persistent prompt overlay; delegated implementation and
 test source completed, agent stopped at explicit usage limit before
 committing. Coordinator recovered changes and committed local App
 60b92760823f6c0c07fb213dfba49e9671e23485, tree
-fdae152d3d4a848cc545533dc2401dfd5a8ab83f, direct parent/current
-App integration cb073c418e62af26067c411c03489db80945f97b.
-9 App-owned paths. No platform modification or App publication.
+fdae152d3d4a848cc545533dc2401dfd5a8ab83f, direct parent
+cb073c418e62af26067c411c03489db80945f97b.
+Owner-authorized App integration publication:
+9e085ca6e9543398a3bce07de711ce790279c617 (identical tree/parent).
+9 App-owned paths. No platform modification.
 Save applied replacements to fixed ignored prompt-editor.local.json5;
 restore on startup, clear individual/all saved definitions, keep active
 unsaved overrides distinct. Reject stale active identity, observed
@@ -30,7 +32,7 @@ Three Python cases and extended Node UI test authored; no test execution,
 hooks skipped at local commit to honor owner request. Static source and
 diff review only; operational behavior unverified. Confirmed remote App
 HEAD equals previously verified base; reused baseline tree verification.
-Next: owner publication decision, then target testing. Increment 6 watch
+Next: owner target testing. No tests run during publication. Increment 6 watch
 not started. No Integration acceptance or platform adoption.
 
 RUNTIME PROMPT COMPOSITION - INCREMENT 4 PUBLISHED, 2026-12-17
