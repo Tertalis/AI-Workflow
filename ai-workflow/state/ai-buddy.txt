@@ -1,13 +1,18 @@
 TERTALIS AI BUDDY WORKSTREAM STATE
 =================================
 
-AI BUDDY INFERENCE LABORATORY 1 - LOCAL CANDIDATE 2026-12-18
-App lab-one f9e7b7149ad05e1fbee7e0afc78abd50f109c6b0 on integration 1aad9d29.
+AI BUDDY INFERENCE LABORATORY 1 - PUBLISHED 2026-12-18
+Tertalis/Tertalis-AI-Buddy integration 75b50522aefda9cf9ba8541de05150d364be2fcf
+verified identical tree to local f9e7b714.
 Browser record replay via aiBuddy.debug.laboratory.replay@1. No action
 processing or Buddy writes. Current options fallback disclosed for legacy
 and custom requests. No platform requirements changed. git diff --check
 passed. Tests added but not run per user, browser and live provider unverified.
-Next await user publication instruction. App integration unchanged.
+Next proposed increment 2: editable replay prompt and generation controls.
+Keep edits in the viewer only. Preserve original submission and replay.
+No actions, memory writes, autosave or live Buddy streaming. Defer parser
+preview, comparison, persistence and batches. No tests unless user asks.
+Keep implementation local until publication requested.
 
 TEST PROMPT ISOLATION CORRECTION - PUBLISHED, 2026-12-17
 ----------------------------------------------------
