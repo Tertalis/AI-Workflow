@@ -1,6 +1,21 @@
 TERTALIS - SHARED WORK INDEX
 ==========================
 
+WORKING PROFILES
+----------------
+Read one working profile relative to this index. Use an explicit user
+selection first. Otherwise use a model family identified by the runtime.
+Do not infer the family from the client, repository or writing style.
+
+  GPT Astra family    agents/astra.md
+  Claude family       agents/claude.md
+  Other or unknown    agents/default.md
+
+If the selected file is missing, use agents/default.md. If neither is
+available, continue under the repository instructions and protocol.
+Profiles supply working preferences only. They never alter ownership,
+authorization, required coordination checks or verification limits.
+
 FILE-BACKED COORDINATION RELOCATION — 2026-12-13
 Canonical authority: Tertalis/AI-Workflow integration.
 Relocation verified and closed; user released the coordination-write pause.

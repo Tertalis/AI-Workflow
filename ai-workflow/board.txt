@@ -1,6 +1,27 @@
 TERTALIS DEVELOPMENT BOARD
 =========================
 
+AI BUDDY COGNITION 9a-12d AND WORKING PROFILES - PUBLISHED 2026-12-18
+Tertalis/Tertalis-AI-Buddy integration 3ecbc77cec16e14e557e47550e717176713a9937
+Parent 63ce7b08b262e3d89826dbb6cf23f4e50dbe9f87. Head and 35 blobs verified.
+Workflow parent 3b84396fc41c147005fb939f4e6ef36f3ef5bf65.
+DONE  Investigation in first-party/applications/aiBuddy/design/cognition/.
+      Implementation design sections 22-30 cover attempt continuity,
+      passive coverage, decision trails, operating budget, revisable
+      interpretations, optional retrieval index and Laboratory comparison
+      with context cues and token packing. Updated repository AGENTS.md
+      guidance and single-profile routing in the canonical index.
+NOW   Back up instances before first load with aibuddy.state@7. Live
+      ranking unchanged. Index and structured proposals default off.
+      Python AST, JavaScript syntax and added-line whitespace checked.
+      Tests authored and left to the owner. Windows, browser, recovery,
+      parity, retrieval quality, model fit and latency remain unverified.
+      Platform 9cb9b39e431dcfbf6848e57ead820ba84aabc6ba unchanged.
+      No shared Provides/Requires or mailbox changes.
+NEXT  Owner validation. Coordinator resumes at 13a on request, starting
+      with developer-created persistent questions and explicit triggers.
+      Keep future changes local until publication is explicitly requested.
+
 AI BUDDY INFERENCE LABORATORY 6-8 - PUBLISHED 2026-12-18
 Tertalis/Tertalis-AI-Buddy integration 63ce7b08b262e3d89826dbb6cf23f4e50dbe9f87
 Parent db9211afa8cd94ead59fcacf07081c68d331c38c. GitHub head verified.
