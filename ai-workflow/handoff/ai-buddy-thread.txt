@@ -1,15 +1,16 @@
-AI BUDDY INFERENCE LABORATORY 1 - PUBLISHED 2026-12-18
-Tertalis/Tertalis-AI-Buddy integration 75b50522aefda9cf9ba8541de05150d364be2fcf
-verified identical tree to local f9e7b714.
-Browser record replay via aiBuddy.debug.laboratory.replay@1. No action
-processing or Buddy writes. Current options fallback disclosed for legacy
-and custom requests. No platform requirements changed. git diff --check
-passed. Tests added but not run per user, browser and live provider unverified.
-Next proposed increment 2: editable replay prompt and generation controls.
-Keep edits in the viewer only. Preserve original submission and replay.
-No actions, memory writes, autosave or live Buddy streaming. Defer parser
-preview, comparison, persistence and batches. No tests unless user asks.
-Keep implementation local until publication requested.
+AI BUDDY INFERENCE LABORATORY 2-5 - PUBLISHED 2026-12-18
+Tertalis/Tertalis-AI-Buddy integration db9211afa8cd94ead59fcacf07081c68d331c38c
+Parent 75b50522aefda9cf9ba8541de05150d364be2fcf (Laboratory 1).
+GitHub integration head verified. All seven changed blobs matched local source.
+Viewer-only editable prompt and eight controls, parser and historical offer
+preview, A/B comparison, explicit JSON draft save/load and results export,
+sequential batches of 1-50. No action execution or Buddy state writes.
+Experiments share the executor. Stop waits for the current request.
+No platform changes or new requirements. Pinned driver rejects stop sequences.
+Python AST, Node syntax and git diff --check passed. Regression cases added.
+Tests not run by owner request. Browser and live provider remain unverified.
+Next: owner validation and feedback. Keep subsequent implementation local
+until publication requested.
 
 CURRENT HANDOFF - TEST PROMPT ISOLATION, 2026-12-17
 ------------------------------------------------

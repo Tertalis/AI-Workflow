@@ -1,10 +1,19 @@
 TERTALIS DEVELOPMENT BOARD
 =========================
 
-AI BUDDY INFERENCE LABORATORY 1 - PUBLISHED 2026-12-18
-Tertalis/Tertalis-AI-Buddy integration 75b50522aefda9cf9ba8541de05150d364be2fcf
-verified identical tree to local f9e7b714.
-Replay published. Tests not run by request.
+AI BUDDY INFERENCE LABORATORY 2-5 - PUBLISHED 2026-12-18
+Tertalis/Tertalis-AI-Buddy integration db9211afa8cd94ead59fcacf07081c68d331c38c
+Parent 75b50522aefda9cf9ba8541de05150d364be2fcf (Laboratory 1).
+GitHub integration head verified. All seven changed blobs matched local source.
+Viewer-only editable prompt and eight controls, parser and historical offer
+preview, A/B comparison, explicit JSON draft save/load and results export,
+sequential batches of 1-50. No action execution or Buddy state writes.
+Experiments share the executor. Stop waits for the current request.
+No platform changes or new requirements. Pinned driver rejects stop sequences.
+Python AST, Node syntax and git diff --check passed. Regression cases added.
+Tests not run by owner request. Browser and live provider remain unverified.
+Next: owner validation and feedback. Keep subsequent implementation local
+until publication requested.
 
 AI BUDDY TEST PROMPT ISOLATION - 2026-12-17
 DONE Reproduced 11 failures from live local prompt overlay; isolated default
