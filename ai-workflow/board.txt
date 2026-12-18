@@ -1,6 +1,20 @@
 TERTALIS DEVELOPMENT BOARD
 =========================
 
+AI BUDDY INFERENCE LABORATORY 6-8 - PUBLISHED 2026-12-18
+Tertalis/Tertalis-AI-Buddy integration 63ce7b08b262e3d89826dbb6cf23f4e50dbe9f87
+Parent db9211afa8cd94ead59fcacf07081c68d331c38c. GitHub head verified.
+All eight changed blobs matched local source. No platform changes.
+Fresh work and hypothetical input previews, unapplied Composer drafts,
+portable snapshots and managed experimental model selection. Snapshot
+evidence informs interpretation only. Catalog and policy checks remain
+server-side. Shared server reloads may delay Buddy. Profile restoration
+is attempted after each switch and failures stop batches.
+Python AST, Node syntax and whitespace checks passed. Regression cases
+authored but not run per owner request. Browser, live inference, model
+switching and recovery remain unverified. Next: owner validation and
+feedback. Keep subsequent implementation local until publication requested.
+
 AI BUDDY INFERENCE LABORATORY 2-5 - PUBLISHED 2026-12-18
 Tertalis/Tertalis-AI-Buddy integration db9211afa8cd94ead59fcacf07081c68d331c38c
 Parent 75b50522aefda9cf9ba8541de05150d364be2fcf (Laboratory 1).
