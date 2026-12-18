@@ -1,6 +1,14 @@
 TERTALIS AI BUDDY WORKSTREAM STATE
 =================================
 
+AI BUDDY INFERENCE LABORATORY 1 - LOCAL CANDIDATE 2026-12-18
+App lab-one f9e7b7149ad05e1fbee7e0afc78abd50f109c6b0 on integration 1aad9d29.
+Browser record replay via aiBuddy.debug.laboratory.replay@1. No action
+processing or Buddy writes. Current options fallback disclosed for legacy
+and custom requests. No platform requirements changed. git diff --check
+passed. Tests added but not run per user, browser and live provider unverified.
+Next await user publication instruction. App integration unchanged.
+
 TEST PROMPT ISOLATION CORRECTION - PUBLISHED, 2026-12-17
 ----------------------------------------------------
 Fetched App integration cac179d6 and canonical workflow before correction.

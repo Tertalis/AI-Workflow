@@ -1,6 +1,10 @@
 TERTALIS DEVELOPMENT BOARD
 =========================
 
+AI BUDDY INFERENCE LABORATORY 1 - LOCAL CANDIDATE 2026-12-18
+App lab-one f9e7b7149ad05e1fbee7e0afc78abd50f109c6b0 on integration 1aad9d29.
+Replay local only. Tests not run by request. Await publication instruction.
+
 AI BUDDY TEST PROMPT ISOLATION - 2026-12-17
 DONE Reproduced 11 failures from live local prompt overlay; isolated default
      test pack. App 1aad9d29 published, 272 App tests/Ruff/diff checks pass.
